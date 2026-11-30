@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "valeurs_analysees": 787,
+ "valeurs_analysees": 788,
  "macro_appliquee": false,
  "hausse": [
   {
@@ -9,8 +9,8 @@
    "secteur": "Utilities",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 16.92,
-   "score_final": 0.7531
+   "prix": 17.05,
+   "score_final": 0.7446
   },
   {
    "ticker": "DIS",
@@ -31,6 +31,15 @@
    "score_final": 0.6411
   },
   {
+   "ticker": "SAN.PA",
+   "nom": "Sanofi",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 97.65,
+   "score_final": 0.8579
+  },
+  {
    "ticker": "WTW",
    "nom": "Willis Towers Watson",
    "secteur": "Financials",
@@ -38,6 +47,15 @@
    "surete": 8,
    "prix": 359.85,
    "score_final": 0.7953
+  },
+  {
+   "ticker": "LSEG.L",
+   "nom": "London Stock Exchange Group plc",
+   "secteur": "Financials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 10470.0,
+   "score_final": 0.7798
   },
   {
    "ticker": "CHRW",
@@ -58,13 +76,13 @@
    "score_final": 0.7335
   },
   {
-   "ticker": "LSEG.L",
-   "nom": "London Stock Exchange Group plc",
-   "secteur": "Financials",
+   "ticker": "BVI.PA",
+   "nom": "Bureau Veritas SA",
+   "secteur": "Industrials",
    "sens": "HAUSSE",
    "surete": 8,
-   "prix": 10315.0,
-   "score_final": 0.7073
+   "prix": 32.02,
+   "score_final": 0.7335
   },
   {
    "ticker": "ORLY",
@@ -74,24 +92,6 @@
    "surete": 8,
    "prix": 96.28,
    "score_final": 0.6819
-  },
-  {
-   "ticker": "MGM",
-   "nom": "MGM Resorts",
-   "secteur": "Consumer Discretionary",
-   "sens": "HAUSSE",
-   "surete": 8,
-   "prix": 35.29,
-   "score_final": 0.6732
-  },
-  {
-   "ticker": "TGT",
-   "nom": "Target Corporation",
-   "secteur": "Consumer Staples",
-   "sens": "HAUSSE",
-   "surete": 8,
-   "prix": 171.97,
-   "score_final": 0.6237
   }
  ],
  "baisse": [
@@ -101,26 +101,8 @@
    "secteur": "Communication Services",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 103.05,
-   "score_final": -0.8798
-  },
-  {
-   "ticker": "NESTE.HE",
-   "nom": "Neste Oyj",
-   "secteur": "Energy",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 24.0,
-   "score_final": -0.8223
-  },
-  {
-   "ticker": "DSY.PA",
-   "nom": "Dassault Systèmes SE",
-   "secteur": "Information Technology",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 22.3,
-   "score_final": -0.7389
+   "prix": 103.95,
+   "score_final": -0.7732
   },
   {
    "ticker": "MNST",
@@ -132,13 +114,22 @@
    "score_final": -0.7314
   },
   {
+   "ticker": "NESTE.HE",
+   "nom": "Neste Oyj",
+   "secteur": "Energy",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 24.29,
+   "score_final": -0.6523
+  },
+  {
    "ticker": "PUM.DE",
    "nom": "PUMA SE",
    "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 23.49,
-   "score_final": -0.7019
+   "prix": 23.29,
+   "score_final": -0.6124
   },
   {
    "ticker": "BAER.SW",
@@ -146,8 +137,8 @@
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 62.48,
-   "score_final": -0.8564
+   "prix": 63.34,
+   "score_final": -0.7694
   },
   {
    "ticker": "VWS.CO",
@@ -155,35 +146,44 @@
    "secteur": "Industrials",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 168.0,
-   "score_final": -0.8105
+   "prix": 170.45,
+   "score_final": -0.6989
   },
   {
-   "ticker": "GLEN.L",
-   "nom": "Glencore plc",
-   "secteur": "Materials",
+   "ticker": "CI",
+   "nom": "Cigna",
+   "secteur": "Health Care",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 446.75,
-   "score_final": -0.7475
+   "prix": 272.12,
+   "score_final": -0.6483
   },
   {
-   "ticker": "SAND.ST",
-   "nom": "Sandvik AB (publ)",
-   "secteur": "Industrials",
+   "ticker": "EBAY",
+   "nom": "eBay Inc.",
+   "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 326.5,
-   "score_final": -0.6816
+   "prix": 113.33,
+   "score_final": -0.6141
   },
   {
-   "ticker": "SKF-B.ST",
-   "nom": "AB SKF (publ)",
-   "secteur": "Industrials",
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 260.0,
-   "score_final": -0.6663
+   "prix": 40.37,
+   "score_final": -0.565
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 338.2,
+   "score_final": -0.5639
   }
  ]
 }

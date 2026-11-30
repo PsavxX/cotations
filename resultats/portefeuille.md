@@ -10,10 +10,10 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 944 € | -0,6 % | **-1,0 %** | -2,9 % | — | — | 15 € |
-| Momentum | 9 687 € | -3,1 % | **-3,5 %** | -5,0 % | — | — | 15 € |
-| Momentum + filtre | 9 687 € | -3,1 % | **-3,5 %** | -5,0 % | — | — | 15 € |
-| *Marché (référence)* | 10 042 € | +0,4 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 976 € | -0,2 % | **-0,5 %** | -2,9 % | — | — | 15 € |
+| Momentum | 9 718 € | -2,8 % | **-3,1 %** | -5,0 % | — | — | 15 € |
+| Momentum + filtre | 9 718 € | -2,8 % | **-3,1 %** | -5,0 % | — | — | 15 € |
+| *Marché (référence)* | 10 025 € | +0,3 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
@@ -21,16 +21,16 @@ Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **RED.MC** | Redeia Corporación, S.A. | Utilities | 10,5 % |
-| **AD.AS** | Koninklijke Ahold Delhaize N.V | Consumer Staples | 10,3 % |
+| **RED.MC** | Redeia Corporación, S.A. | Utilities | 10,6 % |
+| **AD.AS** | Koninklijke Ahold Delhaize N.V | Consumer Staples | 10,2 % |
 | **ES** | Eversource Energy | Utilities | 10,2 % |
 | **COST** | Costco | Consumer Staples | 10,2 % |
-| **HEN3.DE** | Henkel AG & Co. KGaA | Consumer Staples | 10,1 % |
-| **AMS.MC** | Amadeus IT Group, S.A. | Information Technology | 10,0 % |
+| **AMS.MC** | Amadeus IT Group, S.A. | Information Technology | 10,1 % |
+| **HEN3.DE** | Henkel AG & Co. KGaA | Consumer Staples | 10,0 % |
 | **ALV.DE** | Allianz SE | Financials | 9,9 % |
-| **EN.PA** | Bouygues SA | Industrials | 9,8 % |
+| **EN.PA** | Bouygues SA | Industrials | 9,9 % |
 | **CBOE** | Cboe Global Markets | Financials | 9,5 % |
-| **AC.PA** | Accor SA | Consumer Discretionary | 9,4 % |
+| **AC.PA** | Accor SA | Consumer Discretionary | 9,3 % |
 
 Liquidités : 0,0 %
 
@@ -38,18 +38,18 @@ Liquidités : 0,0 %
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 7,6 % |
-| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,3 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 7,5 % |
+| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,4 % |
 | **TGT** | Target Corporation | Consumer Staples | 7,0 % |
 | **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,8 % |
 | **DEMANT.CO** | Demant A/S | Health Care | 6,5 % |
 | **WPP.L** | WPP plc | Communication Services | 6,0 % |
-| **EDEN.PA** | Edenred SE | Financials | 5,6 % |
+| **EDEN.PA** | Edenred SE | Financials | 5,5 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,4 % |
 | **PSX** | Phillips 66 | Energy | 5,3 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,3 % |
 | **REP.MC** | Repsol, S.A. | Energy | 5,3 % |
 | **RVTY** | Revvity | Health Care | 4,7 % |
-| **HUM** | Humana | Health Care | 4,7 % |
+| **HUM** | Humana | Health Care | 4,6 % |
 | **ABNB** | Airbnb | Consumer Discretionary | 4,5 % |
 | **MPC** | Marathon Petroleum | Energy | 4,3 % |
 | **VLO** | Valero Energy | Energy | 4,1 % |
@@ -65,18 +65,18 @@ Liquidités : 0,0 %
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 7,6 % |
-| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,3 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 7,5 % |
+| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,4 % |
 | **TGT** | Target Corporation | Consumer Staples | 7,0 % |
 | **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,8 % |
 | **DEMANT.CO** | Demant A/S | Health Care | 6,5 % |
 | **WPP.L** | WPP plc | Communication Services | 6,0 % |
-| **EDEN.PA** | Edenred SE | Financials | 5,6 % |
+| **EDEN.PA** | Edenred SE | Financials | 5,5 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,4 % |
 | **PSX** | Phillips 66 | Energy | 5,3 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,3 % |
 | **REP.MC** | Repsol, S.A. | Energy | 5,3 % |
 | **RVTY** | Revvity | Health Care | 4,7 % |
-| **HUM** | Humana | Health Care | 4,7 % |
+| **HUM** | Humana | Health Care | 4,6 % |
 | **ABNB** | Airbnb | Consumer Discretionary | 4,5 % |
 | **MPC** | Marathon Petroleum | Energy | 4,3 % |
 | **VLO** | Valero Energy | Energy | 4,1 % |
