@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-02",
+ "valeurs_analysees": 788,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "LSEG.L",
+   "nom": "London Stock Exchange Group plc",
+   "secteur": "Financials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 10660.0,
+   "score_final": 0.8398
+  },
+  {
+   "ticker": "DIS",
+   "nom": "Walt Disney Company (The)",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 130.305,
+   "score_final": 0.8334
+  },
+  {
+   "ticker": "PCG",
+   "nom": "PG&E Corporation",
+   "secteur": "Utilities",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 14.6572,
+   "score_final": 0.6908
+  },
+  {
+   "ticker": "HO.PA",
+   "nom": "Thales S.A.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 246.6,
+   "score_final": 0.8077
+  },
+  {
+   "ticker": "GMAB.CO",
+   "nom": "Genmab A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 4051.0,
+   "score_final": 0.7987
+  },
+  {
+   "ticker": "VRSN",
+   "nom": "Verisign",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 336.3,
+   "score_final": 0.7881
+  },
+  {
+   "ticker": "BVI.PA",
+   "nom": "Bureau Veritas SA",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 32.51,
+   "score_final": 0.7427
+  },
+  {
+   "ticker": "IPN.PA",
+   "nom": "Ipsen S.A.",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 178.5,
+   "score_final": 0.7285
+  },
+  {
+   "ticker": "EXPD",
+   "nom": "Expeditors International",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 206.32,
+   "score_final": 0.6951
+  },
+  {
+   "ticker": "WTW",
+   "nom": "Willis Towers Watson",
+   "secteur": "Financials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 354.19,
+   "score_final": 0.6168
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "EBAY",
+   "nom": "eBay Inc.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 109.99,
+   "score_final": -0.7524
+  },
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 472.13,
+   "score_final": -0.7269
+  },
+  {
+   "ticker": "CI",
+   "nom": "Cigna",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 269.96,
+   "score_final": -0.6294
+  },
+  {
+   "ticker": "ROST",
+   "nom": "Ross Stores",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 210.26,
+   "score_final": -0.7548
+  },
+  {
+   "ticker": "WST",
+   "nom": "West Pharmaceutical Services",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 372.56,
+   "score_final": -0.7067
+  },
+  {
+   "ticker": "MDT",
+   "nom": "Medtronic",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 94.13,
+   "score_final": -0.5795
+  },
+  {
+   "ticker": "WDAY",
+   "nom": "Workday, Inc.",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 175.83,
+   "score_final": -0.5779
+  },
+  {
+   "ticker": "SAP.DE",
+   "nom": "SAP SE",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 189.08,
+   "score_final": -0.5718
+  },
+  {
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 39.9,
+   "score_final": -0.5513
+  },
+  {
+   "ticker": "SYF",
+   "nom": "Synchrony Financial",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 68.15,
+   "score_final": -0.433
+  }
+ ]
+}

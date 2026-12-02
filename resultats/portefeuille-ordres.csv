@@ -9,25 +9,25 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Moteur actuel,ES,Eversource Energy,achat,998.5,71.56
 2026-11-17,Moteur actuel,HEN3.DE,Henkel AG & Co. KGaA,achat,998.5,88.3
 2026-11-17,Moteur actuel,RED.MC,"Redeia Corporación, S.A.",achat,998.5,16.12
-2026-12-01,Moteur actuel,AC.PA,Accor SA,vente,940.7,49.48
-2026-12-01,Moteur actuel,AD.AS,Koninklijke Ahold Delhaize N.V.,vente,1009.3,35.52
-2026-12-01,Moteur actuel,ALV.DE,Allianz SE,vente,1000.43,467.4
-2026-12-01,Moteur actuel,AMS.MC,"Amadeus IT Group, S.A.",vente,1016.56,63.04
-2026-12-01,Moteur actuel,BVI.PA,Bureau Veritas SA,achat,996.93,32.27
-2026-12-01,Moteur actuel,CBOE,Cboe Global Markets,vente,970.06,358.65
-2026-12-01,Moteur actuel,CHRW,C.H. Robinson,achat,996.93,143.68
-2026-12-01,Moteur actuel,COST,Costco,vente,998.48,1079.73
-2026-12-01,Moteur actuel,DIS,Walt Disney Company (The),achat,996.93,128.59
-2026-12-01,Moteur actuel,DRI,Darden Restaurants,achat,996.93,244.26
-2026-12-01,Moteur actuel,EN.PA,Bouygues SA,vente,998.27,43.73
-2026-12-01,Moteur actuel,ES,Eversource Energy,vente,1008.83,72.3
-2026-12-01,Moteur actuel,HEN3.DE,Henkel AG & Co. KGaA,vente,1001.21,88.54
-2026-12-01,Moteur actuel,LSEG.L,London Stock Exchange Group plc,achat,996.93,10570.0
-2026-12-01,Moteur actuel,MGM,MGM Resorts,achat,996.93,34.74
-2026-12-01,Moteur actuel,PCG,PG&E Corporation,achat,996.93,14.32
-2026-12-01,Moteur actuel,RED.MC,"Redeia Corporación, S.A.",vente,55.46,16.99
-2026-12-01,Moteur actuel,SAN.PA,Sanofi,achat,996.93,98.8
-2026-12-01,Moteur actuel,WTW,Willis Towers Watson,achat,996.93,356.16
+2026-12-01,Moteur actuel,AC.PA,Accor SA,vente,942.99,49.6
+2026-12-01,Moteur actuel,AD.AS,Koninklijke Ahold Delhaize N.V.,vente,1003.61,35.32
+2026-12-01,Moteur actuel,ALV.DE,Allianz SE,vente,996.57,465.6
+2026-12-01,Moteur actuel,AMS.MC,"Amadeus IT Group, S.A.",vente,1011.4,62.72
+2026-12-01,Moteur actuel,BVI.PA,Bureau Veritas SA,achat,996.31,32.49
+2026-12-01,Moteur actuel,CBOE,Cboe Global Markets,vente,984.32,363.92
+2026-12-01,Moteur actuel,CHRW,C.H. Robinson,achat,996.31,145.48
+2026-12-01,Moteur actuel,COST,Costco,vente,996.01,1077.0601
+2026-12-01,Moteur actuel,DIS,Walt Disney Company (The),achat,996.31,130.98
+2026-12-01,Moteur actuel,DRI,Darden Restaurants,achat,996.31,243.26
+2026-12-01,Moteur actuel,EN.PA,Bouygues SA,vente,1001.7,43.88
+2026-12-01,Moteur actuel,ES,Eversource Energy,vente,1001.01,71.74
+2026-12-01,Moteur actuel,HEN3.DE,Henkel AG & Co. KGaA,vente,999.4,88.38
+2026-12-01,Moteur actuel,LSEG.L,London Stock Exchange Group plc,achat,996.31,10540.0
+2026-12-01,Moteur actuel,MGM,MGM Resorts,achat,996.31,34.34
+2026-12-01,Moteur actuel,PCG,PG&E Corporation,achat,996.31,14.43
+2026-12-01,Moteur actuel,RED.MC,"Redeia Corporación, S.A.",vente,56.7,17.0
+2026-12-01,Moteur actuel,SAN.PA,Sanofi,achat,996.31,100.44
+2026-12-01,Moteur actuel,WTW,Willis Towers Watson,achat,996.31,349.3
 2026-11-17,Momentum,ABN.AS,ABN AMRO Bank N.V.,achat,714.58,41.41
 2026-11-17,Momentum,ABNB,Airbnb,achat,445.22,180.94
 2026-11-17,Momentum,CRL,Charles River Laboratories,achat,392.19,332.16

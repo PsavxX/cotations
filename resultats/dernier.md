@@ -1,4 +1,4 @@
-# Scan du 2026-12-01
+# Scan du 2026-12-02
 
 **788 valeurs analysees** · horizon 5 a 10 seances · seuil de publication 6/10 · au plus 3 valeurs par secteur et par cote
 
@@ -8,41 +8,41 @@
 
 | # | Valeur | Nom | Secteur | Cours | Surete | Score | 5 s. | 20 s. | RSI | R² | Ampl./j |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **DIS** | Walt Disney Company (The) | Communication Services | 128,59 | **9/10** | +0,766 | +8,99 % | +15,91 % | 72 | 0,69 | 1,86 % |
-| 2 | **RED.MC** | Redeia Corporación, S.A. | Utilities | 16,99 | **9/10** | +0,607 | +1,19 % | +11,05 % | 75 | 0,88 | 1,13 % |
-| 3 | **SAN.PA** | Sanofi | Health Care | 98,80 | **8/10** | +0,825 | +5,58 % | +22,01 % | 79 | 0,65 | 2,72 % |
-| 4 | **LSEG.L** | London Stock Exchange Group plc | Financials | 10570,00 | **8/10** | +0,821 | +6,10 % | +11,80 % | 76 | 0,60 | 1,69 % |
-| 5 | **BVI.PA** | Bureau Veritas SA | Industrials | 32,27 | **8/10** | +0,784 | +8,18 % | +10,70 % | 73 | 0,48 | 1,75 % |
-| 6 | **WTW** | Willis Towers Watson | Financials | 356,16 | **8/10** | +0,774 | +7,60 % | +9,78 % | 69 | 0,52 | 1,57 % |
-| 7 | **CHRW** | C.H. Robinson | Industrials | 143,68 | **8/10** | +0,704 | +7,22 % | +15,30 % | 58 | 0,73 | 2,31 % |
-| 8 | **DRI** | Darden Restaurants | Consumer Discretionary | 244,26 | **8/10** | +0,690 | +8,20 % | +10,94 % | 68 | 0,67 | 2,02 % |
-| 9 | **PCG** | PG&E Corporation | Utilities | 14,32 | **8/10** | +0,656 | +3,92 % | +8,65 % | 66 | 0,75 | 1,40 % |
-| 10 | **CPG.L** | Compass Group PLC | Consumer Discretionary | 35,82 | **8/10** | +0,633 | +1,67 % | +6,93 % | 66 | 0,51 | 1,52 % |
+| 1 | **LSEG.L** | London Stock Exchange Group plc | Financials | 10660,00 | **9/10** | +0,840 | +7,16 % | +8,89 % | 77 | 0,73 | 1,55 % |
+| 2 | **DIS** | Walt Disney Company (The) | Communication Services | 130,31 | **9/10** | +0,833 | +6,36 % | +14,12 % | 73 | 0,69 | 1,88 % |
+| 3 | **PCG** | PG&E Corporation | Utilities | 14,66 | **9/10** | +0,691 | +3,07 % | +10,29 % | 70 | 0,86 | 1,42 % |
+| 4 | **HO.PA** | Thales S.A. | Industrials | 246,60 | **8/10** | +0,808 | +8,82 % | +8,87 % | 68 | 0,48 | 1,64 % |
+| 5 | **GMAB.CO** | Genmab A/S | Health Care | 4051,00 | **8/10** | +0,799 | +7,43 % | +13,22 % | 75 | 0,53 | 2,37 % |
+| 6 | **VRSN** | Verisign | Information Technology | 336,30 | **8/10** | +0,788 | +6,00 % | +7,42 % | 77 | 0,42 | 1,22 % |
+| 7 | **BVI.PA** | Bureau Veritas SA | Industrials | 32,51 | **8/10** | +0,743 | +2,23 % | +8,73 % | 74 | 0,55 | 1,71 % |
+| 8 | **IPN.PA** | Ipsen S.A. | Health Care | 178,50 | **8/10** | +0,729 | +7,47 % | +14,57 % | 78 | 0,55 | 1,32 % |
+| 9 | **EXPD** | Expeditors International | Industrials | 206,32 | **8/10** | +0,695 | +4,73 % | +1,40 % | 67 | 0,53 | 2,00 % |
+| 10 | **WTW** | Willis Towers Watson | Financials | 354,19 | **8/10** | +0,617 | +2,14 % | +8,10 % | 65 | 0,55 | 1,67 % |
 
 ## Orientees a la baisse (10)
 
 | # | Valeur | Nom | Secteur | Cours | Surete | Score | 5 s. | 20 s. | RSI | R² | Ampl./j |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **MNST** | Monster Beverage | Consumer Staples | 42,37 | **9/10** | -0,684 | -3,02 % | -10,50 % | 36 | 0,88 | 1,85 % |
-| 2 | **VEEV** | Veeva Systems | Health Care | 264,85 | **9/10** | -0,668 | -0,51 % | -15,37 % | 31 | 0,81 | 1,94 % |
-| 3 | **EL.PA** | EssilorLuxottica Société anonyme | Health Care | 165,70 | **9/10** | -0,668 | -5,40 % | -10,07 % | 38 | 0,92 | 1,66 % |
-| 4 | **MONC.MI** | Moncler S.p.A. | Consumer Discretionary | 39,38 | **9/10** | -0,650 | -2,93 % | -12,25 % | 33 | 0,91 | 2,07 % |
-| 5 | **DSY.PA** | Dassault Systèmes SE | Information Technology | 22,22 | **9/10** | -0,633 | -0,63 % | -11,05 % | 38 | 0,84 | 2,05 % |
-| 6 | **PUM.DE** | PUMA SE | Consumer Discretionary | 22,88 | **9/10** | -0,610 | -0,74 % | -12,90 % | 34 | 0,92 | 1,83 % |
-| 7 | **PM** | Philip Morris International | Consumer Staples | 182,96 | **9/10** | -0,603 | -0,61 % | -12,37 % | 36 | 0,83 | 1,70 % |
-| 8 | **EBAY** | eBay Inc. | Consumer Discretionary | 109,39 | **8/10** | -0,796 | -5,36 % | -10,07 % | 36 | 0,66 | 2,28 % |
-| 9 | **WST** | West Pharmaceutical Services | Health Care | 370,77 | **8/10** | -0,788 | -5,00 % | -10,09 % | 37 | 0,44 | 1,99 % |
-| 10 | **AKE.PA** | Arkema S.A. | Materials | 53,60 | **8/10** | -0,615 | -1,11 % | -5,13 % | 38 | 0,74 | 1,56 % |
+| 1 | **EBAY** | eBay Inc. | Consumer Discretionary | 109,99 | **9/10** | -0,752 | -3,32 % | -7,28 % | 38 | 0,88 | 2,27 % |
+| 2 | **MSFT** | Microsoft | Information Technology | 472,13 | **9/10** | -0,727 | -4,84 % | -9,20 % | 33 | 0,92 | 2,32 % |
+| 3 | **CI** | Cigna | Health Care | 269,96 | **9/10** | -0,629 | -1,83 % | -8,62 % | 37 | 0,83 | 1,88 % |
+| 4 | **ROST** | Ross Stores | Consumer Discretionary | 210,26 | **8/10** | -0,755 | -7,04 % | -9,21 % | 38 | 0,73 | 2,86 % |
+| 5 | **WST** | West Pharmaceutical Services | Health Care | 372,56 | **8/10** | -0,707 | -4,16 % | -8,40 % | 38 | 0,59 | 2,00 % |
+| 6 | **MDT** | Medtronic | Health Care | 94,13 | **8/10** | -0,580 | -2,08 % | -4,80 % | 40 | 0,83 | 2,06 % |
+| 7 | **WDAY** | Workday, Inc. | Information Technology | 175,83 | **8/10** | -0,578 | -1,90 % | -11,17 % | 39 | 0,72 | 2,22 % |
+| 8 | **SAP.DE** | SAP SE | Information Technology | 189,08 | **8/10** | -0,572 | -0,39 % | -11,77 % | 39 | 0,67 | 2,03 % |
+| 9 | **MONC.MI** | Moncler S.p.A. | Consumer Discretionary | 39,90 | **8/10** | -0,551 | -0,94 % | -14,93 % | 36 | 0,88 | 1,73 % |
+| 10 | **SYF** | Synchrony Financial | Financials | 68,15 | **8/10** | -0,433 | +0,35 % | -8,94 % | 39 | 0,87 | 1,19 % |
 
 ## Repartition des notes
 
 | Surete | 9/10 | 8/10 | 7/10 | 6/10 | 5/10 | 4/10 | 3/10 | 2/10 | 1/10 |
 |---|---|---|---|---|---|---|---|---|---|
-| Valeurs | 9 | 22 | 29 | 65 | 84 | 130 | 238 | 189 | 22 |
+| Valeurs | 6 | 27 | 29 | 54 | 88 | 175 | 216 | 181 | 12 |
 
 ## Ecartees par le plafond sectoriel
 
-CI (plafond de 3 valeurs « Health Care » atteint), NOVN.SW (plafond de 3 valeurs « Health Care » atteint), PRX.AS (plafond de 3 valeurs « Consumer Discretionary » atteint), MDT (plafond de 3 valeurs « Health Care » atteint), KER.PA (plafond de 3 valeurs « Consumer Discretionary » atteint), HAS (plafond de 3 valeurs « Consumer Discretionary » atteint), RMS.PA (plafond de 3 valeurs « Consumer Discretionary » atteint), WSM (plafond de 3 valeurs « Consumer Discretionary » atteint), ELV (plafond de 3 valeurs « Health Care » atteint), ROST (plafond de 3 valeurs « Consumer Discretionary » atteint), PODD (plafond de 3 valeurs « Health Care » atteint), UNH (plafond de 3 valeurs « Health Care » atteint), DVA (plafond de 3 valeurs « Health Care » atteint)
+CHRW (plafond de 3 valeurs « Industrials » atteint), LDO.MI (plafond de 3 valeurs « Industrials » atteint), NOC (plafond de 3 valeurs « Industrials » atteint), EXPN.L (plafond de 3 valeurs « Industrials » atteint), ODFL (plafond de 3 valeurs « Industrials » atteint), DG.PA (plafond de 3 valeurs « Industrials » atteint), VOLV-B.ST (plafond de 3 valeurs « Industrials » atteint), JBHT (plafond de 3 valeurs « Industrials » atteint), UPS (plafond de 3 valeurs « Industrials » atteint), PCAR (plafond de 3 valeurs « Industrials » atteint), VIE.PA (plafond de 3 valeurs « Industrials » atteint), VEEV (plafond de 3 valeurs « Health Care » atteint), EL.PA (plafond de 3 valeurs « Health Care » atteint), PUM.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), GRF.MC (plafond de 3 valeurs « Health Care » atteint), INTU (plafond de 3 valeurs « Information Technology » atteint), LVS (plafond de 3 valeurs « Consumer Discretionary » atteint), ELV (plafond de 3 valeurs « Health Care » atteint), ADBE (plafond de 3 valeurs « Information Technology » atteint), COO (plafond de 3 valeurs « Health Care » atteint), DVA (plafond de 3 valeurs « Health Care » atteint), GDDY (plafond de 3 valeurs « Information Technology » atteint), KER.PA (plafond de 3 valeurs « Consumer Discretionary » atteint), WSM (plafond de 3 valeurs « Consumer Discretionary » atteint), UHS (plafond de 3 valeurs « Health Care » atteint), HCA (plafond de 3 valeurs « Health Care » atteint), LEN (plafond de 3 valeurs « Consumer Discretionary » atteint), PODD (plafond de 3 valeurs « Health Care » atteint), ISRG (plafond de 3 valeurs « Health Care » atteint), ACN (plafond de 3 valeurs « Information Technology » atteint), PRX.AS (plafond de 3 valeurs « Consumer Discretionary » atteint), MBG.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), SOLV (plafond de 3 valeurs « Health Care » atteint), HAS (plafond de 3 valeurs « Consumer Discretionary » atteint), NOW (plafond de 3 valeurs « Information Technology » atteint)
 
 ## Non analysees (15)
 
