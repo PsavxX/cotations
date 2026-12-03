@@ -6,20 +6,20 @@ Chaque valeur publiee est comparee au cours observe 5 et 10 seances plus tard. Â
 
 | Perimetre | Paris evalues | Sens correct | Rendement moyen du pari |
 |---|---|---|---|
-| Tous | 187 | 41,7 % | -0,55 % |
-| Paris a la hausse | 92 | 40,2 % | -0,79 % |
-| Paris a la baisse | 95 | 43,2 % | -0,31 % |
-| Surete 8-10 | 180 | 40,6 % | -0,77 % |
+| Tous | 206 | 43,7 % | -0,51 % |
+| Paris a la hausse | 101 | 41,6 % | -0,82 % |
+| Paris a la baisse | 105 | 45,7 % | -0,22 % |
+| Surete 8-10 | 199 | 42,7 % | -0,72 % |
 | Surete 6-7 | 7 | 71,4 % | +5,34 % |
 
 ## A 10 seances
 
 | Perimetre | Paris evalues | Sens correct | Rendement moyen du pari |
 |---|---|---|---|
-| Tous | 87 | 51,7 % | +0,56 % |
-| Paris a la hausse | 46 | 47,8 % | -0,40 % |
-| Paris a la baisse | 41 | 56,1 % | +1,64 % |
-| Surete 8-10 | 85 | 50,6 % | +0,35 % |
+| Tous | 106 | 56,6 % | +0,72 % |
+| Paris a la hausse | 56 | 55,4 % | +0,16 % |
+| Paris a la baisse | 50 | 58,0 % | +1,36 % |
+| Surete 8-10 | 104 | 55,8 % | +0,55 % |
 | Surete 6-7 | 2 | 100,0 % | +9,71 % |
 
-10 scans evalues. Tant que ce nombre est faible, ces chiffres indiquent une direction, ils ne prouvent rien : voir `backtest.md` pour le test sur tout l'historique.
+11 scans evalues. Tant que ce nombre est faible, ces chiffres indiquent une direction, ils ne prouvent rien : voir `backtest.md` pour le test sur tout l'historique.

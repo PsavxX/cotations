@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-03",
+ "valeurs_analysees": 788,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "EXPD",
+   "nom": "Expeditors International",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 207.94,
+   "score_final": 0.7733
+  },
+  {
+   "ticker": "DIS",
+   "nom": "Walt Disney Company (The)",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 129.91,
+   "score_final": 0.7717
+  },
+  {
+   "ticker": "PCG",
+   "nom": "PG&E Corporation",
+   "secteur": "Utilities",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 14.64,
+   "score_final": 0.6781
+  },
+  {
+   "ticker": "CHRW",
+   "nom": "C.H. Robinson",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 147.75,
+   "score_final": 0.6548
+  },
+  {
+   "ticker": "LI.PA",
+   "nom": "Klépierre SA",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 39.24,
+   "score_final": 0.5998
+  },
+  {
+   "ticker": "HO.PA",
+   "nom": "Thales S.A.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 258.7,
+   "score_final": 0.9046
+  },
+  {
+   "ticker": "GMAB.CO",
+   "nom": "Genmab A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 4134.0,
+   "score_final": 0.8506
+  },
+  {
+   "ticker": "SAN.PA",
+   "nom": "Sanofi",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 100.44,
+   "score_final": 0.7258
+  },
+  {
+   "ticker": "LYV",
+   "nom": "Live Nation Entertainment",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 189.4,
+   "score_final": 0.643
+  },
+  {
+   "ticker": "TGT",
+   "nom": "Target Corporation",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 175.93,
+   "score_final": 0.6252
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "EBAY",
+   "nom": "eBay Inc.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 107.39,
+   "score_final": -0.8609
+  },
+  {
+   "ticker": "ROST",
+   "nom": "Ross Stores",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 206.81,
+   "score_final": -0.8338
+  },
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 467.11,
+   "score_final": -0.7796
+  },
+  {
+   "ticker": "GDDY",
+   "nom": "GoDaddy",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 98.15,
+   "score_final": -0.7275
+  },
+  {
+   "ticker": "BAER.SW",
+   "nom": "Julius Bär Gruppe AG",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 62.12,
+   "score_final": -0.6784
+  },
+  {
+   "ticker": "MDT",
+   "nom": "Medtronic",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 92.97,
+   "score_final": -0.6315
+  },
+  {
+   "ticker": "SYF",
+   "nom": "Synchrony Financial",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 66.55,
+   "score_final": -0.5995
+  },
+  {
+   "ticker": "LVS",
+   "nom": "Las Vegas Sands",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 35.59,
+   "score_final": -0.8122
+  },
+  {
+   "ticker": "COO",
+   "nom": "Cooper Companies (The)",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 57.78,
+   "score_final": -0.7414
+  },
+  {
+   "ticker": "UHS",
+   "nom": "Universal Health Services",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 175.7,
+   "score_final": -0.7356
+  }
+ ]
+}

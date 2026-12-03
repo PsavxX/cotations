@@ -2,7 +2,7 @@
  "version": 1,
  "empreinte": "f38e0688ad",
  "debut_test": "2026-11-16",
- "donnees_jusqua": "2026-12-02",
+ "donnees_jusqua": "2026-12-03",
  "regles": {
   "version": 1,
   "fige_le": "2026-11-14",
@@ -50,59 +50,59 @@
    "valeur": 27231.494606619774,
    "total": 1.7231494606619773,
    "annuel": 0.0968801456585946,
-   "annuel_ref": 0.1757915354065922,
-   "ecart_annuel": -0.0789113897479976,
-   "volatilite": 0.15238174290405784,
+   "annuel_ref": 0.17579153540659198,
+   "ecart_annuel": -0.07891138974799738,
+   "volatilite": 0.15238174290405787,
    "pire_baisse": -0.24329094642464055,
-   "pire_baisse_ref": -0.3718517356569425,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.38461538461538464,
-   "t_mensuel": -1.8298861103310038,
+   "t_mensuel": -1.8298861103310025,
    "annualise": true
   },
   "momentum": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 78911.19354500505,
-   "total": 6.891119354500505,
-   "annuel": 0.21006912200470174,
-   "annuel_ref": 0.1757915354065922,
-   "ecart_annuel": 0.03427758659810953,
-   "volatilite": 0.21430550119734168,
+   "valeur": 79623.0636018542,
+   "total": 6.96230636018542,
+   "annuel": 0.21107263936726706,
+   "annuel_ref": 0.17579153540659198,
+   "ecart_annuel": 0.035281103960675075,
+   "volatilite": 0.21424582387418045,
    "pire_baisse": -0.39875735892546826,
-   "pire_baisse_ref": -0.3718517356569425,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.5153846153846153,
-   "t_mensuel": 1.010866942186241,
+   "t_mensuel": 1.033904537464901,
    "annualise": true
   },
   "momentum_filtre": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 61945.44855266043,
-   "total": 5.194544855266043,
-   "annuel": 0.18333102381802568,
-   "annuel_ref": 0.1757915354065922,
-   "ecart_annuel": 0.0075394884114334815,
-   "volatilite": 0.18371632449388814,
-   "pire_baisse": -0.31492522679683577,
-   "pire_baisse_ref": -0.3718517356569425,
+   "valeur": 61534.07723868851,
+   "total": 5.153407723868851,
+   "annuel": 0.18260346596347232,
+   "annuel_ref": 0.17579153540659198,
+   "ecart_annuel": 0.006811930556880341,
+   "volatilite": 0.18373698495483418,
+   "pire_baisse": -0.32004757667751615,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.5,
-   "t_mensuel": 0.20872264253672315,
+   "t_mensuel": 0.19419337424104283,
    "annualise": true
   },
   "marche": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 57801.082312040955,
-   "total": 4.780108231204095,
-   "annuel": 0.1757915354065922,
-   "annuel_ref": 0.1757915354065922,
+   "valeur": 57801.08231204093,
+   "total": 4.7801082312040934,
+   "annuel": 0.17579153540659198,
+   "annuel_ref": 0.17579153540659198,
    "ecart_annuel": 0.0,
-   "volatilite": 0.1605775362946312,
-   "pire_baisse": -0.3718517356569425,
-   "pire_baisse_ref": -0.3718517356569425,
+   "volatilite": 0.16057753629463117,
+   "pire_baisse": -0.37185173565694263,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.0,
    "t_mensuel": NaN,
@@ -112,13 +112,13 @@
  "direct": {
   "moteur": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-02",
-   "valeur": 9980.241124880857,
-   "total": -0.0019758875119143537,
-   "annuel": -0.0019758875119143537,
-   "annuel_ref": 0.01464270157318226,
-   "ecart_annuel": -0.016618589085096613,
-   "volatilite": 0.12506023951386636,
+   "jusqua": "2026-12-03",
+   "valeur": 9950.774073928395,
+   "total": -0.0049225926071605475,
+   "annuel": -0.0049225926071605475,
+   "annuel_ref": 0.01451899260729661,
+   "ecart_annuel": -0.019441585214457158,
+   "volatilite": 0.12079513046607761,
    "pire_baisse": -0.029187992891720582,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
@@ -127,46 +127,46 @@
    "annualise": false,
    "positions": [
     {
+     "ticker": "CHRW",
+     "nom": "C.H. Robinson",
+     "secteur": "Industrials",
+     "poids": 0.1017
+    },
+    {
      "ticker": "PCG",
      "nom": "PG&E Corporation",
      "secteur": "Utilities",
-     "poids": 0.1014
+     "poids": 0.1016
     },
     {
      "ticker": "WTW",
      "nom": "Willis Towers Watson",
      "secteur": "Financials",
-     "poids": 0.1012
-    },
-    {
-     "ticker": "LSEG.L",
-     "nom": "London Stock Exchange Group plc",
-     "secteur": "Financials",
-     "poids": 0.101
-    },
-    {
-     "ticker": "SAN.PA",
-     "nom": "Sanofi",
-     "secteur": "Health Care",
-     "poids": 0.1002
-    },
-    {
-     "ticker": "DRI",
-     "nom": "Darden Restaurants",
-     "secteur": "Consumer Discretionary",
-     "poids": 0.1
+     "poids": 0.1013
     },
     {
      "ticker": "BVI.PA",
      "nom": "Bureau Veritas SA",
      "secteur": "Industrials",
-     "poids": 0.0999
+     "poids": 0.1005
     },
     {
-     "ticker": "CHRW",
-     "nom": "C.H. Robinson",
-     "secteur": "Industrials",
-     "poids": 0.0997
+     "ticker": "DRI",
+     "nom": "Darden Restaurants",
+     "secteur": "Consumer Discretionary",
+     "poids": 0.1004
+    },
+    {
+     "ticker": "SAN.PA",
+     "nom": "Sanofi",
+     "secteur": "Health Care",
+     "poids": 0.1001
+    },
+    {
+     "ticker": "RED.MC",
+     "nom": "Redeia Corporación, S.A.",
+     "secteur": "Utilities",
+     "poids": 0.0994
     },
     {
      "ticker": "DIS",
@@ -175,29 +175,29 @@
      "poids": 0.0993
     },
     {
+     "ticker": "LSEG.L",
+     "nom": "London Stock Exchange Group plc",
+     "secteur": "Financials",
+     "poids": 0.0981
+    },
+    {
      "ticker": "MGM",
      "nom": "MGM Resorts",
      "secteur": "Consumer Discretionary",
-     "poids": 0.0988
-    },
-    {
-     "ticker": "RED.MC",
-     "nom": "Redeia Corporación, S.A.",
-     "secteur": "Utilities",
-     "poids": 0.0986
+     "poids": 0.0976
     }
    ],
    "liquidites": 0.0
   },
   "momentum": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-02",
-   "valeur": 10073.808232675681,
-   "total": 0.00738082326756806,
-   "annuel": 0.00738082326756806,
-   "annuel_ref": 0.01464270157318226,
-   "ecart_annuel": -0.0072618783056142,
-   "volatilite": 0.22953973440885075,
+   "jusqua": "2026-12-03",
+   "valeur": 10147.678291620701,
+   "total": 0.01476782916207009,
+   "annuel": 0.01476782916207009,
+   "annuel_ref": 0.01451899260729661,
+   "ecart_annuel": 0.00024883655477347943,
+   "volatilite": 0.2266166141530199,
    "pire_baisse": -0.050468772363602143,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
@@ -209,61 +209,61 @@
      "ticker": "DSFIR.AS",
      "nom": "DSM-Firmenich AG",
      "secteur": "Materials",
-     "poids": 0.0752
+     "poids": 0.0756
     },
     {
      "ticker": "MB.MI",
      "nom": "Mediobanca Banca di Credito Finanziario S.p.A.",
      "secteur": "Financials",
-     "poids": 0.0728
-    },
-    {
-     "ticker": "ABN.AS",
-     "nom": "ABN AMRO Bank N.V.",
-     "secteur": "Financials",
-     "poids": 0.0682
+     "poids": 0.0714
     },
     {
      "ticker": "TGT",
      "nom": "Target Corporation",
      "secteur": "Consumer Staples",
-     "poids": 0.0674
+     "poids": 0.0682
+    },
+    {
+     "ticker": "ABN.AS",
+     "nom": "ABN AMRO Bank N.V.",
+     "secteur": "Financials",
+     "poids": 0.0677
     },
     {
      "ticker": "DEMANT.CO",
      "nom": "Demant A/S",
      "secteur": "Health Care",
-     "poids": 0.0647
-    },
-    {
-     "ticker": "WPP.L",
-     "nom": "WPP plc",
-     "secteur": "Communication Services",
-     "poids": 0.0574
+     "poids": 0.0642
     },
     {
      "ticker": "MAERSK-B.CO",
      "nom": "A.P. Møller - Mærsk A/S",
      "secteur": "Industrials",
-     "poids": 0.0565
+     "poids": 0.0561
+    },
+    {
+     "ticker": "WPP.L",
+     "nom": "WPP plc",
+     "secteur": "Communication Services",
+     "poids": 0.0559
     },
     {
      "ticker": "REP.MC",
      "nom": "Repsol, S.A.",
      "secteur": "Energy",
-     "poids": 0.0539
+     "poids": 0.0528
     },
     {
      "ticker": "PSX",
      "nom": "Phillips 66",
      "secteur": "Energy",
-     "poids": 0.0533
+     "poids": 0.0527
     },
     {
      "ticker": "EDEN.PA",
      "nom": "Edenred SE",
      "secteur": "Financials",
-     "poids": 0.0532
+     "poids": 0.0524
     },
     {
      "ticker": "HUM",
@@ -275,68 +275,68 @@
      "ticker": "RVTY",
      "nom": "Revvity",
      "secteur": "Health Care",
-     "poids": 0.0467
+     "poids": 0.0459
     },
     {
      "ticker": "ABNB",
      "nom": "Airbnb",
      "secteur": "Consumer Discretionary",
-     "poids": 0.0449
+     "poids": 0.0442
     },
     {
      "ticker": "MPC",
      "nom": "Marathon Petroleum",
      "secteur": "Energy",
-     "poids": 0.0435
-    },
-    {
-     "ticker": "CRL",
-     "nom": "Charles River Laboratories",
-     "secteur": "Health Care",
-     "poids": 0.0425
+     "poids": 0.0428
     },
     {
      "ticker": "VLO",
      "nom": "Valero Energy",
      "secteur": "Energy",
-     "poids": 0.0423
+     "poids": 0.0425
+    },
+    {
+     "ticker": "CRL",
+     "nom": "Charles River Laboratories",
+     "secteur": "Health Care",
+     "poids": 0.0418
     },
     {
      "ticker": "NTAP",
      "nom": "NetApp",
      "secteur": "Information Technology",
-     "poids": 0.0348
+     "poids": 0.0362
     },
     {
      "ticker": "CRWD",
      "nom": "CrowdStrike",
      "secteur": "Information Technology",
-     "poids": 0.0266
+     "poids": 0.0312
     },
     {
      "ticker": "HPE",
      "nom": "Hewlett Packard Enterprise",
      "secteur": "Information Technology",
-     "poids": 0.0254
+     "poids": 0.0264
     },
     {
      "ticker": "DELL",
      "nom": "Dell Technologies",
      "secteur": "Information Technology",
-     "poids": 0.0233
+     "poids": 0.0246
     }
    ],
    "liquidites": 0.0
   },
   "momentum_filtre": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-02",
-   "valeur": 10073.808232675681,
-   "total": 0.00738082326756806,
-   "annuel": 0.00738082326756806,
-   "annuel_ref": 0.01464270157318226,
-   "ecart_annuel": -0.0072618783056142,
-   "volatilite": 0.22953973440885075,
+   "jusqua": "2026-12-03",
+   "valeur": 10147.678291620701,
+   "total": 0.01476782916207009,
+   "annuel": 0.01476782916207009,
+   "annuel_ref": 0.01451899260729661,
+   "ecart_annuel": 0.00024883655477347943,
+   "volatilite": 0.2266166141530199,
    "pire_baisse": -0.050468772363602143,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
@@ -348,61 +348,61 @@
      "ticker": "DSFIR.AS",
      "nom": "DSM-Firmenich AG",
      "secteur": "Materials",
-     "poids": 0.0752
+     "poids": 0.0756
     },
     {
      "ticker": "MB.MI",
      "nom": "Mediobanca Banca di Credito Finanziario S.p.A.",
      "secteur": "Financials",
-     "poids": 0.0728
-    },
-    {
-     "ticker": "ABN.AS",
-     "nom": "ABN AMRO Bank N.V.",
-     "secteur": "Financials",
-     "poids": 0.0682
+     "poids": 0.0714
     },
     {
      "ticker": "TGT",
      "nom": "Target Corporation",
      "secteur": "Consumer Staples",
-     "poids": 0.0674
+     "poids": 0.0682
+    },
+    {
+     "ticker": "ABN.AS",
+     "nom": "ABN AMRO Bank N.V.",
+     "secteur": "Financials",
+     "poids": 0.0677
     },
     {
      "ticker": "DEMANT.CO",
      "nom": "Demant A/S",
      "secteur": "Health Care",
-     "poids": 0.0647
-    },
-    {
-     "ticker": "WPP.L",
-     "nom": "WPP plc",
-     "secteur": "Communication Services",
-     "poids": 0.0574
+     "poids": 0.0642
     },
     {
      "ticker": "MAERSK-B.CO",
      "nom": "A.P. Møller - Mærsk A/S",
      "secteur": "Industrials",
-     "poids": 0.0565
+     "poids": 0.0561
+    },
+    {
+     "ticker": "WPP.L",
+     "nom": "WPP plc",
+     "secteur": "Communication Services",
+     "poids": 0.0559
     },
     {
      "ticker": "REP.MC",
      "nom": "Repsol, S.A.",
      "secteur": "Energy",
-     "poids": 0.0539
+     "poids": 0.0528
     },
     {
      "ticker": "PSX",
      "nom": "Phillips 66",
      "secteur": "Energy",
-     "poids": 0.0533
+     "poids": 0.0527
     },
     {
      "ticker": "EDEN.PA",
      "nom": "Edenred SE",
      "secteur": "Financials",
-     "poids": 0.0532
+     "poids": 0.0524
     },
     {
      "ticker": "HUM",
@@ -414,68 +414,68 @@
      "ticker": "RVTY",
      "nom": "Revvity",
      "secteur": "Health Care",
-     "poids": 0.0467
+     "poids": 0.0459
     },
     {
      "ticker": "ABNB",
      "nom": "Airbnb",
      "secteur": "Consumer Discretionary",
-     "poids": 0.0449
+     "poids": 0.0442
     },
     {
      "ticker": "MPC",
      "nom": "Marathon Petroleum",
      "secteur": "Energy",
-     "poids": 0.0435
-    },
-    {
-     "ticker": "CRL",
-     "nom": "Charles River Laboratories",
-     "secteur": "Health Care",
-     "poids": 0.0425
+     "poids": 0.0428
     },
     {
      "ticker": "VLO",
      "nom": "Valero Energy",
      "secteur": "Energy",
-     "poids": 0.0423
+     "poids": 0.0425
+    },
+    {
+     "ticker": "CRL",
+     "nom": "Charles River Laboratories",
+     "secteur": "Health Care",
+     "poids": 0.0418
     },
     {
      "ticker": "NTAP",
      "nom": "NetApp",
      "secteur": "Information Technology",
-     "poids": 0.0348
+     "poids": 0.0362
     },
     {
      "ticker": "CRWD",
      "nom": "CrowdStrike",
      "secteur": "Information Technology",
-     "poids": 0.0266
+     "poids": 0.0312
     },
     {
      "ticker": "HPE",
      "nom": "Hewlett Packard Enterprise",
      "secteur": "Information Technology",
-     "poids": 0.0254
+     "poids": 0.0264
     },
     {
      "ticker": "DELL",
      "nom": "Dell Technologies",
      "secteur": "Information Technology",
-     "poids": 0.0233
+     "poids": 0.0246
     }
    ],
    "liquidites": 0.0
   },
   "marche": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-02",
-   "valeur": 10146.427015731822,
-   "total": 0.01464270157318226,
-   "annuel": 0.01464270157318226,
-   "annuel_ref": 0.01464270157318226,
+   "jusqua": "2026-12-03",
+   "valeur": 10145.189926072966,
+   "total": 0.01451899260729661,
+   "annuel": 0.01451899260729661,
+   "annuel_ref": 0.01451899260729661,
    "ecart_annuel": 0.0,
-   "volatilite": 0.22615648618427373,
+   "volatilite": 0.2178172965569093,
    "pire_baisse": -0.05416849654041922,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
