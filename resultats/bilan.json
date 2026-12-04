@@ -1,26 +1,26 @@
 {
- "scans": 11,
+ "scans": 12,
  "tableaux": {
   "5_seances": {
    "Tous": {
-    "n": 206,
-    "sens_correct": 43.7,
+    "n": 217,
+    "sens_correct": 44.7,
     "pari_moyen": -0.51
    },
    "Paris a la hausse": {
-    "n": 101,
-    "sens_correct": 41.6,
-    "pari_moyen": -0.82
+    "n": 105,
+    "sens_correct": 43.8,
+    "pari_moyen": -0.73
    },
    "Paris a la baisse": {
-    "n": 105,
-    "sens_correct": 45.7,
-    "pari_moyen": -0.22
+    "n": 112,
+    "sens_correct": 45.5,
+    "pari_moyen": -0.3
    },
    "Surete 8-10": {
-    "n": 199,
-    "sens_correct": 42.7,
-    "pari_moyen": -0.72
+    "n": 210,
+    "sens_correct": 43.8,
+    "pari_moyen": -0.7
    },
    "Surete 6-7": {
     "n": 7,
@@ -30,14 +30,14 @@
   },
   "10_seances": {
    "Tous": {
-    "n": 106,
-    "sens_correct": 56.6,
-    "pari_moyen": 0.72
+    "n": 109,
+    "sens_correct": 57.8,
+    "pari_moyen": 0.85
    },
    "Paris a la hausse": {
-    "n": 56,
-    "sens_correct": 55.4,
-    "pari_moyen": 0.16
+    "n": 59,
+    "sens_correct": 57.6,
+    "pari_moyen": 0.41
    },
    "Paris a la baisse": {
     "n": 50,
@@ -45,9 +45,9 @@
     "pari_moyen": 1.36
    },
    "Surete 8-10": {
-    "n": 104,
-    "sens_correct": 55.8,
-    "pari_moyen": 0.55
+    "n": 107,
+    "sens_correct": 57.0,
+    "pari_moyen": 0.68
    },
    "Surete 6-7": {
     "n": 2,
