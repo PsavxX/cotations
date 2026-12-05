@@ -4,6 +4,15 @@
  "macro_appliquee": false,
  "hausse": [
   {
+   "ticker": "VRSN",
+   "nom": "Verisign",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 337.42,
+   "score_final": 0.7956
+  },
+  {
    "ticker": "BVI.PA",
    "nom": "Bureau Veritas SA",
    "secteur": "Industrials",
@@ -13,22 +22,13 @@
    "score_final": 0.7844
   },
   {
-   "ticker": "DIS",
-   "nom": "Walt Disney Company (The)",
-   "secteur": "Communication Services",
-   "sens": "HAUSSE",
-   "surete": 9,
-   "prix": 129.95,
-   "score_final": 0.7745
-  },
-  {
    "ticker": "EXPD",
    "nom": "Expeditors International",
    "secteur": "Industrials",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 207.94,
-   "score_final": 0.7733
+   "prix": 206.97,
+   "score_final": 0.7511
   },
   {
    "ticker": "CPG.L",
@@ -40,22 +40,31 @@
    "score_final": 0.7399
   },
   {
-   "ticker": "PCG",
-   "nom": "PG&E Corporation",
-   "secteur": "Utilities",
+   "ticker": "LYV",
+   "nom": "Live Nation Entertainment",
+   "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 14.64,
-   "score_final": 0.6782
+   "prix": 191.65,
+   "score_final": 0.7285
   },
   {
-   "ticker": "CHRW",
-   "nom": "C.H. Robinson",
-   "secteur": "Industrials",
+   "ticker": "DIS",
+   "nom": "Walt Disney Company (The)",
+   "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 147.75,
-   "score_final": 0.6548
+   "prix": 130.03,
+   "score_final": 0.7275
+  },
+  {
+   "ticker": "TGT",
+   "nom": "Target Corporation",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 176.84,
+   "score_final": 0.6661
   },
   {
    "ticker": "CRDA.L",
@@ -67,6 +76,15 @@
    "score_final": 0.6476
   },
   {
+   "ticker": "CHRW",
+   "nom": "C.H. Robinson",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 147.1,
+   "score_final": 0.6454
+  },
+  {
    "ticker": "LI.PA",
    "nom": "Klépierre SA",
    "secteur": "Real Estate",
@@ -74,35 +92,26 @@
    "surete": 9,
    "prix": 39.5,
    "score_final": 0.6272
-  },
-  {
-   "ticker": "GMAB.CO",
-   "nom": "Genmab A/S",
-   "secteur": "Health Care",
-   "sens": "HAUSSE",
-   "surete": 8,
-   "prix": 4114.0,
-   "score_final": 0.8245
-  },
-  {
-   "ticker": "DGE.L",
-   "nom": "Diageo plc",
-   "secteur": "Consumer Staples",
-   "sens": "HAUSSE",
-   "surete": 8,
-   "prix": 2036.0,
-   "score_final": 0.7085
   }
  ],
  "baisse": [
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 450.0,
+   "score_final": -0.8714
+  },
   {
    "ticker": "EBAY",
    "nom": "eBay Inc.",
    "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
-   "surete": 9,
-   "prix": 107.39,
-   "score_final": -0.8609
+   "surete": 10,
+   "prix": 108.01,
+   "score_final": -0.7477
   },
   {
    "ticker": "ROST",
@@ -110,26 +119,8 @@
    "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 206.81,
-   "score_final": -0.8345
-  },
-  {
-   "ticker": "MSFT",
-   "nom": "Microsoft",
-   "secteur": "Information Technology",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 467.11,
-   "score_final": -0.7799
-  },
-  {
-   "ticker": "GDDY",
-   "nom": "GoDaddy",
-   "secteur": "Information Technology",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 98.15,
-   "score_final": -0.7275
+   "prix": 205.03,
+   "score_final": -0.8353
   },
   {
    "ticker": "BAER.SW",
@@ -137,17 +128,8 @@
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 61.9,
-   "score_final": -0.6772
-  },
-  {
-   "ticker": "MDT",
-   "nom": "Medtronic",
-   "secteur": "Health Care",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 92.97,
-   "score_final": -0.6318
+   "prix": 61.82,
+   "score_final": -0.6906
   },
   {
    "ticker": "SYF",
@@ -155,8 +137,8 @@
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 66.55,
-   "score_final": -0.5995
+   "prix": 66.01,
+   "score_final": -0.6407
   },
   {
    "ticker": "GRF.MC",
@@ -168,22 +150,40 @@
    "score_final": -0.9161
   },
   {
+   "ticker": "ARE",
+   "nom": "Alexandria Real Estate Equities",
+   "secteur": "Real Estate",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 39.62,
+   "score_final": -0.8107
+  },
+  {
    "ticker": "LVS",
    "nom": "Las Vegas Sands",
    "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 35.59,
-   "score_final": -0.8124
+   "prix": 36.36,
+   "score_final": -0.7781
   },
   {
-   "ticker": "COO",
-   "nom": "Cooper Companies (The)",
-   "secteur": "Health Care",
+   "ticker": "KEY",
+   "nom": "KeyCorp",
+   "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 8,
-   "prix": 57.78,
-   "score_final": -0.7414
+   "prix": 19.22,
+   "score_final": -0.6722
+  },
+  {
+   "ticker": "ADBE",
+   "nom": "Adobe Inc.",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 218.6,
+   "score_final": -0.648
   }
  ]
 }

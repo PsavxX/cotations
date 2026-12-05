@@ -15,7 +15,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-01,Moteur actuel,AMS.MC,"Amadeus IT Group, S.A.",vente,1011.4,62.72
 2026-12-01,Moteur actuel,BVI.PA,Bureau Veritas SA,achat,996.31,32.49
 2026-12-01,Moteur actuel,CBOE,Cboe Global Markets,vente,984.32,363.92
-2026-12-01,Moteur actuel,CHRW,C.H. Robinson,achat,996.31,145.48
+2026-12-01,Moteur actuel,CHRW,C.H. Robinson,achat,996.31,144.8498
 2026-12-01,Moteur actuel,COST,Costco,vente,996.01,1077.0601
 2026-12-01,Moteur actuel,DIS,Walt Disney Company (The),achat,996.31,130.98
 2026-12-01,Moteur actuel,DRI,Darden Restaurants,achat,996.31,243.26
