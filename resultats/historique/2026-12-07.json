@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-07",
+ "valeurs_analysees": 787,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "GMAB.CO",
+   "nom": "Genmab A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 4174.0,
+   "score_final": 0.8685
+  },
+  {
+   "ticker": "BVI.PA",
+   "nom": "Bureau Veritas SA",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 32.76,
+   "score_final": 0.7661
+  },
+  {
+   "ticker": "DIS",
+   "nom": "Walt Disney Company (The)",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 132.94,
+   "score_final": 0.7504
+  },
+  {
+   "ticker": "CPG.L",
+   "nom": "Compass Group PLC",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 36.93,
+   "score_final": 0.7463
+  },
+  {
+   "ticker": "TGT",
+   "nom": "Target Corporation",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 178.7,
+   "score_final": 0.719
+  },
+  {
+   "ticker": "EXPD",
+   "nom": "Expeditors International",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 207.56,
+   "score_final": 0.714
+  },
+  {
+   "ticker": "LI.PA",
+   "nom": "Klépierre SA",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 39.4,
+   "score_final": 0.6646
+  },
+  {
+   "ticker": "CHRW",
+   "nom": "C.H. Robinson",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 146.99,
+   "score_final": 0.6497
+  },
+  {
+   "ticker": "LSEG.L",
+   "nom": "London Stock Exchange Group plc",
+   "secteur": "Financials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 10560.0,
+   "score_final": 0.646
+  },
+  {
+   "ticker": "REGN",
+   "nom": "Regeneron Pharmaceuticals",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 1035.23,
+   "score_final": 0.788
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "ROST",
+   "nom": "Ross Stores",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 196.77,
+   "score_final": -0.8552
+  },
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 458.57,
+   "score_final": -0.7582
+  },
+  {
+   "ticker": "BAER.SW",
+   "nom": "Julius Bär Gruppe AG",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 61.46,
+   "score_final": -0.6796
+  },
+  {
+   "ticker": "GRF.MC",
+   "nom": "Grifols, S.A.",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 9.594,
+   "score_final": -0.9396
+  },
+  {
+   "ticker": "ARE",
+   "nom": "Alexandria Real Estate Equities",
+   "secteur": "Real Estate",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 38.27,
+   "score_final": -0.8075
+  },
+  {
+   "ticker": "LYB",
+   "nom": "LyondellBasell",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 53.38,
+   "score_final": -0.713
+  },
+  {
+   "ticker": "LVS",
+   "nom": "Las Vegas Sands",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 36.64,
+   "score_final": -0.7066
+  },
+  {
+   "ticker": "HBAN",
+   "nom": "Huntington Bancshares",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 14.06,
+   "score_final": -0.6628
+  },
+  {
+   "ticker": "KEY",
+   "nom": "KeyCorp",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 19.05,
+   "score_final": -0.6546
+  },
+  {
+   "ticker": "UBER",
+   "nom": "Uber",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 63.86,
+   "score_final": -0.5869
+  }
+ ]
+}
