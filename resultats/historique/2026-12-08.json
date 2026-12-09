@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-08",
+ "valeurs_analysees": 787,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "REGN",
+   "nom": "Regeneron Pharmaceuticals",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 1060.48,
+   "score_final": 0.8484
+  },
+  {
+   "ticker": "CPG.L",
+   "nom": "Compass Group PLC",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 37.12,
+   "score_final": 0.7815
+  },
+  {
+   "ticker": "DIS",
+   "nom": "Walt Disney Company (The)",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 133.07,
+   "score_final": 0.6988
+  },
+  {
+   "ticker": "LSEG.L",
+   "nom": "London Stock Exchange Group plc",
+   "secteur": "Financials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 10610.0,
+   "score_final": 0.627
+  },
+  {
+   "ticker": "HO.PA",
+   "nom": "Thales S.A.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 260.2,
+   "score_final": 0.9084
+  },
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 55.6,
+   "score_final": 0.8549
+  },
+  {
+   "ticker": "EXPN.L",
+   "nom": "Experian plc",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 3256.0,
+   "score_final": 0.8174
+  },
+  {
+   "ticker": "DSFIR.AS",
+   "nom": "DSM-Firmenich AG",
+   "secteur": "Materials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 114.9,
+   "score_final": 0.7857
+  },
+  {
+   "ticker": "DGE.L",
+   "nom": "Diageo plc",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 2040.0,
+   "score_final": 0.7616
+  },
+  {
+   "ticker": "IPN.PA",
+   "nom": "Ipsen S.A.",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 181.8,
+   "score_final": 0.7555
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "ROST",
+   "nom": "Ross Stores",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 194.67,
+   "score_final": -0.8584
+  },
+  {
+   "ticker": "LYB",
+   "nom": "LyondellBasell",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 53.04,
+   "score_final": -0.7216
+  },
+  {
+   "ticker": "WST",
+   "nom": "West Pharmaceutical Services",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 359.82,
+   "score_final": -0.6935
+  },
+  {
+   "ticker": "HBAN",
+   "nom": "Huntington Bancshares",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 14.03,
+   "score_final": -0.6865
+  },
+  {
+   "ticker": "EBAY",
+   "nom": "eBay Inc.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 108.15,
+   "score_final": -0.5974
+  },
+  {
+   "ticker": "BAER.SW",
+   "nom": "Julius Bär Gruppe AG",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 61.68,
+   "score_final": -0.5626
+  },
+  {
+   "ticker": "MDT",
+   "nom": "Medtronic",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 93.7,
+   "score_final": -0.5622
+  },
+  {
+   "ticker": "GRF.MC",
+   "nom": "Grifols, S.A.",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 9.622,
+   "score_final": -0.9336
+  },
+  {
+   "ticker": "FISV",
+   "nom": "Fiserv",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 52.33,
+   "score_final": -0.7413
+  },
+  {
+   "ticker": "FICO",
+   "nom": "Fair Isaac",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 644.11,
+   "score_final": -0.7397
+  }
+ ]
+}
