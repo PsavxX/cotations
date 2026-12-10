@@ -36,7 +36,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Momentum,DEMANT.CO,Demant A/S,achat,645.84,346.4
 2026-11-17,Momentum,DSFIR.AS,DSM-Firmenich AG,achat,711.11,103.6
 2026-11-17,Momentum,EDEN.PA,Edenred SE,achat,543.71,25.46
-2026-11-17,Momentum,HPE,Hewlett Packard Enterprise,achat,256.98,46.09
+2026-11-17,Momentum,HPE,Hewlett Packard Enterprise,achat,256.98,45.9239
 2026-11-17,Momentum,HUM,Humana,achat,492.89,443.34
 2026-11-17,Momentum,MAERSK-B.CO,A.P. Møller - Mærsk A/S,achat,548.45,20360.0
 2026-11-17,Momentum,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,achat,747.09,26.95
@@ -56,7 +56,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Momentum + filtre,DEMANT.CO,Demant A/S,achat,645.84,346.4
 2026-11-17,Momentum + filtre,DSFIR.AS,DSM-Firmenich AG,achat,711.11,103.6
 2026-11-17,Momentum + filtre,EDEN.PA,Edenred SE,achat,543.71,25.46
-2026-11-17,Momentum + filtre,HPE,Hewlett Packard Enterprise,achat,256.98,46.09
+2026-11-17,Momentum + filtre,HPE,Hewlett Packard Enterprise,achat,256.98,45.9239
 2026-11-17,Momentum + filtre,HUM,Humana,achat,492.89,443.34
 2026-11-17,Momentum + filtre,MAERSK-B.CO,A.P. Møller - Mærsk A/S,achat,548.45,20360.0
 2026-11-17,Momentum + filtre,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,achat,747.09,26.95
