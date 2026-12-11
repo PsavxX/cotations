@@ -1,6 +1,6 @@
 # Portefeuille fictif
 
-Règles **version 1**, figées le 2026-11-14 · empreinte `f38e0688ad` · données jusqu'au **2026-12-10**
+Règles **version 1**, figées le 2026-11-14 · empreinte `f38e0688ad` · données jusqu'au **2026-12-11**
 
 > Argent fictif : aucun ordre réel n'est passé. Frais de 0,15 % par ordre déduits. Rendements en devise locale (change ignoré). Univers = composition actuelle des indices : le passé est flatté (biais du survivant), surtout pour le momentum. Ce n'est pas un conseil en investissement.
 
@@ -10,81 +10,81 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 920 € | -0,8 % | **-1,5 %** | -2,9 % | 0 % | — | 42 € |
-| Momentum | 10 113 € | +1,1 % | **+0,4 %** | -5,0 % | 100 % | — | 15 € |
-| Momentum + filtre | 10 113 € | +1,1 % | **+0,4 %** | -5,0 % | 100 % | — | 15 € |
-| *Marché (référence)* | 10 070 € | +0,7 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 785 € | -2,1 % | **-0,0 %** | -2,9 % | 100 % | — | 42 € |
+| Momentum | 9 834 € | -1,7 % | **+0,5 %** | -5,0 % | 100 % | — | 15 € |
+| Momentum + filtre | 9 834 € | -1,7 % | **+0,5 %** | -5,0 % | 100 % | — | 15 € |
+| *Marché (référence)* | 9 786 € | -2,1 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
-### Moteur actuel — positions au 2026-12-10
+### Moteur actuel — positions au 2026-12-11
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **WTW** | Willis Towers Watson | Financials | 10,2 % |
-| **DIS** | Walt Disney Company (The) | Communication Services | 10,2 % |
-| **CHRW** | C.H. Robinson | Industrials | 10,2 % |
-| **BVI.PA** | Bureau Veritas SA | Industrials | 10,1 % |
+| **DIS** | Walt Disney Company (The) | Communication Services | 10,3 % |
+| **BVI.PA** | Bureau Veritas SA | Industrials | 10,2 % |
+| **RED.MC** | Redeia Corporación, S.A. | Utilities | 10,2 % |
+| **WTW** | Willis Towers Watson | Financials | 10,1 % |
 | **LSEG.L** | London Stock Exchange Group pl | Financials | 10,1 % |
-| **RED.MC** | Redeia Corporación, S.A. | Utilities | 10,0 % |
-| **PCG** | PG&E Corporation | Utilities | 10,0 % |
+| **PCG** | PG&E Corporation | Utilities | 9,9 % |
+| **CHRW** | C.H. Robinson | Industrials | 9,8 % |
 | **SAN.PA** | Sanofi | Health Care | 9,8 % |
-| **MGM** | MGM Resorts | Consumer Discretionary | 9,7 % |
-| **DRI** | Darden Restaurants | Consumer Discretionary | 9,7 % |
+| **MGM** | MGM Resorts | Consumer Discretionary | 9,8 % |
+| **DRI** | Darden Restaurants | Consumer Discretionary | 9,8 % |
 
 Liquidités : 0,0 %
 
-### Momentum — positions au 2026-12-10
+### Momentum — positions au 2026-12-11
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 7,9 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,1 % |
 | **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,2 % |
-| **DEMANT.CO** | Demant A/S | Health Care | 6,8 % |
-| **TGT** | Target Corporation | Consumer Staples | 6,7 % |
-| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,7 % |
-| **WPP.L** | WPP plc | Communication Services | 6,0 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,7 % |
-| **PSX** | Phillips 66 | Energy | 5,2 % |
+| **DEMANT.CO** | Demant A/S | Health Care | 7,0 % |
+| **TGT** | Target Corporation | Consumer Staples | 6,6 % |
+| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,5 % |
+| **WPP.L** | WPP plc | Communication Services | 5,9 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,8 % |
+| **PSX** | Phillips 66 | Energy | 5,3 % |
 | **EDEN.PA** | Edenred SE | Financials | 5,2 % |
-| **REP.MC** | Repsol, S.A. | Energy | 5,1 % |
-| **HUM** | Humana | Health Care | 4,7 % |
+| **REP.MC** | Repsol, S.A. | Energy | 4,9 % |
+| **HUM** | Humana | Health Care | 4,8 % |
 | **ABNB** | Airbnb | Consumer Discretionary | 4,6 % |
 | **RVTY** | Revvity | Health Care | 4,5 % |
-| **MPC** | Marathon Petroleum | Energy | 4,2 % |
 | **VLO** | Valero Energy | Energy | 4,2 % |
-| **CRL** | Charles River Laboratories | Health Care | 4,0 % |
-| **NTAP** | NetApp | Information Technology | 3,8 % |
+| **MPC** | Marathon Petroleum | Energy | 4,2 % |
+| **CRL** | Charles River Laboratories | Health Care | 3,9 % |
+| **NTAP** | NetApp | Information Technology | 3,7 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,8 % |
-| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,6 % |
-| **DELL** | Dell Technologies | Information Technology | 2,3 % |
+| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,5 % |
+| **DELL** | Dell Technologies | Information Technology | 2,2 % |
 
 Liquidités : 0,0 %
 
-### Momentum + filtre — positions au 2026-12-10
+### Momentum + filtre — positions au 2026-12-11
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 7,9 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,1 % |
 | **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,2 % |
-| **DEMANT.CO** | Demant A/S | Health Care | 6,8 % |
-| **TGT** | Target Corporation | Consumer Staples | 6,7 % |
-| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,7 % |
-| **WPP.L** | WPP plc | Communication Services | 6,0 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,7 % |
-| **PSX** | Phillips 66 | Energy | 5,2 % |
+| **DEMANT.CO** | Demant A/S | Health Care | 7,0 % |
+| **TGT** | Target Corporation | Consumer Staples | 6,6 % |
+| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,5 % |
+| **WPP.L** | WPP plc | Communication Services | 5,9 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,8 % |
+| **PSX** | Phillips 66 | Energy | 5,3 % |
 | **EDEN.PA** | Edenred SE | Financials | 5,2 % |
-| **REP.MC** | Repsol, S.A. | Energy | 5,1 % |
-| **HUM** | Humana | Health Care | 4,7 % |
+| **REP.MC** | Repsol, S.A. | Energy | 4,9 % |
+| **HUM** | Humana | Health Care | 4,8 % |
 | **ABNB** | Airbnb | Consumer Discretionary | 4,6 % |
 | **RVTY** | Revvity | Health Care | 4,5 % |
-| **MPC** | Marathon Petroleum | Energy | 4,2 % |
 | **VLO** | Valero Energy | Energy | 4,2 % |
-| **CRL** | Charles River Laboratories | Health Care | 4,0 % |
-| **NTAP** | NetApp | Information Technology | 3,8 % |
+| **MPC** | Marathon Petroleum | Energy | 4,2 % |
+| **CRL** | Charles River Laboratories | Health Care | 3,9 % |
+| **NTAP** | NetApp | Information Technology | 3,7 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,8 % |
-| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,6 % |
-| **DELL** | Dell Technologies | Information Technology | 2,3 % |
+| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,5 % |
+| **DELL** | Dell Technologies | Information Technology | 2,2 % |
 
 Liquidités : 0,0 %
 

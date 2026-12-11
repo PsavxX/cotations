@@ -1,6 +1,6 @@
 # Backtest de l'algorithme
 
-Periode : **2015-02-26 → 2026-12-10** · 788 valeurs · 2 270 317 couples valeur-seance
+Periode : **2015-02-26 → 2026-12-11** · 788 valeurs · 2 271 103 couples valeur-seance
 
 A chaque seance, le moteur ne voit que le passe. « Rendement du pari » = ce que le cours a fait ensuite, dans le sens annonce. « Relatif au marche » = le meme, une fois retire le mouvement moyen de la zone (US ou Europe) : **c'est la colonne qui compte.** Positive, l'algorithme choisit mieux que le hasard ; nulle ou negative, non.
 
@@ -8,10 +8,10 @@ A chaque seance, le moteur ne voit que le passe. « Rendement du pari » = ce qu
 
 | Horizon | Observations | Correlation score / rendement | Correlation score / rendement relatif | Derive du marche |
 |---|---|---|---|---|
-| 1 seance | 2 269 529 | -0,018 | **-0,010** | +0,06 % |
-| 3 seances | 2 267 953 | -0,023 | **-0,012** | +0,19 % |
-| 5 seances | 2 266 377 | -0,027 | **-0,012** | +0,31 % |
-| 10 seances | 2 262 437 | -0,029 | **-0,011** | +0,61 % |
+| 1 seance | 2 270 315 | -0,018 | **-0,010** | +0,06 % |
+| 3 seances | 2 268 739 | -0,023 | **-0,012** | +0,18 % |
+| 5 seances | 2 267 163 | -0,027 | **-0,012** | +0,31 % |
+| 10 seances | 2 263 223 | -0,029 | **-0,011** | +0,61 % |
 
 Correlation de rang (Spearman). Une valeur de +0,02 a +0,05 sur des centaines de milliers d'observations est faible mais reelle ; proche de zero ou negative, le score n'apporte rien a cet horizon.
 
@@ -19,27 +19,27 @@ Correlation de rang (Spearman). Une valeur de +0,02 a +0,05 sur des centaines de
 
 | Perimetre | Observations | Sens correct | Rendement du pari | Rendement relatif au marche |
 |---|---|---|---|---|
-| Surete 8-10 · hausse | 250 335 | 53,5 % | +0,17 % | **-0,07 %** |
-| Surete 8-10 · baisse | 146 660 | 43,1 % | -0,41 % | **-0,01 %** |
-| Surete 6-7 · hausse | 317 073 | 53,6 % | +0,20 % | **-0,05 %** |
-| Surete 6-7 · baisse | 217 134 | 44,6 % | -0,32 % | **+0,00 %** |
-| Surete 4-5 · hausse | 364 313 | 53,5 % | +0,23 % | **-0,03 %** |
-| Surete 4-5 · baisse | 320 137 | 45,3 % | -0,36 % | **-0,03 %** |
-| Surete 1-3 · hausse | 330 463 | 53,1 % | +0,30 % | **-0,03 %** |
-| Surete 1-3 · baisse | 320 262 | 45,3 % | -0,51 % | **-0,14 %** |
+| Surete 8-10 · hausse | 250 358 | 53,5 % | +0,16 % | **-0,07 %** |
+| Surete 8-10 · baisse | 146 683 | 43,1 % | -0,41 % | **-0,01 %** |
+| Surete 6-7 · hausse | 317 146 | 53,6 % | +0,20 % | **-0,05 %** |
+| Surete 6-7 · baisse | 217 191 | 44,6 % | -0,32 % | **+0,00 %** |
+| Surete 4-5 · hausse | 364 480 | 53,4 % | +0,23 % | **-0,03 %** |
+| Surete 4-5 · baisse | 320 221 | 45,3 % | -0,36 % | **-0,03 %** |
+| Surete 1-3 · hausse | 330 694 | 53,1 % | +0,30 % | **-0,03 %** |
+| Surete 1-3 · baisse | 320 390 | 45,3 % | -0,51 % | **-0,14 %** |
 
 ### A 10 seances
 
 | Perimetre | Observations | Sens correct | Rendement du pari | Rendement relatif au marche |
 |---|---|---|---|---|
-| Surete 8-10 · hausse | 250 253 | 54,8 % | +0,38 % | **-0,10 %** |
-| Surete 8-10 · baisse | 146 574 | 42,1 % | -0,76 % | **+0,01 %** |
-| Surete 6-7 · hausse | 316 845 | 54,8 % | +0,41 % | **-0,09 %** |
-| Surete 6-7 · baisse | 216 815 | 43,3 % | -0,62 % | **+0,00 %** |
-| Surete 4-5 · hausse | 363 685 | 54,5 % | +0,45 % | **-0,06 %** |
-| Surete 4-5 · baisse | 319 579 | 44,2 % | -0,68 % | **-0,03 %** |
-| Surete 1-3 · hausse | 329 340 | 54,5 % | +0,68 % | **+0,03 %** |
-| Surete 1-3 · baisse | 319 346 | 44,3 % | -0,93 % | **-0,19 %** |
+| Surete 8-10 · hausse | 250 272 | 54,8 % | +0,38 % | **-0,10 %** |
+| Surete 8-10 · baisse | 146 596 | 42,1 % | -0,76 % | **+0,01 %** |
+| Surete 6-7 · hausse | 316 889 | 54,8 % | +0,41 % | **-0,09 %** |
+| Surete 6-7 · baisse | 216 905 | 43,3 % | -0,62 % | **+0,00 %** |
+| Surete 4-5 · hausse | 363 780 | 54,5 % | +0,45 % | **-0,06 %** |
+| Surete 4-5 · baisse | 319 722 | 44,2 % | -0,68 % | **-0,03 %** |
+| Surete 1-3 · hausse | 329 515 | 54,5 % | +0,68 % | **+0,03 %** |
+| Surete 1-3 · baisse | 319 544 | 44,3 % | -0,93 % | **-0,19 %** |
 
 Si la note vaut quelque chose, le rendement relatif doit **augmenter avec elle**. S'il est plat ou inverse, la note ne mesure pas ce qu'elle pretend.
 
@@ -113,8 +113,8 @@ Regles du scan : note ≥ 6, au plus 3 valeurs par secteur, 10 par cote. Dates e
 
 | Perimetre | Observations | Sens correct | Rendement du pari | Rendement relatif au marche |
 |---|---|---|---|---|
-| Hausse, note ≥ 6, RSI > 70 (5 seances) | 148 803 | 52,0 % | +0,06 % | **-0,06 %** |
-| Hausse, note ≥ 6, RSI ≤ 70 (5 seances) | 418 605 | 54,1 % | +0,22 % | **-0,06 %** |
+| Hausse, note ≥ 6, RSI > 70 (5 seances) | 148 839 | 52,0 % | +0,06 % | **-0,06 %** |
+| Hausse, note ≥ 6, RSI ≤ 70 (5 seances) | 418 665 | 54,1 % | +0,22 % | **-0,06 %** |
 
 ## Limites de ce test
 
