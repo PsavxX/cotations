@@ -10,10 +10,10 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 785 € | -2,1 % | **-0,0 %** | -2,9 % | 100 % | — | 42 € |
-| Momentum | 9 834 € | -1,7 % | **+0,5 %** | -5,0 % | 100 % | — | 15 € |
-| Momentum + filtre | 9 834 € | -1,7 % | **+0,5 %** | -5,0 % | 100 % | — | 15 € |
-| *Marché (référence)* | 9 786 € | -2,1 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 804 € | -2,0 % | **-0,5 %** | -2,9 % | 0 % | — | 42 € |
+| Momentum | 9 768 € | -2,3 % | **-0,8 %** | -5,0 % | 100 % | — | 15 € |
+| Momentum + filtre | 9 768 € | -2,3 % | **-0,8 %** | -5,0 % | 100 % | — | 15 € |
+| *Marché (référence)* | 9 852 € | -1,5 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
@@ -21,16 +21,16 @@ Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DIS** | Walt Disney Company (The) | Communication Services | 10,3 % |
 | **BVI.PA** | Bureau Veritas SA | Industrials | 10,2 % |
+| **DIS** | Walt Disney Company (The) | Communication Services | 10,2 % |
 | **RED.MC** | Redeia Corporación, S.A. | Utilities | 10,2 % |
-| **WTW** | Willis Towers Watson | Financials | 10,1 % |
+| **WTW** | Willis Towers Watson | Financials | 10,2 % |
 | **LSEG.L** | London Stock Exchange Group pl | Financials | 10,1 % |
-| **PCG** | PG&E Corporation | Utilities | 9,9 % |
-| **CHRW** | C.H. Robinson | Industrials | 9,8 % |
-| **SAN.PA** | Sanofi | Health Care | 9,8 % |
+| **CHRW** | C.H. Robinson | Industrials | 10,0 % |
+| **SAN.PA** | Sanofi | Health Care | 10,0 % |
 | **MGM** | MGM Resorts | Consumer Discretionary | 9,8 % |
-| **DRI** | Darden Restaurants | Consumer Discretionary | 9,8 % |
+| **DRI** | Darden Restaurants | Consumer Discretionary | 9,7 % |
+| **PCG** | PG&E Corporation | Utilities | 9,6 % |
 
 Liquidités : 0,0 %
 
@@ -38,26 +38,26 @@ Liquidités : 0,0 %
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,1 % |
-| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,2 % |
-| **DEMANT.CO** | Demant A/S | Health Care | 7,0 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,3 % |
+| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,3 % |
+| **DEMANT.CO** | Demant A/S | Health Care | 7,2 % |
+| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,6 % |
 | **TGT** | Target Corporation | Consumer Staples | 6,6 % |
-| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,5 % |
 | **WPP.L** | WPP plc | Communication Services | 5,9 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,8 % |
-| **PSX** | Phillips 66 | Energy | 5,3 % |
-| **EDEN.PA** | Edenred SE | Financials | 5,2 % |
-| **REP.MC** | Repsol, S.A. | Energy | 4,9 % |
-| **HUM** | Humana | Health Care | 4,8 % |
-| **ABNB** | Airbnb | Consumer Discretionary | 4,6 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,7 % |
+| **EDEN.PA** | Edenred SE | Financials | 5,3 % |
+| **PSX** | Phillips 66 | Energy | 5,1 % |
+| **REP.MC** | Repsol, S.A. | Energy | 5,0 % |
+| **ABNB** | Airbnb | Consumer Discretionary | 4,8 % |
+| **HUM** | Humana | Health Care | 4,7 % |
 | **RVTY** | Revvity | Health Care | 4,5 % |
-| **VLO** | Valero Energy | Energy | 4,2 % |
-| **MPC** | Marathon Petroleum | Energy | 4,2 % |
-| **CRL** | Charles River Laboratories | Health Care | 3,9 % |
-| **NTAP** | NetApp | Information Technology | 3,7 % |
+| **VLO** | Valero Energy | Energy | 4,1 % |
+| **MPC** | Marathon Petroleum | Energy | 4,1 % |
+| **CRL** | Charles River Laboratories | Health Care | 4,0 % |
+| **NTAP** | NetApp | Information Technology | 3,5 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,8 % |
-| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,5 % |
-| **DELL** | Dell Technologies | Information Technology | 2,2 % |
+| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,4 % |
+| **DELL** | Dell Technologies | Information Technology | 2,1 % |
 
 Liquidités : 0,0 %
 
@@ -65,26 +65,26 @@ Liquidités : 0,0 %
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,1 % |
-| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,2 % |
-| **DEMANT.CO** | Demant A/S | Health Care | 7,0 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,3 % |
+| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,3 % |
+| **DEMANT.CO** | Demant A/S | Health Care | 7,2 % |
+| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,6 % |
 | **TGT** | Target Corporation | Consumer Staples | 6,6 % |
-| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,5 % |
 | **WPP.L** | WPP plc | Communication Services | 5,9 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,8 % |
-| **PSX** | Phillips 66 | Energy | 5,3 % |
-| **EDEN.PA** | Edenred SE | Financials | 5,2 % |
-| **REP.MC** | Repsol, S.A. | Energy | 4,9 % |
-| **HUM** | Humana | Health Care | 4,8 % |
-| **ABNB** | Airbnb | Consumer Discretionary | 4,6 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,7 % |
+| **EDEN.PA** | Edenred SE | Financials | 5,3 % |
+| **PSX** | Phillips 66 | Energy | 5,1 % |
+| **REP.MC** | Repsol, S.A. | Energy | 5,0 % |
+| **ABNB** | Airbnb | Consumer Discretionary | 4,8 % |
+| **HUM** | Humana | Health Care | 4,7 % |
 | **RVTY** | Revvity | Health Care | 4,5 % |
-| **VLO** | Valero Energy | Energy | 4,2 % |
-| **MPC** | Marathon Petroleum | Energy | 4,2 % |
-| **CRL** | Charles River Laboratories | Health Care | 3,9 % |
-| **NTAP** | NetApp | Information Technology | 3,7 % |
+| **VLO** | Valero Energy | Energy | 4,1 % |
+| **MPC** | Marathon Petroleum | Energy | 4,1 % |
+| **CRL** | Charles River Laboratories | Health Care | 4,0 % |
+| **NTAP** | NetApp | Information Technology | 3,5 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,8 % |
-| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,5 % |
-| **DELL** | Dell Technologies | Information Technology | 2,2 % |
+| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,4 % |
+| **DELL** | Dell Technologies | Information Technology | 2,1 % |
 
 Liquidités : 0,0 %
 
@@ -124,6 +124,6 @@ Fixés le 2026-11-14, avant le début du test :
 | Simulation sur au moins 8 ans | oui | oui | oui |
 | Simulation : bat le marché, t > 2 | non | non | non |
 | Suivi en direct depuis au moins 6 mois | non | non | non |
-| Suivi en direct : bat le marché | non | oui | oui |
+| Suivi en direct : bat le marché | non | non | non |
 | Pire baisse acceptable pour Pierre | à fixer | à fixer | à fixer |
 

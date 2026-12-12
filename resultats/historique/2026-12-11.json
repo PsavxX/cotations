@@ -4,22 +4,31 @@
  "macro_appliquee": false,
  "hausse": [
   {
+   "ticker": "DSFIR.AS",
+   "nom": "DSM-Firmenich AG",
+   "secteur": "Materials",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 117.55,
+   "score_final": 0.7876
+  },
+  {
    "ticker": "BA.L",
    "nom": "BAE Systems plc",
    "secteur": "Industrials",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 2140.0,
-   "score_final": 0.7409
+   "prix": 2130.0,
+   "score_final": 0.7207
   },
   {
-   "ticker": "DSFIR.AS",
-   "nom": "DSM-Firmenich AG",
-   "secteur": "Materials",
+   "ticker": "TKO",
+   "nom": "TKO Group Holdings",
+   "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 115.65,
-   "score_final": 0.6499
+   "prix": 214.55,
+   "score_final": 0.7136
   },
   {
    "ticker": "LDO.MI",
@@ -27,17 +36,8 @@
    "secteur": "Industrials",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 56.46,
-   "score_final": 0.6336
-  },
-  {
-   "ticker": "DIS",
-   "nom": "Walt Disney Company (The)",
-   "secteur": "Communication Services",
-   "sens": "HAUSSE",
-   "surete": 9,
-   "prix": 132.41,
-   "score_final": 0.625
+   "prix": 56.86,
+   "score_final": 0.6962
   },
   {
    "ticker": "LYV",
@@ -45,17 +45,35 @@
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 193.38,
-   "score_final": 0.6154
+   "prix": 195.93,
+   "score_final": 0.6897
   },
   {
    "ticker": "LDOS",
    "nom": "Leidos",
    "secteur": "Industrials",
    "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 141.58,
+   "score_final": 0.6808
+  },
+  {
+   "ticker": "CMG",
+   "nom": "Chipotle Mexican Grill",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 40.01,
+   "score_final": 0.6744
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
    "surete": 8,
-   "prix": 143.3,
-   "score_final": 0.7557
+   "prix": 375.0,
+   "score_final": 0.7228
   },
   {
    "ticker": "FOX",
@@ -63,46 +81,37 @@
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 8,
-   "prix": 63.46,
-   "score_final": 0.7395
+   "prix": 63.19,
+   "score_final": 0.6714
   },
   {
-   "ticker": "REGN",
-   "nom": "Regeneron Pharmaceuticals",
-   "secteur": "Health Care",
-   "sens": "HAUSSE",
-   "surete": 8,
-   "prix": 1035.6,
-   "score_final": 0.6647
-  },
-  {
-   "ticker": "CMG",
-   "nom": "Chipotle Mexican Grill",
-   "secteur": "Consumer Discretionary",
-   "sens": "HAUSSE",
-   "surete": 8,
-   "prix": 39.4,
-   "score_final": 0.5783
-  },
-  {
-   "ticker": "AWK",
-   "nom": "American Water Works",
+   "ticker": "ORSTED.CO",
+   "nom": "Ørsted A/S",
    "secteur": "Utilities",
    "sens": "HAUSSE",
    "surete": 8,
-   "prix": 158.11,
-   "score_final": 0.5151
+   "prix": 152.1,
+   "score_final": 0.6664
   }
  ],
  "baisse": [
   {
-   "ticker": "ROST",
-   "nom": "Ross Stores",
-   "secteur": "Consumer Discretionary",
+   "ticker": "TFC",
+   "nom": "Truist Financial",
+   "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 189.96,
-   "score_final": -0.8937
+   "prix": 42.15,
+   "score_final": -0.8703
+  },
+  {
+   "ticker": "RF",
+   "nom": "Regions Financial Corporation",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 24.4,
+   "score_final": -0.868
   },
   {
    "ticker": "LYB",
@@ -110,17 +119,8 @@
    "secteur": "Materials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 50.4,
-   "score_final": -0.8258
-  },
-  {
-   "ticker": "EBAY",
-   "nom": "eBay Inc.",
-   "secteur": "Consumer Discretionary",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 101.42,
-   "score_final": -0.7717
+   "prix": 47.41,
+   "score_final": -0.8645
   },
   {
    "ticker": "MTB",
@@ -128,35 +128,17 @@
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 195.01,
-   "score_final": -0.7712
+   "prix": 190.81,
+   "score_final": -0.8587
   },
   {
-   "ticker": "HBAN",
-   "nom": "Huntington Bancshares",
-   "secteur": "Financials",
+   "ticker": "ROST",
+   "nom": "Ross Stores",
+   "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 13.54,
-   "score_final": -0.7698
-  },
-  {
-   "ticker": "PNC",
-   "nom": "PNC Financial Services",
-   "secteur": "Financials",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 200.75,
-   "score_final": -0.7676
-  },
-  {
-   "ticker": "GRF.MC",
-   "nom": "Grifols, S.A.",
-   "secteur": "Health Care",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 9.256,
-   "score_final": -0.752
+   "prix": 190.33,
+   "score_final": -0.8477
   },
   {
    "ticker": "UBER",
@@ -164,26 +146,44 @@
    "secteur": "Industrials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 60.55,
-   "score_final": -0.7514
+   "prix": 60.37,
+   "score_final": -0.7738
   },
   {
-   "ticker": "ABF.L",
-   "nom": "Associated British Foods plc",
-   "secteur": "Consumer Staples",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 1859.5059,
-   "score_final": -0.7197
-  },
-  {
-   "ticker": "MDT",
-   "nom": "Medtronic",
+   "ticker": "GRF.MC",
+   "nom": "Grifols, S.A.",
    "secteur": "Health Care",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 89.86,
-   "score_final": -0.6777
+   "prix": 9.242,
+   "score_final": -0.7682
+  },
+  {
+   "ticker": "ADM",
+   "nom": "Archer Daniels Midland",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 61.86,
+   "score_final": -0.7572
+  },
+  {
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 37.5,
+   "score_final": -0.6789
+  },
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 439.91,
+   "score_final": -0.6703
   }
  ]
 }
