@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-15",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "TKO",
+   "nom": "TKO Group Holdings",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 220.28,
+   "score_final": 0.763
+  },
+  {
+   "ticker": "HO.PA",
+   "nom": "Thales S.A.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 271.7,
+   "score_final": 0.751
+  },
+  {
+   "ticker": "ORA.PA",
+   "nom": "Orange S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 16.365,
+   "score_final": 0.7976
+  },
+  {
+   "ticker": "ORSTED.CO",
+   "nom": "Ørsted A/S",
+   "secteur": "Utilities",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 154.4,
+   "score_final": 0.7635
+  },
+  {
+   "ticker": "CASY",
+   "nom": "Casey's",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 752.145,
+   "score_final": 0.7205
+  },
+  {
+   "ticker": "KPN.AS",
+   "nom": "Koninklijke KPN N.V.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 4.672,
+   "score_final": 0.7118
+  },
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 57.68,
+   "score_final": 0.7021
+  },
+  {
+   "ticker": "WKL.AS",
+   "nom": "Wolters Kluwer N.V.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 95.72,
+   "score_final": 0.6881
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 376.6,
+   "score_final": 0.6828
+  },
+  {
+   "ticker": "CSCO",
+   "nom": "Cisco",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 117.98,
+   "score_final": 0.6595
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "HBAN",
+   "nom": "Huntington Bancshares",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 12.695,
+   "score_final": -0.9028
+  },
+  {
+   "ticker": "FITB",
+   "nom": "Fifth Third Bancorp",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 45.195,
+   "score_final": -0.8692
+  },
+  {
+   "ticker": "PNC",
+   "nom": "PNC Financial Services",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 191.18,
+   "score_final": -0.8692
+  },
+  {
+   "ticker": "UBER",
+   "nom": "Uber",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 58.51,
+   "score_final": -0.8569
+  },
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 428.0075,
+   "score_final": -0.8321
+  },
+  {
+   "ticker": "GIS",
+   "nom": "General Mills",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 31.305,
+   "score_final": -0.7481
+  },
+  {
+   "ticker": "ADM",
+   "nom": "Archer Daniels Midland",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 61.495,
+   "score_final": -0.7479
+  },
+  {
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 36.21,
+   "score_final": -0.7458
+  },
+  {
+   "ticker": "GRF.MC",
+   "nom": "Grifols, S.A.",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 9.25,
+   "score_final": -0.7216
+  },
+  {
+   "ticker": "EBAY",
+   "nom": "eBay Inc.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 102.34,
+   "score_final": -0.6709
+  }
+ ]
+}
