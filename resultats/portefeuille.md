@@ -1,6 +1,6 @@
 # Portefeuille fictif
 
-Règles **version 1**, figées le 2026-11-14 · empreinte `f38e0688ad` · données jusqu'au **2026-12-15**
+Règles **version 1**, figées le 2026-11-14 · empreinte `f38e0688ad` · données jusqu'au **2026-12-16**
 
 > Argent fictif : aucun ordre réel n'est passé. Frais de 0,15 % par ordre déduits. Rendements en devise locale (change ignoré). Univers = composition actuelle des indices : le passé est flatté (biais du survivant), surtout pour le momentum. Ce n'est pas un conseil en investissement.
 
@@ -10,87 +10,83 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 793 € | -2,1 % | **+0,6 %** | -2,9 % | 100 % | — | 71 € |
-| Momentum | 9 633 € | -3,7 % | **-1,0 %** | -5,3 % | 100 % | — | 15 € |
-| Momentum + filtre | 9 633 € | -3,7 % | **-1,0 %** | -5,3 % | 100 % | — | 15 € |
-| *Marché (référence)* | 9 734 € | -2,7 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 740 € | -2,6 % | **+0,5 %** | -2,9 % | 100 % | — | 71 € |
+| Momentum | 9 604 € | -4,0 % | **-0,8 %** | -5,5 % | 100 % | — | 32 € |
+| Momentum + filtre | 9 604 € | -4,0 % | **-0,8 %** | -5,5 % | 100 % | — | 32 € |
+| *Marché (référence)* | 9 689 € | -3,1 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
-### Moteur actuel — positions au 2026-12-15
+### Moteur actuel — positions au 2026-12-16
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **ORSTED.CO** | Ørsted A/S | Utilities | 10,0 % |
-| **CASY** | Casey's | Consumer Staples | 10,0 % |
-| **HO.PA** | Thales S.A. | Industrials | 10,0 % |
-| **LYV** | Live Nation Entertainment | Communication Services | 10,0 % |
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 10,0 % |
-| **GIVN.SW** | Givaudan SA | Materials | 10,0 % |
-| **CPR.MI** | Davide Campari-Milano N.V. | Consumer Staples | 10,0 % |
-| **BA.L** | BAE Systems plc | Industrials | 10,0 % |
-| **TKO** | TKO Group Holdings | Communication Services | 10,0 % |
+| **TKO** | TKO Group Holdings | Communication Services | 10,1 % |
+| **LYV** | Live Nation Entertainment | Communication Services | 10,1 % |
+| **CASY** | Casey's | Consumer Staples | 10,1 % |
+| **ORSTED.CO** | Ørsted A/S | Utilities | 10,1 % |
 | **WKL.AS** | Wolters Kluwer N.V. | Industrials | 10,0 % |
+| **CPR.MI** | Davide Campari-Milano N.V. | Consumer Staples | 10,0 % |
+| **GIVN.SW** | Givaudan SA | Materials | 10,0 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 10,0 % |
+| **HO.PA** | Thales S.A. | Industrials | 9,9 % |
+| **BA.L** | BAE Systems plc | Industrials | 9,8 % |
 
 Liquidités : 0,0 %
 
-### Momentum — positions au 2026-12-15
+### Momentum — positions au 2026-12-16
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,3 % |
-| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,3 % |
-| **DEMANT.CO** | Demant A/S | Health Care | 7,3 % |
-| **TGT** | Target Corporation | Consumer Staples | 6,6 % |
-| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,5 % |
-| **WPP.L** | WPP plc | Communication Services | 5,8 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,7 % |
-| **EDEN.PA** | Edenred SE | Financials | 5,4 % |
-| **PSX** | Phillips 66 | Energy | 5,1 % |
-| **REP.MC** | Repsol, S.A. | Energy | 5,0 % |
-| **HUM** | Humana | Health Care | 4,7 % |
-| **ABNB** | Airbnb | Consumer Discretionary | 4,7 % |
-| **RVTY** | Revvity | Health Care | 4,6 % |
-| **VLO** | Valero Energy | Energy | 4,1 % |
+| **MSI** | Motorola Solutions | Information Technology | 9,2 % |
+| **DB1.DE** | Deutsche Börse AG | Financials | 8,1 % |
+| **IMCD.AS** | IMCD N.V. | Materials | 7,8 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,7 % |
+| **CPAY** | Corpay | Financials | 6,2 % |
+| **DEMANT.CO** | Demant A/S | Health Care | 5,2 % |
+| **HAS** | Hasbro | Consumer Discretionary | 5,0 % |
+| **PSX** | Phillips 66 | Energy | 4,9 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 4,9 % |
+| **BAYN.DE** | Bayer Aktiengesellschaft | Health Care | 4,8 % |
+| **CBOE** | Cboe Global Markets | Financials | 4,7 % |
+| **REP.MC** | Repsol, S.A. | Energy | 4,7 % |
+| **BBY** | Best Buy | Consumer Discretionary | 4,2 % |
+| **SWK** | Stanley Black & Decker | Industrials | 4,1 % |
 | **MPC** | Marathon Petroleum | Energy | 4,0 % |
-| **CRL** | Charles River Laboratories | Health Care | 4,0 % |
-| **NTAP** | NetApp | Information Technology | 3,6 % |
-| **CRWD** | CrowdStrike | Information Technology | 2,8 % |
-| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,5 % |
-| **DELL** | Dell Technologies | Information Technology | 2,1 % |
+| **VLO** | Valero Energy | Energy | 4,0 % |
+| **RAND.AS** | Randstad N.V. | Industrials | 3,5 % |
+| **CRL** | Charles River Laboratories | Health Care | 3,2 % |
+| **CRWD** | CrowdStrike | Information Technology | 2,5 % |
+| **GMAB.CO** | Genmab A/S | Health Care | 2,2 % |
 
 Liquidités : 0,0 %
 
-**Réajustement décidé ce soir**, exécuté à la clôture de la prochaine séance : MSI 9,2 %, DB1.DE 8,1 %, IMCD.AS 7,8 %, DSFIR.AS 6,6 %, CPAY 6,2 %, DEMANT.CO 5,2 %, HAS 5,0 %, MAERSK-B.CO 4,9 %, PSX 4,9 %, BAYN.DE 4,8 %, CBOE 4,7 %, REP.MC 4,7 %, BBY 4,2 %, SWK 4,1 %, MPC 4,0 %, VLO 4,0 %, RAND.AS 3,6 %, CRL 3,2 %, CRWD 2,5 %, GMAB.CO 2,2 %.
-
-### Momentum + filtre — positions au 2026-12-15
+### Momentum + filtre — positions au 2026-12-16
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 8,3 % |
-| **MB.MI** | Mediobanca Banca di Credito Fi | Financials | 7,3 % |
-| **DEMANT.CO** | Demant A/S | Health Care | 7,3 % |
-| **TGT** | Target Corporation | Consumer Staples | 6,6 % |
-| **ABN.AS** | ABN AMRO Bank N.V. | Financials | 6,5 % |
-| **WPP.L** | WPP plc | Communication Services | 5,8 % |
-| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,7 % |
-| **EDEN.PA** | Edenred SE | Financials | 5,4 % |
-| **PSX** | Phillips 66 | Energy | 5,1 % |
-| **REP.MC** | Repsol, S.A. | Energy | 5,0 % |
-| **HUM** | Humana | Health Care | 4,7 % |
-| **ABNB** | Airbnb | Consumer Discretionary | 4,7 % |
-| **RVTY** | Revvity | Health Care | 4,6 % |
-| **VLO** | Valero Energy | Energy | 4,1 % |
+| **MSI** | Motorola Solutions | Information Technology | 9,2 % |
+| **DB1.DE** | Deutsche Börse AG | Financials | 8,1 % |
+| **IMCD.AS** | IMCD N.V. | Materials | 7,8 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,7 % |
+| **CPAY** | Corpay | Financials | 6,2 % |
+| **DEMANT.CO** | Demant A/S | Health Care | 5,2 % |
+| **HAS** | Hasbro | Consumer Discretionary | 5,0 % |
+| **PSX** | Phillips 66 | Energy | 4,9 % |
+| **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 4,9 % |
+| **BAYN.DE** | Bayer Aktiengesellschaft | Health Care | 4,8 % |
+| **CBOE** | Cboe Global Markets | Financials | 4,7 % |
+| **REP.MC** | Repsol, S.A. | Energy | 4,7 % |
+| **BBY** | Best Buy | Consumer Discretionary | 4,2 % |
+| **SWK** | Stanley Black & Decker | Industrials | 4,1 % |
 | **MPC** | Marathon Petroleum | Energy | 4,0 % |
-| **CRL** | Charles River Laboratories | Health Care | 4,0 % |
-| **NTAP** | NetApp | Information Technology | 3,6 % |
-| **CRWD** | CrowdStrike | Information Technology | 2,8 % |
-| **HPE** | Hewlett Packard Enterprise | Information Technology | 2,5 % |
-| **DELL** | Dell Technologies | Information Technology | 2,1 % |
+| **VLO** | Valero Energy | Energy | 4,0 % |
+| **RAND.AS** | Randstad N.V. | Industrials | 3,5 % |
+| **CRL** | Charles River Laboratories | Health Care | 3,2 % |
+| **CRWD** | CrowdStrike | Information Technology | 2,5 % |
+| **GMAB.CO** | Genmab A/S | Health Care | 2,2 % |
 
 Liquidités : 0,0 %
-
-**Réajustement décidé ce soir**, exécuté à la clôture de la prochaine séance : MSI 9,2 %, DB1.DE 8,1 %, IMCD.AS 7,8 %, DSFIR.AS 6,6 %, CPAY 6,2 %, DEMANT.CO 5,2 %, HAS 5,0 %, MAERSK-B.CO 4,9 %, PSX 4,9 %, BAYN.DE 4,8 %, CBOE 4,7 %, REP.MC 4,7 %, BBY 4,2 %, SWK 4,1 %, MPC 4,0 %, VLO 4,0 %, RAND.AS 3,6 %, CRL 3,2 %, CRWD 2,5 %, GMAB.CO 2,2 %.
 
 ## 2. Simulation sur le passé
 
@@ -99,8 +95,8 @@ Du **2016-01-13** au **2026-11-13**, mêmes règles, mêmes frais. Écart avec l
 | Stratégie | Valeur | Rendement annuel | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
 | Moteur actuel | 27 231 € | +9,7 % | **-7,9 %** | -24,3 % | 38 % | -1,8 | 13 895 € |
-| Momentum | 78 911 € | +21,0 % | **+3,4 %** | -39,9 % | 52 % | +1,0 | 6 534 € |
-| Momentum + filtre | 61 945 € | +18,3 % | **+0,8 %** | -31,5 % | 50 % | +0,2 | 5 655 € |
+| Momentum | 79 623 € | +21,1 % | **+3,5 %** | -39,9 % | 52 % | +1,0 | 6 569 € |
+| Momentum + filtre | 61 534 € | +18,3 % | **+0,7 %** | -32,0 % | 50 % | +0,2 | 5 606 € |
 | *Marché (référence)* | 57 801 € | +17,6 % | — | -37,2 % | — | — | 0 € |
 
 ### Année par année
@@ -108,16 +104,16 @@ Du **2016-01-13** au **2026-11-13**, mêmes règles, mêmes frais. Écart avec l
 | Année | Moteur actuel | Momentum | Momentum + filtre | Marché |
 |---|---|---|---|---|
 | 2016 | +19,8 % | +25,4 % | +19,3 % | +28,8 % |
-| 2017 | +23,3 % | +33,9 % | +33,9 % | +25,1 % |
-| 2018 | -4,5 % | +1,5 % | +19,2 % | -5,4 % |
+| 2017 | +23,3 % | +33,2 % | +33,2 % | +25,1 % |
+| 2018 | -4,5 % | +3,1 % | +19,2 % | -5,4 % |
 | 2019 | +15,1 % | +31,2 % | +19,1 % | +33,8 % |
 | 2020 | +7,9 % | +30,6 % | +33,7 % | +17,5 % |
 | 2021 | +6,3 % | +24,7 % | +24,7 % | +33,9 % |
 | 2022 | -12,3 % | -22,1 % | -24,6 % | -7,8 % |
-| 2023 | +15,6 % | +18,7 % | +7,7 % | +22,9 % |
+| 2023 | +15,6 % | +17,8 % | +6,9 % | +22,9 % |
 | 2024 | +9,6 % | +37,2 % | +37,2 % | +15,0 % |
 | 2025 | +12,1 % | +32,4 % | +13,8 % | +18,0 % |
-| 2026 | +17,5 % | +28,9 % | +28,9 % | +17,3 % |
+| 2026 | +17,5 % | +29,7 % | +29,7 % | +17,3 % |
 
 ## 3. Critères de passage à un compte de démonstration
 
