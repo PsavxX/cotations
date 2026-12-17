@@ -10,10 +10,10 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 740 € | -2,6 % | **+0,5 %** | -2,9 % | 100 % | — | 71 € |
-| Momentum | 9 604 € | -4,0 % | **-0,8 %** | -5,5 % | 100 % | — | 32 € |
-| Momentum + filtre | 9 604 € | -4,0 % | **-0,8 %** | -5,5 % | 100 % | — | 32 € |
-| *Marché (référence)* | 9 689 € | -3,1 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 659 € | -3,4 % | **+0,3 %** | -3,4 % | 100 % | — | 71 € |
+| Momentum | 9 592 € | -4,1 % | **-0,4 %** | -5,7 % | 100 % | — | 32 € |
+| Momentum + filtre | 9 592 € | -4,1 % | **-0,4 %** | -5,7 % | 100 % | — | 32 € |
+| *Marché (référence)* | 9 633 € | -3,7 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
@@ -38,7 +38,7 @@ Liquidités : 0,0 %
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **MSI** | Motorola Solutions | Information Technology | 9,2 % |
+| **MSI** | Motorola Solutions | Information Technology | 9,1 % |
 | **DB1.DE** | Deutsche Börse AG | Financials | 8,1 % |
 | **IMCD.AS** | IMCD N.V. | Materials | 7,8 % |
 | **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,7 % |
@@ -52,8 +52,8 @@ Liquidités : 0,0 %
 | **REP.MC** | Repsol, S.A. | Energy | 4,7 % |
 | **BBY** | Best Buy | Consumer Discretionary | 4,2 % |
 | **SWK** | Stanley Black & Decker | Industrials | 4,1 % |
-| **MPC** | Marathon Petroleum | Energy | 4,0 % |
 | **VLO** | Valero Energy | Energy | 4,0 % |
+| **MPC** | Marathon Petroleum | Energy | 4,0 % |
 | **RAND.AS** | Randstad N.V. | Industrials | 3,5 % |
 | **CRL** | Charles River Laboratories | Health Care | 3,2 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,5 % |
@@ -65,7 +65,7 @@ Liquidités : 0,0 %
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **MSI** | Motorola Solutions | Information Technology | 9,2 % |
+| **MSI** | Motorola Solutions | Information Technology | 9,1 % |
 | **DB1.DE** | Deutsche Börse AG | Financials | 8,1 % |
 | **IMCD.AS** | IMCD N.V. | Materials | 7,8 % |
 | **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,7 % |
@@ -79,8 +79,8 @@ Liquidités : 0,0 %
 | **REP.MC** | Repsol, S.A. | Energy | 4,7 % |
 | **BBY** | Best Buy | Consumer Discretionary | 4,2 % |
 | **SWK** | Stanley Black & Decker | Industrials | 4,1 % |
-| **MPC** | Marathon Petroleum | Energy | 4,0 % |
 | **VLO** | Valero Energy | Energy | 4,0 % |
+| **MPC** | Marathon Petroleum | Energy | 4,0 % |
 | **RAND.AS** | Randstad N.V. | Industrials | 3,5 % |
 | **CRL** | Charles River Laboratories | Health Care | 3,2 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,5 % |
@@ -95,8 +95,8 @@ Du **2016-01-13** au **2026-11-13**, mêmes règles, mêmes frais. Écart avec l
 | Stratégie | Valeur | Rendement annuel | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
 | Moteur actuel | 27 231 € | +9,7 % | **-7,9 %** | -24,3 % | 38 % | -1,8 | 13 895 € |
-| Momentum | 79 623 € | +21,1 % | **+3,5 %** | -39,9 % | 52 % | +1,0 | 6 569 € |
-| Momentum + filtre | 61 534 € | +18,3 % | **+0,7 %** | -32,0 % | 50 % | +0,2 | 5 606 € |
+| Momentum | 78 911 € | +21,0 % | **+3,4 %** | -39,9 % | 52 % | +1,0 | 6 534 € |
+| Momentum + filtre | 61 945 € | +18,3 % | **+0,8 %** | -31,5 % | 50 % | +0,2 | 5 655 € |
 | *Marché (référence)* | 57 801 € | +17,6 % | — | -37,2 % | — | — | 0 € |
 
 ### Année par année
@@ -104,16 +104,16 @@ Du **2016-01-13** au **2026-11-13**, mêmes règles, mêmes frais. Écart avec l
 | Année | Moteur actuel | Momentum | Momentum + filtre | Marché |
 |---|---|---|---|---|
 | 2016 | +19,8 % | +25,4 % | +19,3 % | +28,8 % |
-| 2017 | +23,3 % | +33,2 % | +33,2 % | +25,1 % |
-| 2018 | -4,5 % | +3,1 % | +19,2 % | -5,4 % |
+| 2017 | +23,3 % | +33,9 % | +33,9 % | +25,1 % |
+| 2018 | -4,5 % | +1,5 % | +19,2 % | -5,4 % |
 | 2019 | +15,1 % | +31,2 % | +19,1 % | +33,8 % |
 | 2020 | +7,9 % | +30,6 % | +33,7 % | +17,5 % |
 | 2021 | +6,3 % | +24,7 % | +24,7 % | +33,9 % |
 | 2022 | -12,3 % | -22,1 % | -24,6 % | -7,8 % |
-| 2023 | +15,6 % | +17,8 % | +6,9 % | +22,9 % |
+| 2023 | +15,6 % | +18,7 % | +7,7 % | +22,9 % |
 | 2024 | +9,6 % | +37,2 % | +37,2 % | +15,0 % |
 | 2025 | +12,1 % | +32,4 % | +13,8 % | +18,0 % |
-| 2026 | +17,5 % | +29,7 % | +29,7 % | +17,3 % |
+| 2026 | +17,5 % | +28,9 % | +28,9 % | +17,3 % |
 
 ## 3. Critères de passage à un compte de démonstration
 

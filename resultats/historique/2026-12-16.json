@@ -9,8 +9,17 @@
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 10,
-   "prix": 220.28,
-   "score_final": 0.763
+   "prix": 220.9,
+   "score_final": 0.8024
+  },
+  {
+   "ticker": "CASY",
+   "nom": "Casey's",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 765.0,
+   "score_final": 0.828
   },
   {
    "ticker": "ORA.PA",
@@ -49,15 +58,6 @@
    "score_final": 0.722
   },
   {
-   "ticker": "CASY",
-   "nom": "Casey's",
-   "secteur": "Consumer Staples",
-   "sens": "HAUSSE",
-   "surete": 9,
-   "prix": 752.145,
-   "score_final": 0.7205
-  },
-  {
    "ticker": "HO.PA",
    "nom": "Thales S.A.",
    "secteur": "Industrials",
@@ -90,8 +90,8 @@
    "secteur": "Information Technology",
    "sens": "HAUSSE",
    "surete": 8,
-   "prix": 117.98,
-   "score_final": 0.6595
+   "prix": 118.44,
+   "score_final": 0.696
   }
  ],
  "baisse": [
@@ -101,26 +101,17 @@
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 12.695,
-   "score_final": -0.9028
+   "prix": 12.63,
+   "score_final": -0.9106
   },
   {
-   "ticker": "FITB",
-   "nom": "Fifth Third Bancorp",
+   "ticker": "KEY",
+   "nom": "KeyCorp",
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 45.195,
-   "score_final": -0.8692
-  },
-  {
-   "ticker": "PNC",
-   "nom": "PNC Financial Services",
-   "secteur": "Financials",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 191.18,
-   "score_final": -0.8692
+   "prix": 17.35,
+   "score_final": -0.901
   },
   {
    "ticker": "UBER",
@@ -128,8 +119,26 @@
    "secteur": "Industrials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 58.51,
-   "score_final": -0.8569
+   "prix": 57.61,
+   "score_final": -0.899
+  },
+  {
+   "ticker": "LYB",
+   "nom": "LyondellBasell",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 46.42,
+   "score_final": -0.8803
+  },
+  {
+   "ticker": "CFG",
+   "nom": "Citizens Financial Group",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 52.76,
+   "score_final": -0.8701
   },
   {
    "ticker": "MSFT",
@@ -137,8 +146,26 @@
    "secteur": "Information Technology",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 428.0075,
-   "score_final": -0.8322
+   "prix": 422.28,
+   "score_final": -0.8662
+  },
+  {
+   "ticker": "GIS",
+   "nom": "General Mills",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 30.68,
+   "score_final": -0.8379
+  },
+  {
+   "ticker": "ADM",
+   "nom": "Archer Daniels Midland",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 61.04,
+   "score_final": -0.7951
   },
   {
    "ticker": "MONC.MI",
@@ -150,40 +177,13 @@
    "score_final": -0.7891
   },
   {
-   "ticker": "GIS",
-   "nom": "General Mills",
-   "secteur": "Consumer Staples",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 31.305,
-   "score_final": -0.7481
-  },
-  {
-   "ticker": "ADM",
-   "nom": "Archer Daniels Midland",
-   "secteur": "Consumer Staples",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 61.495,
-   "score_final": -0.7479
-  },
-  {
    "ticker": "EBAY",
    "nom": "eBay Inc.",
    "secteur": "Consumer Discretionary",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 102.34,
-   "score_final": -0.6709
-  },
-  {
-   "ticker": "ROST",
-   "nom": "Ross Stores",
-   "secteur": "Consumer Discretionary",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 192.53,
-   "score_final": -0.6592
+   "prix": 100.27,
+   "score_final": -0.7665
   }
  ]
 }
