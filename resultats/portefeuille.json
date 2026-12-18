@@ -47,17 +47,17 @@
   "moteur": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 27231.494606619774,
-   "total": 1.7231494606619773,
+   "valeur": 27231.494606619766,
+   "total": 1.7231494606619768,
    "annuel": 0.0968801456585946,
-   "annuel_ref": 0.1757915354065922,
-   "ecart_annuel": -0.0789113897479976,
+   "annuel_ref": 0.17579153540659243,
+   "ecart_annuel": -0.07891138974799783,
    "volatilite": 0.15238174290405784,
    "pire_baisse": -0.24329094642464055,
-   "pire_baisse_ref": -0.3718517356569425,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.38461538461538464,
-   "t_mensuel": -1.8298861103310091,
+   "t_mensuel": -1.8298861103310093,
    "annualise": true
   },
   "momentum": {
@@ -66,11 +66,11 @@
    "valeur": 78911.19354500512,
    "total": 6.891119354500512,
    "annuel": 0.21006912200470174,
-   "annuel_ref": 0.1757915354065922,
-   "ecart_annuel": 0.03427758659810953,
-   "volatilite": 0.21430550119734168,
+   "annuel_ref": 0.17579153540659243,
+   "ecart_annuel": 0.03427758659810931,
+   "volatilite": 0.21430550119734165,
    "pire_baisse": -0.39875735892546826,
-   "pire_baisse_ref": -0.3718517356569425,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.5153846153846153,
    "t_mensuel": 1.0108669421862388,
@@ -82,27 +82,27 @@
    "valeur": 61945.44855266035,
    "total": 5.194544855266035,
    "annuel": 0.18333102381802546,
-   "annuel_ref": 0.1757915354065922,
-   "ecart_annuel": 0.007539488411433259,
+   "annuel_ref": 0.17579153540659243,
+   "ecart_annuel": 0.007539488411433037,
    "volatilite": 0.18371632449388814,
    "pire_baisse": -0.3149252267968352,
-   "pire_baisse_ref": -0.3718517356569425,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.5,
-   "t_mensuel": 0.20872264253671927,
+   "t_mensuel": 0.20872264253671957,
    "annualise": true
   },
   "marche": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 57801.082312041064,
-   "total": 4.780108231204107,
-   "annuel": 0.1757915354065922,
-   "annuel_ref": 0.1757915354065922,
+   "valeur": 57801.08231204108,
+   "total": 4.780108231204108,
+   "annuel": 0.17579153540659243,
+   "annuel_ref": 0.17579153540659243,
    "ecart_annuel": 0.0,
    "volatilite": 0.16057753629463117,
-   "pire_baisse": -0.3718517356569425,
-   "pire_baisse_ref": -0.3718517356569425,
+   "pire_baisse": -0.37185173565694263,
+   "pire_baisse_ref": -0.37185173565694263,
    "mois": 130,
    "mois_gagnants": 0.0,
    "t_mensuel": NaN,
@@ -113,16 +113,16 @@
   "moteur": {
    "depuis": "2026-11-16",
    "jusqua": "2026-12-16",
-   "valeur": 9658.957126146666,
-   "total": -0.03410428738533333,
-   "annuel": -0.03410428738533333,
-   "annuel_ref": -0.0366588481938539,
-   "ecart_annuel": 0.0025545608085205673,
-   "volatilite": 0.113055307348226,
-   "pire_baisse": -0.03410428738533333,
+   "valeur": 9598.383266157167,
+   "total": -0.040161673384283336,
+   "annuel": -0.040161673384283336,
+   "annuel_ref": -0.030010385303623432,
+   "ecart_annuel": -0.010151288080659904,
+   "volatilite": 0.11859155790211927,
+   "pire_baisse": -0.040161673384283336,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
-   "mois_gagnants": 1.0,
+   "mois_gagnants": 0.0,
    "t_mensuel": NaN,
    "annualise": false,
    "positions": [
@@ -130,61 +130,61 @@
      "ticker": "TKO",
      "nom": "TKO Group Holdings",
      "secteur": "Communication Services",
-     "poids": 0.1007
-    },
-    {
-     "ticker": "LYV",
-     "nom": "Live Nation Entertainment",
-     "secteur": "Communication Services",
-     "poids": 0.1007
-    },
-    {
-     "ticker": "CASY",
-     "nom": "Casey's",
-     "secteur": "Consumer Staples",
-     "poids": 0.1007
+     "poids": 0.1015
     },
     {
      "ticker": "ORSTED.CO",
      "nom": "Ørsted A/S",
      "secteur": "Utilities",
-     "poids": 0.1007
+     "poids": 0.1014
     },
     {
-     "ticker": "WKL.AS",
-     "nom": "Wolters Kluwer N.V.",
-     "secteur": "Industrials",
-     "poids": 0.1003
-    },
-    {
-     "ticker": "CPR.MI",
-     "nom": "Davide Campari-Milano N.V.",
-     "secteur": "Consumer Staples",
-     "poids": 0.1003
-    },
-    {
-     "ticker": "GIVN.SW",
-     "nom": "Givaudan SA",
-     "secteur": "Materials",
-     "poids": 0.0998
+     "ticker": "LYV",
+     "nom": "Live Nation Entertainment",
+     "secteur": "Communication Services",
+     "poids": 0.1009
     },
     {
      "ticker": "DSFIR.AS",
      "nom": "DSM-Firmenich AG",
      "secteur": "Materials",
-     "poids": 0.0997
+     "poids": 0.1006
+    },
+    {
+     "ticker": "WKL.AS",
+     "nom": "Wolters Kluwer N.V.",
+     "secteur": "Industrials",
+     "poids": 0.1005
+    },
+    {
+     "ticker": "GIVN.SW",
+     "nom": "Givaudan SA",
+     "secteur": "Materials",
+     "poids": 0.1004
+    },
+    {
+     "ticker": "CPR.MI",
+     "nom": "Davide Campari-Milano N.V.",
+     "secteur": "Consumer Staples",
+     "poids": 0.1
     },
     {
      "ticker": "HO.PA",
      "nom": "Thales S.A.",
      "secteur": "Industrials",
-     "poids": 0.0993
+     "poids": 0.0992
+    },
+    {
+     "ticker": "CASY",
+     "nom": "Casey's",
+     "secteur": "Consumer Staples",
+     "poids": 0.0991
     },
     {
      "ticker": "BA.L",
      "nom": "BAE Systems plc",
      "secteur": "Industrials",
-     "poids": 0.0979
+     "poids": 0.0964
     }
    ],
    "liquidites": 0.0
@@ -192,13 +192,13 @@
   "momentum": {
    "depuis": "2026-11-16",
    "jusqua": "2026-12-16",
-   "valeur": 9592.17722881818,
-   "total": -0.04078227711818194,
-   "annuel": -0.04078227711818194,
-   "annuel_ref": -0.0366588481938539,
-   "ecart_annuel": -0.004123428924328043,
-   "volatilite": 0.1995157378598703,
-   "pire_baisse": -0.05664325037961471,
+   "valeur": 9743.56081889514,
+   "total": -0.025643918110486053,
+   "annuel": -0.025643918110486053,
+   "annuel_ref": -0.030010385303623432,
+   "ecart_annuel": 0.00436646719313738,
+   "volatilite": 0.20365724201374089,
+   "pire_baisse": -0.051765170316446785,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
    "mois_gagnants": 1.0,
@@ -331,13 +331,13 @@
   "momentum_filtre": {
    "depuis": "2026-11-16",
    "jusqua": "2026-12-16",
-   "valeur": 9592.17722881818,
-   "total": -0.04078227711818194,
-   "annuel": -0.04078227711818194,
-   "annuel_ref": -0.0366588481938539,
-   "ecart_annuel": -0.004123428924328043,
-   "volatilite": 0.1995157378598703,
-   "pire_baisse": -0.05664325037961471,
+   "valeur": 9743.56081889514,
+   "total": -0.025643918110486053,
+   "annuel": -0.025643918110486053,
+   "annuel_ref": -0.030010385303623432,
+   "ecart_annuel": 0.00436646719313738,
+   "volatilite": 0.20365724201374089,
+   "pire_baisse": -0.051765170316446785,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
    "mois_gagnants": 1.0,
@@ -470,12 +470,12 @@
   "marche": {
    "depuis": "2026-11-16",
    "jusqua": "2026-12-16",
-   "valeur": 9633.41151806146,
-   "total": -0.0366588481938539,
-   "annuel": -0.0366588481938539,
-   "annuel_ref": -0.0366588481938539,
+   "valeur": 9699.896146963765,
+   "total": -0.030010385303623432,
+   "annuel": -0.030010385303623432,
+   "annuel_ref": -0.030010385303623432,
    "ecart_annuel": 0.0,
-   "volatilite": 0.18704172428694654,
+   "volatilite": 0.18694213610768595,
    "pire_baisse": -0.05416849654041922,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,

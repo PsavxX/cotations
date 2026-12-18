@@ -10,10 +10,10 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 659 € | -3,4 % | **+0,3 %** | -3,4 % | 100 % | — | 71 € |
-| Momentum | 9 592 € | -4,1 % | **-0,4 %** | -5,7 % | 100 % | — | 32 € |
-| Momentum + filtre | 9 592 € | -4,1 % | **-0,4 %** | -5,7 % | 100 % | — | 32 € |
-| *Marché (référence)* | 9 633 € | -3,7 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 598 € | -4,0 % | **-1,0 %** | -4,0 % | 0 % | — | 71 € |
+| Momentum | 9 744 € | -2,6 % | **+0,4 %** | -5,2 % | 100 % | — | 32 € |
+| Momentum + filtre | 9 744 € | -2,6 % | **+0,4 %** | -5,2 % | 100 % | — | 32 € |
+| *Marché (référence)* | 9 700 € | -3,0 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
@@ -21,16 +21,16 @@ Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **TKO** | TKO Group Holdings | Communication Services | 10,1 % |
-| **LYV** | Live Nation Entertainment | Communication Services | 10,1 % |
-| **CASY** | Casey's | Consumer Staples | 10,1 % |
+| **TKO** | TKO Group Holdings | Communication Services | 10,2 % |
 | **ORSTED.CO** | Ørsted A/S | Utilities | 10,1 % |
-| **WKL.AS** | Wolters Kluwer N.V. | Industrials | 10,0 % |
-| **CPR.MI** | Davide Campari-Milano N.V. | Consumer Staples | 10,0 % |
+| **LYV** | Live Nation Entertainment | Communication Services | 10,1 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 10,1 % |
+| **WKL.AS** | Wolters Kluwer N.V. | Industrials | 10,1 % |
 | **GIVN.SW** | Givaudan SA | Materials | 10,0 % |
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 10,0 % |
+| **CPR.MI** | Davide Campari-Milano N.V. | Consumer Staples | 10,0 % |
 | **HO.PA** | Thales S.A. | Industrials | 9,9 % |
-| **BA.L** | BAE Systems plc | Industrials | 9,8 % |
+| **CASY** | Casey's | Consumer Staples | 9,9 % |
+| **BA.L** | BAE Systems plc | Industrials | 9,6 % |
 
 Liquidités : 0,0 %
 
@@ -124,6 +124,6 @@ Fixés le 2026-11-14, avant le début du test :
 | Simulation sur au moins 8 ans | oui | oui | oui |
 | Simulation : bat le marché, t > 2 | non | non | non |
 | Suivi en direct depuis au moins 6 mois | non | non | non |
-| Suivi en direct : bat le marché | oui | non | non |
+| Suivi en direct : bat le marché | non | oui | oui |
 | Pire baisse acceptable pour Pierre | à fixer | à fixer | à fixer |
 

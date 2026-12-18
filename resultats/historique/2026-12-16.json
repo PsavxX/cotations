@@ -9,17 +9,8 @@
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 10,
-   "prix": 220.9,
-   "score_final": 0.8024
-  },
-  {
-   "ticker": "CASY",
-   "nom": "Casey's",
-   "secteur": "Consumer Staples",
-   "sens": "HAUSSE",
-   "surete": 9,
-   "prix": 765.0,
-   "score_final": 0.828
+   "prix": 221.29,
+   "score_final": 0.8559
   },
   {
    "ticker": "ORA.PA",
@@ -27,8 +18,8 @@
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 16.545,
-   "score_final": 0.789
+   "prix": 16.575,
+   "score_final": 0.8254
   },
   {
    "ticker": "DEMANT.CO",
@@ -36,8 +27,8 @@
    "secteur": "Health Care",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 381.8,
-   "score_final": 0.7467
+   "prix": 383.4,
+   "score_final": 0.7776
   },
   {
    "ticker": "ORSTED.CO",
@@ -45,8 +36,8 @@
    "secteur": "Utilities",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 155.0,
-   "score_final": 0.7375
+   "prix": 155.15,
+   "score_final": 0.7697
   },
   {
    "ticker": "KPN.AS",
@@ -54,26 +45,17 @@
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 4.667,
-   "score_final": 0.722
+   "prix": 4.635,
+   "score_final": 0.6965
   },
   {
-   "ticker": "HO.PA",
-   "nom": "Thales S.A.",
-   "secteur": "Industrials",
+   "ticker": "CASY",
+   "nom": "Casey's",
+   "secteur": "Consumer Staples",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 267.9,
-   "score_final": 0.6077
-  },
-  {
-   "ticker": "LDO.MI",
-   "nom": "Leonardo S.p.a.",
-   "secteur": "Industrials",
-   "sens": "HAUSSE",
-   "surete": 9,
-   "prix": 56.95,
-   "score_final": 0.5834
+   "prix": 748.49,
+   "score_final": 0.6213
   },
   {
    "ticker": "WKL.AS",
@@ -81,37 +63,64 @@
    "secteur": "Industrials",
    "sens": "HAUSSE",
    "surete": 9,
-   "prix": 94.82,
-   "score_final": 0.5796
+   "prix": 94.44,
+   "score_final": 0.5566
   },
   {
-   "ticker": "CSCO",
-   "nom": "Cisco",
-   "secteur": "Information Technology",
+   "ticker": "AMT",
+   "nom": "American Tower",
+   "secteur": "Real Estate",
    "sens": "HAUSSE",
    "surete": 8,
-   "prix": 118.44,
-   "score_final": 0.696
+   "prix": 195.61,
+   "score_final": 0.6718
+  },
+  {
+   "ticker": "DSFIR.AS",
+   "nom": "DSM-Firmenich AG",
+   "secteur": "Materials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 116.55,
+   "score_final": 0.5156
+  },
+  {
+   "ticker": "HO.PA",
+   "nom": "Thales S.A.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 265.9,
+   "score_final": 0.5134
   }
  ],
  "baisse": [
+  {
+   "ticker": "PNC",
+   "nom": "PNC Financial Services",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 191.48,
+   "score_final": -0.9078
+  },
+  {
+   "ticker": "USB",
+   "nom": "U.S. Bancorp",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 50.74,
+   "score_final": -0.9055
+  },
   {
    "ticker": "HBAN",
    "nom": "Huntington Bancshares",
    "secteur": "Financials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 12.63,
-   "score_final": -0.9106
-  },
-  {
-   "ticker": "KEY",
-   "nom": "KeyCorp",
-   "secteur": "Financials",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 17.35,
-   "score_final": -0.901
+   "prix": 12.84,
+   "score_final": -0.8945
   },
   {
    "ticker": "UBER",
@@ -119,35 +128,8 @@
    "secteur": "Industrials",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 57.61,
-   "score_final": -0.899
-  },
-  {
-   "ticker": "LYB",
-   "nom": "LyondellBasell",
-   "secteur": "Materials",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 46.42,
-   "score_final": -0.8803
-  },
-  {
-   "ticker": "CFG",
-   "nom": "Citizens Financial Group",
-   "secteur": "Financials",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 52.76,
-   "score_final": -0.8701
-  },
-  {
-   "ticker": "MSFT",
-   "nom": "Microsoft",
-   "secteur": "Information Technology",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 422.28,
-   "score_final": -0.8662
+   "prix": 58.3,
+   "score_final": -0.8539
   },
   {
    "ticker": "GIS",
@@ -155,8 +137,26 @@
    "secteur": "Consumer Staples",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 30.68,
-   "score_final": -0.8379
+   "prix": 30.29,
+   "score_final": -0.8532
+  },
+  {
+   "ticker": "MSFT",
+   "nom": "Microsoft",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 422.29,
+   "score_final": -0.848
+  },
+  {
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 152.74,
+   "score_final": -0.8227
   },
   {
    "ticker": "ADM",
@@ -164,26 +164,26 @@
    "secteur": "Consumer Staples",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 61.04,
-   "score_final": -0.7951
+   "prix": 60.83,
+   "score_final": -0.7997
   },
   {
-   "ticker": "MONC.MI",
-   "nom": "Moncler S.p.A.",
-   "secteur": "Consumer Discretionary",
+   "ticker": "ALGN",
+   "nom": "Align Technology",
+   "secteur": "Health Care",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 35.14,
-   "score_final": -0.7891
+   "prix": 142.41,
+   "score_final": -0.7564
   },
   {
-   "ticker": "EBAY",
-   "nom": "eBay Inc.",
-   "secteur": "Consumer Discretionary",
+   "ticker": "FE",
+   "nom": "FirstEnergy",
+   "secteur": "Utilities",
    "sens": "BAISSE",
    "surete": 9,
-   "prix": 100.27,
-   "score_final": -0.7665
+   "prix": 44.18,
+   "score_final": -0.739
   }
  ]
 }

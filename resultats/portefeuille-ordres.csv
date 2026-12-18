@@ -17,7 +17,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-01,Moteur actuel,CBOE,Cboe Global Markets,vente,984.32,363.92
 2026-12-01,Moteur actuel,CHRW,C.H. Robinson,achat,996.31,144.8498
 2026-12-01,Moteur actuel,COST,Costco,vente,996.01,1077.0601
-2026-12-01,Moteur actuel,DIS,Walt Disney Company (The),achat,996.31,130.98
+2026-12-01,Moteur actuel,DIS,Walt Disney Company (The),achat,996.31,129.9703
 2026-12-01,Moteur actuel,DRI,Darden Restaurants,achat,996.31,243.26
 2026-12-01,Moteur actuel,EN.PA,Bouygues SA,vente,1001.7,43.88
 2026-12-01,Moteur actuel,ES,Eversource Energy,vente,1001.01,70.9212
@@ -33,7 +33,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-15,Moteur actuel,CASY,Casey's,achat,972.36,765.0
 2026-12-15,Moteur actuel,CHRW,C.H. Robinson,vente,937.71,136.33
 2026-12-15,Moteur actuel,CPR.MI,Davide Campari-Milano N.V.,achat,972.36,7.186
-2026-12-15,Moteur actuel,DIS,Walt Disney Company (The),vente,986.72,129.72
+2026-12-15,Moteur actuel,DIS,Walt Disney Company (The),vente,986.72,128.72
 2026-12-15,Moteur actuel,DRI,Darden Restaurants,vente,930.2,227.12
 2026-12-15,Moteur actuel,DSFIR.AS,DSM-Firmenich AG,achat,972.36,117.4
 2026-12-15,Moteur actuel,GIVN.SW,Givaudan SA,achat,972.36,4295.0
@@ -68,37 +68,37 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Momentum,TGT,Target Corporation,achat,628.02,159.53
 2026-11-17,Momentum,VLO,Valero Energy,achat,438.51,362.4448
 2026-11-17,Momentum,WPP.L,WPP plc,achat,575.48,405.7
-2026-12-16,Momentum,ABN.AS,ABN AMRO Bank N.V.,vente,624.16,36.17
-2026-12-16,Momentum,ABNB,Airbnb,vente,443.2,180.12
-2026-12-16,Momentum,BAYN.DE,Bayer Aktiengesellschaft,achat,463.23,55.82
-2026-12-16,Momentum,BBY,Best Buy,achat,399.45,90.98
-2026-12-16,Momentum,CBOE,Cboe Global Markets,achat,448.68,373.74
-2026-12-16,Momentum,CPAY,Corpay,achat,598.94,432.73
-2026-12-16,Momentum,CRL,Charles River Laboratories,vente,71.48,321.22
-2026-12-16,Momentum,CRWD,CrowdStrike,vente,28.32,231.75
-2026-12-16,Momentum,DB1.DE,Deutsche Börse AG,achat,781.07,312.3
-2026-12-16,Momentum,DELL,Dell Technologies,vente,198.14,298.3
-2026-12-16,Momentum,DEMANT.CO,Demant A/S,vente,208.96,381.8
-2026-12-16,Momentum,DSFIR.AS,DSM-Firmenich AG,vente,154.12,116.25
-2026-12-16,Momentum,EDEN.PA,Edenred SE,vente,522.14,24.45
-2026-12-16,Momentum,GMAB.CO,Genmab A/S,achat,215.57,3705.0
-2026-12-16,Momentum,HAS,Hasbro,achat,480.32,116.12
-2026-12-16,Momentum,HPE,Hewlett Packard Enterprise,vente,238.6,42.64
-2026-12-16,Momentum,HUM,Humana,vente,463.64,417.03
-2026-12-16,Momentum,IMCD.AS,IMCD N.V.,achat,749.77,98.38
-2026-12-16,Momentum,MAERSK-B.CO,A.P. Møller - Mærsk A/S,vente,68.43,20090.0
-2026-12-16,Momentum,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,vente,705.24,25.44
-2026-12-16,Momentum,MPC,Marathon Petroleum,vente,5.71,335.3
-2026-12-16,Momentum,MSI,Motorola Solutions,achat,869.21,542.11
-2026-12-16,Momentum,NTAP,NetApp,vente,355.41,169.69
-2026-12-16,Momentum,PSX,Phillips 66,vente,15.21,229.95
-2026-12-16,Momentum,RAND.AS,Randstad N.V.,achat,340.68,42.58
-2026-12-16,Momentum,REP.MC,"Repsol, S.A.",vente,24.66,25.57
-2026-12-16,Momentum,RVTY,Revvity,vente,439.4,146.94
-2026-12-16,Momentum,SWK,Stanley Black & Decker,achat,390.33,95.36
-2026-12-16,Momentum,TGT,Target Corporation,vente,624.39,158.61
-2026-12-16,Momentum,VLO,Valero Energy,vente,14.29,327.2
-2026-12-16,Momentum,WPP.L,WPP plc,vente,548.96,387.0
+2026-12-16,Momentum,ABN.AS,ABN AMRO Bank N.V.,vente,620.88,35.98
+2026-12-16,Momentum,ABNB,Airbnb,vente,448.34,182.21
+2026-12-16,Momentum,BAYN.DE,Bayer Aktiengesellschaft,achat,470.54,55.06
+2026-12-16,Momentum,BBY,Best Buy,achat,405.75,93.37
+2026-12-16,Momentum,CBOE,Cboe Global Markets,achat,455.76,363.55
+2026-12-16,Momentum,CPAY,Corpay,achat,608.4,450.02
+2026-12-16,Momentum,CRL,Charles River Laboratories,vente,87.33,338.76
+2026-12-16,Momentum,CRWD,CrowdStrike,vente,28.45,235.13
+2026-12-16,Momentum,DB1.DE,Deutsche Börse AG,achat,793.39,312.0
+2026-12-16,Momentum,DELL,Dell Technologies,vente,214.34,322.7
+2026-12-16,Momentum,DEMANT.CO,Demant A/S,vente,204.01,383.4
+2026-12-16,Momentum,DSFIR.AS,DSM-Firmenich AG,vente,146.02,116.55
+2026-12-16,Momentum,EDEN.PA,Edenred SE,vente,526.19,24.64
+2026-12-16,Momentum,GMAB.CO,Genmab A/S,achat,218.97,3691.0
+2026-12-16,Momentum,HAS,Hasbro,achat,487.9,117.9
+2026-12-16,Momentum,HPE,Hewlett Packard Enterprise,vente,248.23,44.36
+2026-12-16,Momentum,HUM,Humana,vente,473.49,425.89
+2026-12-16,Momentum,IMCD.AS,IMCD N.V.,achat,761.6,98.06
+2026-12-16,Momentum,MAERSK-B.CO,A.P. Møller - Mærsk A/S,vente,62.32,20140.0
+2026-12-16,Momentum,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,vente,695.26,25.08
+2026-12-16,Momentum,MPC,Marathon Petroleum,vente,5.66,340.47
+2026-12-16,Momentum,MSI,Motorola Solutions,achat,882.93,542.24
+2026-12-16,Momentum,NTAP,NetApp,vente,372.02,177.62
+2026-12-16,Momentum,PSX,Phillips 66,vente,18.43,234.98
+2026-12-16,Momentum,RAND.AS,Randstad N.V.,achat,346.05,41.8
+2026-12-16,Momentum,REP.MC,"Repsol, S.A.",vente,27.58,26.11
+2026-12-16,Momentum,RVTY,Revvity,vente,466.97,156.16
+2026-12-16,Momentum,SWK,Stanley Black & Decker,achat,396.49,96.64
+2026-12-16,Momentum,TGT,Target Corporation,vente,639.2,162.37
+2026-12-16,Momentum,VLO,Valero Energy,vente,15.87,333.48
+2026-12-16,Momentum,WPP.L,WPP plc,vente,544.7,384.0
 2026-11-17,Momentum + filtre,ABN.AS,ABN AMRO Bank N.V.,achat,714.58,41.41
 2026-11-17,Momentum + filtre,ABNB,Airbnb,achat,445.22,180.94
 2026-11-17,Momentum + filtre,CRL,Charles River Laboratories,achat,392.19,332.16
@@ -119,34 +119,34 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Momentum + filtre,TGT,Target Corporation,achat,628.02,159.53
 2026-11-17,Momentum + filtre,VLO,Valero Energy,achat,438.51,362.4448
 2026-11-17,Momentum + filtre,WPP.L,WPP plc,achat,575.48,405.7
-2026-12-16,Momentum + filtre,ABN.AS,ABN AMRO Bank N.V.,vente,624.16,36.17
-2026-12-16,Momentum + filtre,ABNB,Airbnb,vente,443.2,180.12
-2026-12-16,Momentum + filtre,BAYN.DE,Bayer Aktiengesellschaft,achat,463.23,55.82
-2026-12-16,Momentum + filtre,BBY,Best Buy,achat,399.45,90.98
-2026-12-16,Momentum + filtre,CBOE,Cboe Global Markets,achat,448.68,373.74
-2026-12-16,Momentum + filtre,CPAY,Corpay,achat,598.94,432.73
-2026-12-16,Momentum + filtre,CRL,Charles River Laboratories,vente,71.48,321.22
-2026-12-16,Momentum + filtre,CRWD,CrowdStrike,vente,28.32,231.75
-2026-12-16,Momentum + filtre,DB1.DE,Deutsche Börse AG,achat,781.07,312.3
-2026-12-16,Momentum + filtre,DELL,Dell Technologies,vente,198.14,298.3
-2026-12-16,Momentum + filtre,DEMANT.CO,Demant A/S,vente,208.96,381.8
-2026-12-16,Momentum + filtre,DSFIR.AS,DSM-Firmenich AG,vente,154.12,116.25
-2026-12-16,Momentum + filtre,EDEN.PA,Edenred SE,vente,522.14,24.45
-2026-12-16,Momentum + filtre,GMAB.CO,Genmab A/S,achat,215.57,3705.0
-2026-12-16,Momentum + filtre,HAS,Hasbro,achat,480.32,116.12
-2026-12-16,Momentum + filtre,HPE,Hewlett Packard Enterprise,vente,238.6,42.64
-2026-12-16,Momentum + filtre,HUM,Humana,vente,463.64,417.03
-2026-12-16,Momentum + filtre,IMCD.AS,IMCD N.V.,achat,749.77,98.38
-2026-12-16,Momentum + filtre,MAERSK-B.CO,A.P. Møller - Mærsk A/S,vente,68.43,20090.0
-2026-12-16,Momentum + filtre,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,vente,705.24,25.44
-2026-12-16,Momentum + filtre,MPC,Marathon Petroleum,vente,5.71,335.3
-2026-12-16,Momentum + filtre,MSI,Motorola Solutions,achat,869.21,542.11
-2026-12-16,Momentum + filtre,NTAP,NetApp,vente,355.41,169.69
-2026-12-16,Momentum + filtre,PSX,Phillips 66,vente,15.21,229.95
-2026-12-16,Momentum + filtre,RAND.AS,Randstad N.V.,achat,340.68,42.58
-2026-12-16,Momentum + filtre,REP.MC,"Repsol, S.A.",vente,24.66,25.57
-2026-12-16,Momentum + filtre,RVTY,Revvity,vente,439.4,146.94
-2026-12-16,Momentum + filtre,SWK,Stanley Black & Decker,achat,390.33,95.36
-2026-12-16,Momentum + filtre,TGT,Target Corporation,vente,624.39,158.61
-2026-12-16,Momentum + filtre,VLO,Valero Energy,vente,14.29,327.2
-2026-12-16,Momentum + filtre,WPP.L,WPP plc,vente,548.96,387.0
+2026-12-16,Momentum + filtre,ABN.AS,ABN AMRO Bank N.V.,vente,620.88,35.98
+2026-12-16,Momentum + filtre,ABNB,Airbnb,vente,448.34,182.21
+2026-12-16,Momentum + filtre,BAYN.DE,Bayer Aktiengesellschaft,achat,470.54,55.06
+2026-12-16,Momentum + filtre,BBY,Best Buy,achat,405.75,93.37
+2026-12-16,Momentum + filtre,CBOE,Cboe Global Markets,achat,455.76,363.55
+2026-12-16,Momentum + filtre,CPAY,Corpay,achat,608.4,450.02
+2026-12-16,Momentum + filtre,CRL,Charles River Laboratories,vente,87.33,338.76
+2026-12-16,Momentum + filtre,CRWD,CrowdStrike,vente,28.45,235.13
+2026-12-16,Momentum + filtre,DB1.DE,Deutsche Börse AG,achat,793.39,312.0
+2026-12-16,Momentum + filtre,DELL,Dell Technologies,vente,214.34,322.7
+2026-12-16,Momentum + filtre,DEMANT.CO,Demant A/S,vente,204.01,383.4
+2026-12-16,Momentum + filtre,DSFIR.AS,DSM-Firmenich AG,vente,146.02,116.55
+2026-12-16,Momentum + filtre,EDEN.PA,Edenred SE,vente,526.19,24.64
+2026-12-16,Momentum + filtre,GMAB.CO,Genmab A/S,achat,218.97,3691.0
+2026-12-16,Momentum + filtre,HAS,Hasbro,achat,487.9,117.9
+2026-12-16,Momentum + filtre,HPE,Hewlett Packard Enterprise,vente,248.23,44.36
+2026-12-16,Momentum + filtre,HUM,Humana,vente,473.49,425.89
+2026-12-16,Momentum + filtre,IMCD.AS,IMCD N.V.,achat,761.6,98.06
+2026-12-16,Momentum + filtre,MAERSK-B.CO,A.P. Møller - Mærsk A/S,vente,62.32,20140.0
+2026-12-16,Momentum + filtre,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,vente,695.26,25.08
+2026-12-16,Momentum + filtre,MPC,Marathon Petroleum,vente,5.66,340.47
+2026-12-16,Momentum + filtre,MSI,Motorola Solutions,achat,882.93,542.24
+2026-12-16,Momentum + filtre,NTAP,NetApp,vente,372.02,177.62
+2026-12-16,Momentum + filtre,PSX,Phillips 66,vente,18.43,234.98
+2026-12-16,Momentum + filtre,RAND.AS,Randstad N.V.,achat,346.05,41.8
+2026-12-16,Momentum + filtre,REP.MC,"Repsol, S.A.",vente,27.58,26.11
+2026-12-16,Momentum + filtre,RVTY,Revvity,vente,466.97,156.16
+2026-12-16,Momentum + filtre,SWK,Stanley Black & Decker,achat,396.49,96.64
+2026-12-16,Momentum + filtre,TGT,Target Corporation,vente,639.2,162.37
+2026-12-16,Momentum + filtre,VLO,Valero Energy,vente,15.87,333.48
+2026-12-16,Momentum + filtre,WPP.L,WPP plc,vente,544.7,384.0
