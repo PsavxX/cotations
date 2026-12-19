@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-18",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "CASY",
+   "nom": "Casey's",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 775.7,
+   "score_final": 0.7644
+  },
+  {
+   "ticker": "VOD.L",
+   "nom": "Vodafone Group Public Limited Company",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 123.0,
+   "score_final": 0.8856
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 395.6,
+   "score_final": 0.8576
+  },
+  {
+   "ticker": "ORA.PA",
+   "nom": "Orange S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 16.71,
+   "score_final": 0.8486
+  },
+  {
+   "ticker": "AMT",
+   "nom": "American Tower",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 198.26,
+   "score_final": 0.7713
+  },
+  {
+   "ticker": "TEF.MC",
+   "nom": "Telefónica, S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 3.58,
+   "score_final": 0.6911
+  },
+  {
+   "ticker": "SBAC",
+   "nom": "SBA Communications",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 188.195,
+   "score_final": 0.6694
+  },
+  {
+   "ticker": "ORSTED.CO",
+   "nom": "Ørsted A/S",
+   "secteur": "Utilities",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 153.3,
+   "score_final": 0.61
+  },
+  {
+   "ticker": "CSCO",
+   "nom": "Cisco",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 130.97,
+   "score_final": 0.8971
+  },
+  {
+   "ticker": "CCI",
+   "nom": "Crown Castle",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 90.03,
+   "score_final": 0.6898
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "GIS",
+   "nom": "General Mills",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 29.93,
+   "score_final": -0.8355
+  },
+  {
+   "ticker": "GL",
+   "nom": "Globe Life",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 138.4,
+   "score_final": -0.8866
+  },
+  {
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 35.14,
+   "score_final": -0.8789
+  },
+  {
+   "ticker": "DHI",
+   "nom": "D. R. Horton",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 130.6,
+   "score_final": -0.8515
+  },
+  {
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 152.5,
+   "score_final": -0.8497
+  },
+  {
+   "ticker": "CRM",
+   "nom": "Salesforce",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 157.66,
+   "score_final": -0.8033
+  },
+  {
+   "ticker": "OTIS",
+   "nom": "Otis Worldwide",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 68.69,
+   "score_final": -0.7522
+  },
+  {
+   "ticker": "LYB",
+   "nom": "LyondellBasell",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 46.99,
+   "score_final": -0.7297
+  },
+  {
+   "ticker": "AFL",
+   "nom": "Aflac",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 113.63,
+   "score_final": -0.7199
+  },
+  {
+   "ticker": "SYK",
+   "nom": "Stryker Corporation",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 290.35,
+   "score_final": -0.6824
+  }
+ ]
+}
