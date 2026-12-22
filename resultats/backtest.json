@@ -1,31 +1,31 @@
 {
  "periode": [
   "2015-02-26",
-  "2026-12-18"
+  "2026-12-21"
  ],
  "valeurs": 788,
- "observations": 2275244,
+ "observations": 2276040,
  "par_horizon": {
   "1": {
-   "n": 2274456,
+   "n": 2275252,
    "corr": -0.0184,
    "corr_relatif": -0.0097,
    "derive": 0.062
   },
   "3": {
-   "n": 2272880,
-   "corr": -0.0233,
+   "n": 2273676,
+   "corr": -0.0235,
    "corr_relatif": -0.0117,
-   "derive": 0.182
+   "derive": 0.183
   },
   "5": {
-   "n": 2271304,
+   "n": 2272100,
    "corr": -0.0267,
-   "corr_relatif": -0.0123,
-   "derive": 0.301
+   "corr_relatif": -0.0122,
+   "derive": 0.302
   },
   "10": {
-   "n": 2267364,
+   "n": 2268160,
    "corr": -0.029,
    "corr_relatif": -0.0113,
    "derive": 0.598
@@ -34,113 +34,113 @@
  "par_surete": {
   "5": {
    "Surete 8-10 hausse": {
-    "n": 250496,
+    "n": 250516,
     "sens_correct": 53.5,
     "pari": 0.163,
     "pari_relatif": -0.073
    },
    "Surete 8-10 baisse": {
-    "n": 146852,
+    "n": 146900,
     "sens_correct": 43.1,
     "pari": -0.402,
     "pari_relatif": -0.006
    },
    "Surete 6-7 hausse": {
-    "n": 317574,
-    "sens_correct": 53.6,
+    "n": 317632,
+    "sens_correct": 53.5,
     "pari": 0.191,
-    "pari_relatif": -0.046
+    "pari_relatif": -0.047
    },
    "Surete 6-7 baisse": {
-    "n": 217489,
+    "n": 217575,
     "sens_correct": 44.6,
     "pari": -0.316,
-    "pari_relatif": 0.005
+    "pari_relatif": 0.006
    },
    "Surete 4-5 hausse": {
-    "n": 365143,
+    "n": 365217,
     "sens_correct": 53.4,
-    "pari": 0.222,
+    "pari": 0.223,
     "pari_relatif": -0.03
    },
    "Surete 4-5 baisse": {
-    "n": 320778,
+    "n": 320964,
     "sens_correct": 45.3,
-    "pari": -0.353,
-    "pari_relatif": -0.024
+    "pari": -0.354,
+    "pari_relatif": -0.023
    },
    "Surete 1-3 hausse": {
-    "n": 331686,
+    "n": 331795,
     "sens_correct": 53.0,
-    "pari": 0.292,
-    "pari_relatif": -0.025
+    "pari": 0.293,
+    "pari_relatif": -0.024
    },
    "Surete 1-3 baisse": {
-    "n": 321286,
+    "n": 321501,
     "sens_correct": 45.4,
-    "pari": -0.508,
-    "pari_relatif": -0.14
+    "pari": -0.51,
+    "pari_relatif": -0.141
    }
   },
   "10": {
    "Surete 8-10 hausse": {
-    "n": 250365,
+    "n": 250390,
     "sens_correct": 54.8,
     "pari": 0.379,
     "pari_relatif": -0.104
    },
    "Surete 8-10 baisse": {
-    "n": 146698,
+    "n": 146720,
     "sens_correct": 42.2,
-    "pari": -0.756,
+    "pari": -0.755,
     "pari_relatif": 0.012
    },
    "Surete 6-7 hausse": {
-    "n": 317142,
+    "n": 317239,
     "sens_correct": 54.8,
     "pari": 0.404,
     "pari_relatif": -0.092
    },
    "Surete 6-7 baisse": {
-    "n": 217210,
+    "n": 217265,
     "sens_correct": 43.3,
-    "pari": -0.617,
-    "pari_relatif": 0.003
+    "pari": -0.616,
+    "pari_relatif": 0.004
    },
    "Surete 4-5 hausse": {
-    "n": 364534,
+    "n": 364702,
     "sens_correct": 54.4,
-    "pari": 0.439,
+    "pari": 0.437,
     "pari_relatif": -0.06
    },
    "Surete 4-5 baisse": {
-    "n": 320242,
-    "sens_correct": 44.2,
+    "n": 320320,
+    "sens_correct": 44.3,
     "pari": -0.668,
-    "pari_relatif": -0.026
+    "pari_relatif": -0.025
    },
    "Surete 1-3 hausse": {
-    "n": 330745,
+    "n": 330957,
     "sens_correct": 54.4,
-    "pari": 0.665,
+    "pari": 0.664,
     "pari_relatif": 0.032
    },
    "Surete 1-3 baisse": {
-    "n": 320428,
+    "n": 320567,
     "sens_correct": 44.4,
-    "pari": -0.921,
+    "pari": -0.92,
     "pari_relatif": -0.19
    }
   }
  },
  "selection": {
   "5": {
-   "dates": 594,
+   "dates": 595,
    "Hausse": {
-    "n": 5840,
+    "n": 5850,
     "sens_correct": 53.2,
-    "pari": 0.219,
-    "pari_relatif": -0.074
+    "pari": 0.221,
+    "pari_relatif": -0.076
    },
    "Hausse 2015": {
     "n": 416,
@@ -209,16 +209,16 @@
     "pari_relatif": -0.415
    },
    "Hausse 2026": {
-    "n": 470,
-    "sens_correct": 51.3,
-    "pari": 0.101,
-    "pari_relatif": -0.036
+    "n": 480,
+    "sens_correct": 51.5,
+    "pari": 0.132,
+    "pari_relatif": -0.059
    },
    "Baisse": {
-    "n": 5822,
+    "n": 5832,
     "sens_correct": 46.0,
     "pari": -0.357,
-    "pari_relatif": -0.051
+    "pari_relatif": -0.048
    },
    "Baisse 2015": {
     "n": 430,
@@ -287,19 +287,19 @@
     "pari_relatif": 0.159
    },
    "Baisse 2026": {
-    "n": 470,
-    "sens_correct": 47.7,
-    "pari": -0.03,
-    "pari_relatif": 0.227
+    "n": 480,
+    "sens_correct": 47.3,
+    "pari": -0.044,
+    "pari_relatif": 0.265
    }
   },
   "10": {
-   "dates": 297,
+   "dates": 298,
    "Hausse": {
-    "n": 2916,
-    "sens_correct": 55.3,
-    "pari": 0.493,
-    "pari_relatif": -0.117
+    "n": 2926,
+    "sens_correct": 55.1,
+    "pari": 0.476,
+    "pari_relatif": -0.128
    },
    "Hausse 2015": {
     "n": 215,
@@ -368,16 +368,16 @@
     "pari_relatif": -0.212
    },
    "Hausse 2026": {
-    "n": 230,
-    "sens_correct": 44.3,
-    "pari": -0.292,
-    "pari_relatif": -0.762
+    "n": 240,
+    "sens_correct": 42.5,
+    "pari": -0.461,
+    "pari_relatif": -0.877
    },
    "Baisse": {
-    "n": 2896,
+    "n": 2906,
     "sens_correct": 44.8,
-    "pari": -0.548,
-    "pari_relatif": 0.05
+    "pari": -0.534,
+    "pari_relatif": 0.059
    },
    "Baisse 2015": {
     "n": 220,
@@ -446,22 +446,22 @@
     "pari_relatif": 0.563
    },
    "Baisse 2026": {
-    "n": 230,
-    "sens_correct": 49.6,
-    "pari": -0.263,
-    "pari_relatif": 0.435
+    "n": 240,
+    "sens_correct": 50.4,
+    "pari": -0.105,
+    "pari_relatif": 0.53
    }
   }
  },
  "h1": {
   "rsi_sup_70": {
-   "n": 148964,
+   "n": 148973,
    "sens_correct": 52.0,
    "pari": 0.062,
    "pari_relatif": -0.063
   },
   "rsi_inf_70": {
-   "n": 419106,
+   "n": 419175,
    "sens_correct": 54.1,
    "pari": 0.22,
    "pari_relatif": -0.057
