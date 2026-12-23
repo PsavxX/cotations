@@ -16,10 +16,10 @@ Chaque valeur publiee est comparee au cours observe 5 et 10 seances plus tard. Â
 
 | Perimetre | Paris evalues | Sens correct | Rendement moyen du pari |
 |---|---|---|---|
-| Tous | 320 | 52,5 % | +0,24 % |
-| Paris a la hausse | 156 | 46,2 % | -0,81 % |
-| Paris a la baisse | 164 | 58,5 % | +1,24 % |
-| Surete 8-10 | 313 | 51,8 % | +0,16 % |
+| Tous | 326 | 51,8 % | +0,22 % |
+| Paris a la hausse | 161 | 45,3 % | -0,82 % |
+| Paris a la baisse | 165 | 58,2 % | +1,23 % |
+| Surete 8-10 | 319 | 51,1 % | +0,14 % |
 | Surete 6-7 | 7 | 85,7 % | +3,63 % |
 
 20 scans evalues. Tant que ce nombre est faible, ces chiffres indiquent une direction, ils ne prouvent rien : voir `backtest.md` pour le test sur tout l'historique.

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "genere_le": "2026-12-22T02:58:36+00:00",
+ "genere_le": "2026-12-23T01:53:25+00:00",
  "horizon": "5 a 10 seances",
  "valeurs_analysees": 786,
  "regles": {
@@ -18,72 +18,72 @@
   "Aucun contexte d'actualite valide (algo/macro.json absent ou perime) : classement purement technique."
  ],
  "distribution_surete": {
-  "10": 4,
-  "9": 38,
-  "8": 51,
-  "7": 92,
-  "6": 95,
-  "5": 101,
-  "4": 134,
-  "3": 159,
-  "2": 107,
-  "1": 5
+  "10": 5,
+  "9": 39,
+  "8": 59,
+  "7": 80,
+  "6": 101,
+  "5": 96,
+  "4": 132,
+  "3": 168,
+  "2": 98,
+  "1": 8
  },
  "hausse": [
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "place": "Europe",
+   "prix": 404.2,
+   "sens": "HAUSSE",
+   "surete": 10,
+   "score_final": 0.8819,
+   "score_tech": 0.8819,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": 7.67,
+   "var20": 15.35,
+   "rsi": 77.1,
+   "r2": 0.971,
+   "vol_j": 1.92,
+   "signaux": {
+    "tendance_mm": 0.939,
+    "croisement_mm": 0.988,
+    "momentum": 0.921,
+    "rsi": 0.995,
+    "macd": 0.991,
+    "volume": 0.087,
+    "position_40s": 0.825,
+    "pente": 0.995
+   }
+  },
   {
    "ticker": "VOD.L",
    "nom": "Vodafone Group Public Limited Company",
    "secteur": "Communication Services",
    "place": "Europe",
-   "prix": 124.45,
+   "prix": 125.6,
    "sens": "HAUSSE",
    "surete": 10,
-   "score_final": 0.8968,
-   "score_tech": 0.8968,
+   "score_final": 0.8763,
+   "score_tech": 0.8763,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 7.75,
-   "var20": 14.86,
-   "rsi": 73.1,
-   "r2": 0.907,
-   "vol_j": 1.95,
+   "var5": 4.89,
+   "var20": 22.12,
+   "rsi": 74.4,
+   "r2": 0.929,
+   "vol_j": 1.39,
    "signaux": {
-    "tendance_mm": 0.941,
-    "croisement_mm": 0.989,
-    "momentum": 0.941,
-    "rsi": 0.822,
-    "macd": 0.988,
-    "volume": 0.42,
+    "tendance_mm": 0.942,
+    "croisement_mm": 0.993,
+    "momentum": 0.893,
+    "rsi": 0.873,
+    "macd": 0.915,
+    "volume": 0.326,
     "position_40s": 0.85,
-    "pente": 0.995
-   }
-  },
-  {
-   "ticker": "TIT.MI",
-   "nom": "Telecom Italia S.p.A.",
-   "secteur": "Communication Services",
-   "place": "Europe",
-   "prix": 5.86,
-   "sens": "HAUSSE",
-   "surete": 10,
-   "score_final": 0.7417,
-   "score_tech": 0.7417,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": 4.55,
-   "var20": 10.73,
-   "rsi": 65.2,
-   "r2": 0.89,
-   "vol_j": 1.15,
-   "signaux": {
-    "tendance_mm": 0.783,
-    "croisement_mm": 0.812,
-    "momentum": 0.756,
-    "rsi": 0.699,
-    "macd": 0.917,
-    "volume": 0.157,
-    "position_40s": 0.747,
-    "pente": 0.824
+    "pente": 0.997
    }
   },
   {
@@ -94,8 +94,8 @@
    "prix": 131.5,
    "sens": "HAUSSE",
    "surete": 9,
-   "score_final": 0.9402,
-   "score_tech": 0.9402,
+   "score_final": 0.9405,
+   "score_tech": 0.9405,
    "biais_macro": 0.0,
    "alignement": 0,
    "var5": 10.49,
@@ -109,37 +109,9 @@
     "momentum": 0.989,
     "rsi": 0.983,
     "macd": 0.905,
-    "volume": 0.675,
+    "volume": 0.678,
     "position_40s": 0.85,
     "pente": 1.0
-   }
-  },
-  {
-   "ticker": "DEMANT.CO",
-   "nom": "Demant A/S",
-   "secteur": "Health Care",
-   "place": "Europe",
-   "prix": 405.4,
-   "sens": "HAUSSE",
-   "surete": 9,
-   "score_final": 0.8487,
-   "score_tech": 0.8487,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": 8.11,
-   "var20": 17.44,
-   "rsi": 78.4,
-   "r2": 0.892,
-   "vol_j": 1.91,
-   "signaux": {
-    "tendance_mm": 0.96,
-    "croisement_mm": 0.984,
-    "momentum": 0.948,
-    "rsi": 0.621,
-    "macd": 0.99,
-    "volume": 0.079,
-    "position_40s": 0.85,
-    "pente": 0.989
    }
   },
   {
@@ -168,6 +140,34 @@
     "volume": 0.285,
     "position_40s": 0.676,
     "pente": 0.962
+   }
+  },
+  {
+   "ticker": "ORA.PA",
+   "nom": "Orange S.A.",
+   "secteur": "Communication Services",
+   "place": "Paris",
+   "prix": 16.805,
+   "sens": "HAUSSE",
+   "surete": 9,
+   "score_final": 0.8074,
+   "score_tech": 0.8074,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": 3.73,
+   "var20": 15.19,
+   "rsi": 78.6,
+   "r2": 0.868,
+   "vol_j": 1.03,
+   "signaux": {
+    "tendance_mm": 0.845,
+    "croisement_mm": 0.945,
+    "momentum": 0.789,
+    "rsi": 0.409,
+    "macd": 0.908,
+    "volume": 0.685,
+    "position_40s": 0.807,
+    "pente": 0.955
    }
   },
   {
@@ -313,34 +313,6 @@
  ],
  "baisse": [
   {
-   "ticker": "MONC.MI",
-   "nom": "Moncler S.p.A.",
-   "secteur": "Consumer Discretionary",
-   "place": "Europe",
-   "prix": 35.61,
-   "sens": "BAISSE",
-   "surete": 10,
-   "score_final": -0.8255,
-   "score_tech": -0.8255,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": -5.04,
-   "var20": -9.83,
-   "rsi": 27.7,
-   "r2": 0.909,
-   "vol_j": 1.67,
-   "signaux": {
-    "tendance_mm": -0.838,
-    "croisement_mm": -0.969,
-    "momentum": -0.82,
-    "rsi": -0.583,
-    "macd": -0.899,
-    "volume": -0.636,
-    "position_40s": -0.728,
-    "pente": -0.979
-   }
-  },
-  {
    "ticker": "GIS",
    "nom": "General Mills",
    "secteur": "Consumer Staples",
@@ -366,6 +338,62 @@
     "volume": -0.67,
     "position_40s": -0.814,
     "pente": -0.992
+   }
+  },
+  {
+   "ticker": "ABF.L",
+   "nom": "Associated British Foods plc",
+   "secteur": "Consumer Staples",
+   "place": "Europe",
+   "prix": 1815.0,
+   "sens": "BAISSE",
+   "surete": 10,
+   "score_final": -0.772,
+   "score_tech": -0.772,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": -3.89,
+   "var20": -9.86,
+   "rsi": 31.3,
+   "r2": 0.923,
+   "vol_j": 1.31,
+   "signaux": {
+    "tendance_mm": -0.714,
+    "croisement_mm": -0.895,
+    "momentum": -0.734,
+    "rsi": -0.729,
+    "macd": -0.731,
+    "volume": -0.579,
+    "position_40s": -0.85,
+    "pente": -0.937
+   }
+  },
+  {
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
+   "place": "Europe",
+   "prix": 35.8,
+   "sens": "BAISSE",
+   "surete": 10,
+   "score_final": -0.7155,
+   "score_tech": -0.7155,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": -3.4,
+   "var20": -12.38,
+   "rsi": 29.5,
+   "r2": 0.911,
+   "vol_j": 1.41,
+   "signaux": {
+    "tendance_mm": -0.725,
+    "croisement_mm": -0.972,
+    "momentum": -0.722,
+    "rsi": -0.409,
+    "macd": -0.552,
+    "volume": -0.591,
+    "position_40s": -0.702,
+    "pente": -0.979
    }
   },
   {
@@ -404,8 +432,8 @@
    "prix": 128.23,
    "sens": "BAISSE",
    "surete": 9,
-   "score_final": -0.8717,
-   "score_tech": -0.8717,
+   "score_final": -0.8734,
+   "score_tech": -0.8734,
    "biais_macro": 0.0,
    "alignement": 0,
    "var5": -7.86,
@@ -419,7 +447,7 @@
     "momentum": -0.92,
     "rsi": -0.732,
     "macd": -0.993,
-    "volume": -0.286,
+    "volume": -0.305,
     "position_40s": -0.85,
     "pente": -0.988
    }
@@ -563,34 +591,6 @@
     "position_40s": -0.686,
     "pente": -0.912
    }
-  },
-  {
-   "ticker": "AMCR",
-   "nom": "Amcor",
-   "secteur": "Materials",
-   "place": "US",
-   "prix": 40.6,
-   "sens": "BAISSE",
-   "surete": 9,
-   "score_final": -0.7178,
-   "score_tech": -0.7178,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": -3.54,
-   "var20": -2.7,
-   "rsi": 34.3,
-   "r2": 0.668,
-   "vol_j": 1.78,
-   "signaux": {
-    "tendance_mm": -0.736,
-    "croisement_mm": -0.946,
-    "momentum": -0.649,
-    "rsi": -0.362,
-    "macd": -0.776,
-    "volume": -0.482,
-    "position_40s": -0.744,
-    "pente": -0.939
-   }
   }
  ],
  "ecartees": [
@@ -663,7 +663,11 @@
    "motif": "aucune donnee ou historique trop court"
   },
   {
-   "ticker": "TEF.MC",
+   "ticker": "TIT.MI",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
+  },
+  {
+   "ticker": "ELISA.HE",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
@@ -671,7 +675,7 @@
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "ELISA.HE",
+   "ticker": "TEF.MC",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
@@ -687,8 +691,8 @@
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "ORA.PA",
-   "motif": "plafond de 3 valeurs « Communication Services » atteint"
+   "ticker": "COV.PA",
+   "motif": "plafond de 3 valeurs « Real Estate » atteint"
   },
   {
    "ticker": "RDDT",
@@ -700,10 +704,6 @@
   },
   {
    "ticker": "CLNX.MC",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "COV.PA",
    "motif": "plafond de 3 valeurs « Real Estate » atteint"
   },
   {
@@ -719,7 +719,7 @@
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "TEL.OL",
+   "ticker": "DTE.DE",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
@@ -735,8 +735,8 @@
    "motif": "plafond de 3 valeurs « Real Estate » atteint"
   },
   {
-   "ticker": "URW.PA",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
+   "ticker": "KER.PA",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
    "ticker": "PHM",
@@ -767,11 +767,11 @@
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "RMS.PA",
+   "ticker": "LULU",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "LULU",
+   "ticker": "RMS.PA",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
@@ -779,15 +779,15 @@
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "KER.PA",
+   "ticker": "MC.PA",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "PUM.DE",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
    "ticker": "NKE",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "MC.PA",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
@@ -796,6 +796,10 @@
   },
   {
    "ticker": "LOW",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "CFR.SW",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
@@ -823,19 +827,11 @@
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "PUM.DE",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
    "ticker": "STLAP.PA",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
    "ticker": "STLAM.MI",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "CFR.SW",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {

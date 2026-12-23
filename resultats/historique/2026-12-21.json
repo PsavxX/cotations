@@ -4,22 +4,22 @@
  "macro_appliquee": false,
  "hausse": [
   {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 404.2,
+   "score_final": 0.8819
+  },
+  {
    "ticker": "VOD.L",
    "nom": "Vodafone Group Public Limited Company",
    "secteur": "Communication Services",
    "sens": "HAUSSE",
    "surete": 10,
-   "prix": 124.45,
-   "score_final": 0.8968
-  },
-  {
-   "ticker": "TIT.MI",
-   "nom": "Telecom Italia S.p.A.",
-   "secteur": "Communication Services",
-   "sens": "HAUSSE",
-   "surete": 10,
-   "prix": 5.86,
-   "score_final": 0.7417
+   "prix": 125.6,
+   "score_final": 0.8763
   },
   {
    "ticker": "CSCO",
@@ -28,16 +28,7 @@
    "sens": "HAUSSE",
    "surete": 9,
    "prix": 131.5,
-   "score_final": 0.9402
-  },
-  {
-   "ticker": "DEMANT.CO",
-   "nom": "Demant A/S",
-   "secteur": "Health Care",
-   "sens": "HAUSSE",
-   "surete": 9,
-   "prix": 405.4,
-   "score_final": 0.8487
+   "score_final": 0.9405
   },
   {
    "ticker": "ECHO",
@@ -47,6 +38,15 @@
    "surete": 9,
    "prix": 102.12,
    "score_final": 0.8319
+  },
+  {
+   "ticker": "ORA.PA",
+   "nom": "Orange S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 16.805,
+   "score_final": 0.8074
   },
   {
    "ticker": "AMT",
@@ -96,15 +96,6 @@
  ],
  "baisse": [
   {
-   "ticker": "MONC.MI",
-   "nom": "Moncler S.p.A.",
-   "secteur": "Consumer Discretionary",
-   "sens": "BAISSE",
-   "surete": 10,
-   "prix": 35.61,
-   "score_final": -0.8255
-  },
-  {
    "ticker": "GIS",
    "nom": "General Mills",
    "secteur": "Consumer Staples",
@@ -112,6 +103,24 @@
    "surete": 10,
    "prix": 30.07,
    "score_final": -0.7761
+  },
+  {
+   "ticker": "ABF.L",
+   "nom": "Associated British Foods plc",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 1815.0,
+   "score_final": -0.772
+  },
+  {
+   "ticker": "MONC.MI",
+   "nom": "Moncler S.p.A.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 35.8,
+   "score_final": -0.7155
   },
   {
    "ticker": "LEN",
@@ -129,7 +138,7 @@
    "sens": "BAISSE",
    "surete": 9,
    "prix": 128.23,
-   "score_final": -0.8717
+   "score_final": -0.8734
   },
   {
    "ticker": "CRM",
@@ -175,15 +184,6 @@
    "surete": 9,
    "prix": 60.45,
    "score_final": -0.7275
-  },
-  {
-   "ticker": "AMCR",
-   "nom": "Amcor",
-   "secteur": "Materials",
-   "sens": "BAISSE",
-   "surete": 9,
-   "prix": 40.6,
-   "score_final": -0.7178
   }
  ]
 }
