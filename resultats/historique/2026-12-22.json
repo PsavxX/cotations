@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-22",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 412.6,
+   "score_final": 0.8407
+  },
+  {
+   "ticker": "KPN.AS",
+   "nom": "Koninklijke KPN N.V.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 4.764,
+   "score_final": 0.7213
+  },
+  {
+   "ticker": "CSCO",
+   "nom": "Cisco",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 130.62,
+   "score_final": 0.8932
+  },
+  {
+   "ticker": "TIT.MI",
+   "nom": "Telecom Italia S.p.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 6.0,
+   "score_final": 0.8372
+  },
+  {
+   "ticker": "META",
+   "nom": "Meta Platforms",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 732.04,
+   "score_final": 0.8354
+  },
+  {
+   "ticker": "AMT",
+   "nom": "American Tower",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 200.66,
+   "score_final": 0.7981
+  },
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 60.49,
+   "score_final": 0.7726
+  },
+  {
+   "ticker": "ELIS.PA",
+   "nom": "Elis SA",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 26.16,
+   "score_final": 0.7291
+  },
+  {
+   "ticker": "CCI",
+   "nom": "Crown Castle",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 90.37,
+   "score_final": 0.7204
+  },
+  {
+   "ticker": "CVNA",
+   "nom": "Carvana",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 81.02,
+   "score_final": 0.7076
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "CRM",
+   "nom": "Salesforce",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 154.69,
+   "score_final": -0.7784
+  },
+  {
+   "ticker": "DHI",
+   "nom": "D. R. Horton",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 129.98,
+   "score_final": -0.7736
+  },
+  {
+   "ticker": "ABF.L",
+   "nom": "Associated British Foods plc",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 1815.0,
+   "score_final": -0.7212
+  },
+  {
+   "ticker": "GIS",
+   "nom": "General Mills",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 30.32,
+   "score_final": -0.6748
+  },
+  {
+   "ticker": "LEN",
+   "nom": "Lennar",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 62.76,
+   "score_final": -0.9657
+  },
+  {
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 150.3,
+   "score_final": -0.8821
+  },
+  {
+   "ticker": "BEI.DE",
+   "nom": "Beiersdorf Aktiengesellschaft",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 76.1,
+   "score_final": -0.7445
+  },
+  {
+   "ticker": "PKG",
+   "nom": "Packaging Corporation of America",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 227.71,
+   "score_final": -0.7135
+  },
+  {
+   "ticker": "GL",
+   "nom": "Globe Life",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 140.58,
+   "score_final": -0.6801
+  },
+  {
+   "ticker": "ERIE",
+   "nom": "Erie Indemnity",
+   "secteur": "Financials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 249.61,
+   "score_final": -0.6412
+  }
+ ]
+}
