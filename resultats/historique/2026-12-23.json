@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-23",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 413.0,
+   "score_final": 0.8067
+  },
+  {
+   "ticker": "VOD.L",
+   "nom": "Vodafone Group Public Limited Company",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 126.7,
+   "score_final": 0.7958
+  },
+  {
+   "ticker": "KPN.AS",
+   "nom": "Koninklijke KPN N.V.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 10,
+   "prix": 4.816,
+   "score_final": 0.7838
+  },
+  {
+   "ticker": "TEF.MC",
+   "nom": "Telefónica, S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 3.755,
+   "score_final": 0.853
+  },
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 61.29,
+   "score_final": 0.8124
+  },
+  {
+   "ticker": "CSCO",
+   "nom": "Cisco",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 131.09,
+   "score_final": 0.7856
+  },
+  {
+   "ticker": "ELIS.PA",
+   "nom": "Elis SA",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 26.3,
+   "score_final": 0.7762
+  },
+  {
+   "ticker": "CASY",
+   "nom": "Casey's",
+   "secteur": "Consumer Staples",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 792.37,
+   "score_final": 0.7622
+  },
+  {
+   "ticker": "PRX.AS",
+   "nom": "Prosus N.V.",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 34.435,
+   "score_final": 0.7528
+  },
+  {
+   "ticker": "AMT",
+   "nom": "American Tower",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 201.18,
+   "score_final": 0.7518
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "NVR",
+   "nom": "NVR, Inc.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 4828.5898,
+   "score_final": -0.75
+  },
+  {
+   "ticker": "CRM",
+   "nom": "Salesforce",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 153.8,
+   "score_final": -0.7318
+  },
+  {
+   "ticker": "PHM",
+   "nom": "PulteGroup",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 10,
+   "prix": 113.06,
+   "score_final": -0.7087
+  },
+  {
+   "ticker": "LEN",
+   "nom": "Lennar",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 63.32,
+   "score_final": -0.9146
+  },
+  {
+   "ticker": "ADSK",
+   "nom": "Autodesk",
+   "secteur": "Information Technology",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 215.8,
+   "score_final": -0.6627
+  },
+  {
+   "ticker": "BEI.DE",
+   "nom": "Beiersdorf Aktiengesellschaft",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 76.26,
+   "score_final": -0.6567
+  },
+  {
+   "ticker": "GIS",
+   "nom": "General Mills",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 30.25,
+   "score_final": -0.6497
+  },
+  {
+   "ticker": "ABF.L",
+   "nom": "Associated British Foods plc",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 1816.5,
+   "score_final": -0.6341
+  },
+  {
+   "ticker": "PKG",
+   "nom": "Packaging Corporation of America",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 230.23,
+   "score_final": -0.5688
+  },
+  {
+   "ticker": "BLDR",
+   "nom": "Builders FirstSource",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 46.9,
+   "score_final": -0.6526
+  }
+ ]
+}

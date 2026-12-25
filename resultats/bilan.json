@@ -1,26 +1,26 @@
 {
- "scans": 21,
+ "scans": 22,
  "tableaux": {
   "5_seances": {
    "Tous": {
-    "n": 406,
-    "sens_correct": 47.3,
-    "pari_moyen": -0.13
+    "n": 426,
+    "sens_correct": 47.9,
+    "pari_moyen": -0.11
    },
    "Paris a la hausse": {
-    "n": 201,
-    "sens_correct": 40.3,
-    "pari_moyen": -0.75
+    "n": 211,
+    "sens_correct": 43.1,
+    "pari_moyen": -0.53
    },
    "Paris a la baisse": {
-    "n": 205,
-    "sens_correct": 54.1,
-    "pari_moyen": 0.48
+    "n": 215,
+    "sens_correct": 52.6,
+    "pari_moyen": 0.3
    },
    "Surete 8-10": {
-    "n": 399,
-    "sens_correct": 46.9,
-    "pari_moyen": -0.22
+    "n": 419,
+    "sens_correct": 47.5,
+    "pari_moyen": -0.2
    },
    "Surete 6-7": {
     "n": 7,
