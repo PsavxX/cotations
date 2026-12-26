@@ -2,7 +2,7 @@
  "version": 1,
  "empreinte": "f38e0688ad",
  "debut_test": "2026-11-16",
- "donnees_jusqua": "2026-12-23",
+ "donnees_jusqua": "2026-12-24",
  "regles": {
   "version": 1,
   "fige_le": "2026-11-14",
@@ -52,7 +52,7 @@
    "annuel": 0.0968801456585946,
    "annuel_ref": 0.17579153540659243,
    "ecart_annuel": -0.07891138974799783,
-   "volatilite": 0.15238174290405787,
+   "volatilite": 0.15238174290405784,
    "pire_baisse": -0.24329094642464133,
    "pire_baisse_ref": -0.3718517356569425,
    "mois": 130,
@@ -63,33 +63,33 @@
   "momentum": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 78911.193545005,
-   "total": 6.891119354500499,
-   "annuel": 0.21006912200470151,
+   "valeur": 79623.0636018541,
+   "total": 6.962306360185409,
+   "annuel": 0.21107263936726706,
    "annuel_ref": 0.17579153540659243,
-   "ecart_annuel": 0.03427758659810909,
-   "volatilite": 0.21430550119734174,
+   "ecart_annuel": 0.03528110396067463,
+   "volatilite": 0.2142458238741804,
    "pire_baisse": -0.3987573589254684,
    "pire_baisse_ref": -0.3718517356569425,
    "mois": 130,
    "mois_gagnants": 0.5153846153846153,
-   "t_mensuel": 1.0108669421862377,
+   "t_mensuel": 1.033904537464894,
    "annualise": true
   },
   "momentum_filtre": {
    "depuis": "2016-01-13",
    "jusqua": "2026-11-13",
-   "valeur": 61945.448552660615,
-   "total": 5.194544855266061,
-   "annuel": 0.1833310238180259,
+   "valeur": 61534.0772386885,
+   "total": 5.15340772386885,
+   "annuel": 0.18260346596347232,
    "annuel_ref": 0.17579153540659243,
-   "ecart_annuel": 0.0075394884114334815,
-   "volatilite": 0.1837163244938881,
-   "pire_baisse": -0.31492522679683554,
+   "ecart_annuel": 0.006811930556879897,
+   "volatilite": 0.18373698495483418,
+   "pire_baisse": -0.32004757667751615,
    "pire_baisse_ref": -0.3718517356569425,
    "mois": 130,
    "mois_gagnants": 0.5,
-   "t_mensuel": 0.20872264253672643,
+   "t_mensuel": 0.19419337424104038,
    "annualise": true
   },
   "marche": {
@@ -112,13 +112,13 @@
  "direct": {
   "moteur": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-23",
-   "valeur": 9840.468532685307,
-   "total": -0.015953146731469303,
-   "annuel": -0.015953146731469303,
-   "annuel_ref": 0.008673448269720607,
-   "ecart_annuel": -0.02462659500118991,
-   "volatilite": 0.12975679844831875,
+   "jusqua": "2026-12-24",
+   "valeur": 9861.915534938875,
+   "total": -0.01380844650611257,
+   "annuel": -0.01380844650611257,
+   "annuel_ref": 0.01647352451052919,
+   "ecart_annuel": -0.030281971016641762,
+   "volatilite": 0.12823283585036963,
    "pire_baisse": -0.05105269303053517,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
@@ -130,75 +130,75 @@
      "ticker": "HO.PA",
      "nom": "Thales S.A.",
      "secteur": "Industrials",
-     "poids": 0.1031
-    },
-    {
-     "ticker": "CASY",
-     "nom": "Casey's",
-     "secteur": "Consumer Staples",
-     "poids": 0.1023
+     "poids": 0.1028
     },
     {
      "ticker": "WKL.AS",
      "nom": "Wolters Kluwer N.V.",
      "secteur": "Industrials",
-     "poids": 0.1013
-    },
-    {
-     "ticker": "LYV",
-     "nom": "Live Nation Entertainment",
-     "secteur": "Communication Services",
-     "poids": 0.1002
+     "poids": 0.1014
     },
     {
      "ticker": "TKO",
      "nom": "TKO Group Holdings",
      "secteur": "Communication Services",
-     "poids": 0.1001
+     "poids": 0.1013
     },
     {
-     "ticker": "ORSTED.CO",
-     "nom": "Ørsted A/S",
-     "secteur": "Utilities",
-     "poids": 0.1
+     "ticker": "CASY",
+     "nom": "Casey's",
+     "secteur": "Consumer Staples",
+     "poids": 0.101
+    },
+    {
+     "ticker": "LYV",
+     "nom": "Live Nation Entertainment",
+     "secteur": "Communication Services",
+     "poids": 0.1008
     },
     {
      "ticker": "BA.L",
      "nom": "BAE Systems plc",
      "secteur": "Industrials",
-     "poids": 0.0999
+     "poids": 0.0998
+    },
+    {
+     "ticker": "ORSTED.CO",
+     "nom": "Ørsted A/S",
+     "secteur": "Utilities",
+     "poids": 0.0998
     },
     {
      "ticker": "DSFIR.AS",
      "nom": "DSM-Firmenich AG",
      "secteur": "Materials",
-     "poids": 0.0993
+     "poids": 0.0997
     },
     {
      "ticker": "GIVN.SW",
      "nom": "Givaudan SA",
      "secteur": "Materials",
-     "poids": 0.0974
+     "poids": 0.0972
     },
     {
      "ticker": "CPR.MI",
      "nom": "Davide Campari-Milano N.V.",
      "secteur": "Consumer Staples",
-     "poids": 0.0964
+     "poids": 0.0962
     }
    ],
    "liquidites": 0.0
   },
   "momentum": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-23",
-   "valeur": 10105.681643417722,
-   "total": 0.010568164341772102,
-   "annuel": 0.010568164341772102,
-   "annuel_ref": 0.008673448269720607,
-   "ecart_annuel": 0.0018947160720514944,
-   "volatilite": 0.19583714096211807,
-   "pire_baisse": -0.051765170316446785,
+   "jusqua": "2026-12-24",
+   "valeur": 10137.648158975198,
+   "total": 0.013764815897519878,
+   "annuel": 0.013764815897519878,
+   "annuel_ref": 0.01647352451052919,
+   "ecart_annuel": -0.002708708613009314,
+   "volatilite": 0.19329249908429935,
+   "pire_baisse": -0.05176517031644701,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
    "mois_gagnants": 1.0,
@@ -209,43 +209,43 @@
      "ticker": "MSI",
      "nom": "Motorola Solutions",
      "secteur": "Information Technology",
-     "poids": 0.091
+     "poids": 0.0913
     },
     {
      "ticker": "DB1.DE",
      "nom": "Deutsche Börse AG",
      "secteur": "Financials",
-     "poids": 0.0817
+     "poids": 0.0814
     },
     {
      "ticker": "IMCD.AS",
      "nom": "IMCD N.V.",
      "secteur": "Materials",
-     "poids": 0.0769
+     "poids": 0.0764
     },
     {
      "ticker": "DSFIR.AS",
      "nom": "DSM-Firmenich AG",
      "secteur": "Materials",
-     "poids": 0.0655
+     "poids": 0.0657
     },
     {
      "ticker": "CPAY",
      "nom": "Corpay",
      "secteur": "Financials",
-     "poids": 0.0623
+     "poids": 0.0628
     },
     {
      "ticker": "DEMANT.CO",
      "nom": "Demant A/S",
      "secteur": "Health Care",
-     "poids": 0.0544
+     "poids": 0.0543
     },
     {
      "ticker": "MAERSK-B.CO",
      "nom": "A.P. Møller - Mærsk A/S",
      "secteur": "Industrials",
-     "poids": 0.0514
+     "poids": 0.0512
     },
     {
      "ticker": "PSX",
@@ -257,37 +257,37 @@
      "ticker": "REP.MC",
      "nom": "Repsol, S.A.",
      "secteur": "Energy",
-     "poids": 0.0485
+     "poids": 0.0481
     },
     {
      "ticker": "BAYN.DE",
      "nom": "Bayer Aktiengesellschaft",
      "secteur": "Health Care",
-     "poids": 0.0472
+     "poids": 0.0471
     },
     {
      "ticker": "CBOE",
      "nom": "Cboe Global Markets",
      "secteur": "Financials",
-     "poids": 0.0463
+     "poids": 0.0462
     },
     {
      "ticker": "HAS",
      "nom": "Hasbro",
      "secteur": "Consumer Discretionary",
-     "poids": 0.044
+     "poids": 0.0439
     },
     {
      "ticker": "VLO",
      "nom": "Valero Energy",
      "secteur": "Energy",
-     "poids": 0.0422
+     "poids": 0.0419
     },
     {
      "ticker": "SWK",
      "nom": "Stanley Black & Decker",
      "secteur": "Industrials",
-     "poids": 0.0411
+     "poids": 0.0413
     },
     {
      "ticker": "MPC",
@@ -299,45 +299,45 @@
      "ticker": "BBY",
      "nom": "Best Buy",
      "secteur": "Consumer Discretionary",
-     "poids": 0.0398
+     "poids": 0.0397
     },
     {
      "ticker": "RAND.AS",
      "nom": "Randstad N.V.",
      "secteur": "Industrials",
-     "poids": 0.035
+     "poids": 0.0351
     },
     {
      "ticker": "CRL",
      "nom": "Charles River Laboratories",
      "secteur": "Health Care",
-     "poids": 0.0322
+     "poids": 0.0328
     },
     {
      "ticker": "CRWD",
      "nom": "CrowdStrike",
      "secteur": "Information Technology",
-     "poids": 0.0266
+     "poids": 0.0268
     },
     {
      "ticker": "GMAB.CO",
      "nom": "Genmab A/S",
      "secteur": "Health Care",
-     "poids": 0.0217
+     "poids": 0.0216
     }
    ],
    "liquidites": 0.0
   },
   "momentum_filtre": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-23",
-   "valeur": 10105.681643417722,
-   "total": 0.010568164341772102,
-   "annuel": 0.010568164341772102,
-   "annuel_ref": 0.008673448269720607,
-   "ecart_annuel": 0.0018947160720514944,
-   "volatilite": 0.19583714096211807,
-   "pire_baisse": -0.051765170316446785,
+   "jusqua": "2026-12-24",
+   "valeur": 10137.648158975198,
+   "total": 0.013764815897519878,
+   "annuel": 0.013764815897519878,
+   "annuel_ref": 0.01647352451052919,
+   "ecart_annuel": -0.002708708613009314,
+   "volatilite": 0.19329249908429935,
+   "pire_baisse": -0.05176517031644701,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,
    "mois_gagnants": 1.0,
@@ -348,43 +348,43 @@
      "ticker": "MSI",
      "nom": "Motorola Solutions",
      "secteur": "Information Technology",
-     "poids": 0.091
+     "poids": 0.0913
     },
     {
      "ticker": "DB1.DE",
      "nom": "Deutsche Börse AG",
      "secteur": "Financials",
-     "poids": 0.0817
+     "poids": 0.0814
     },
     {
      "ticker": "IMCD.AS",
      "nom": "IMCD N.V.",
      "secteur": "Materials",
-     "poids": 0.0769
+     "poids": 0.0764
     },
     {
      "ticker": "DSFIR.AS",
      "nom": "DSM-Firmenich AG",
      "secteur": "Materials",
-     "poids": 0.0655
+     "poids": 0.0657
     },
     {
      "ticker": "CPAY",
      "nom": "Corpay",
      "secteur": "Financials",
-     "poids": 0.0623
+     "poids": 0.0628
     },
     {
      "ticker": "DEMANT.CO",
      "nom": "Demant A/S",
      "secteur": "Health Care",
-     "poids": 0.0544
+     "poids": 0.0543
     },
     {
      "ticker": "MAERSK-B.CO",
      "nom": "A.P. Møller - Mærsk A/S",
      "secteur": "Industrials",
-     "poids": 0.0514
+     "poids": 0.0512
     },
     {
      "ticker": "PSX",
@@ -396,37 +396,37 @@
      "ticker": "REP.MC",
      "nom": "Repsol, S.A.",
      "secteur": "Energy",
-     "poids": 0.0485
+     "poids": 0.0481
     },
     {
      "ticker": "BAYN.DE",
      "nom": "Bayer Aktiengesellschaft",
      "secteur": "Health Care",
-     "poids": 0.0472
+     "poids": 0.0471
     },
     {
      "ticker": "CBOE",
      "nom": "Cboe Global Markets",
      "secteur": "Financials",
-     "poids": 0.0463
+     "poids": 0.0462
     },
     {
      "ticker": "HAS",
      "nom": "Hasbro",
      "secteur": "Consumer Discretionary",
-     "poids": 0.044
+     "poids": 0.0439
     },
     {
      "ticker": "VLO",
      "nom": "Valero Energy",
      "secteur": "Energy",
-     "poids": 0.0422
+     "poids": 0.0419
     },
     {
      "ticker": "SWK",
      "nom": "Stanley Black & Decker",
      "secteur": "Industrials",
-     "poids": 0.0411
+     "poids": 0.0413
     },
     {
      "ticker": "MPC",
@@ -438,44 +438,44 @@
      "ticker": "BBY",
      "nom": "Best Buy",
      "secteur": "Consumer Discretionary",
-     "poids": 0.0398
+     "poids": 0.0397
     },
     {
      "ticker": "RAND.AS",
      "nom": "Randstad N.V.",
      "secteur": "Industrials",
-     "poids": 0.035
+     "poids": 0.0351
     },
     {
      "ticker": "CRL",
      "nom": "Charles River Laboratories",
      "secteur": "Health Care",
-     "poids": 0.0322
+     "poids": 0.0328
     },
     {
      "ticker": "CRWD",
      "nom": "CrowdStrike",
      "secteur": "Information Technology",
-     "poids": 0.0266
+     "poids": 0.0268
     },
     {
      "ticker": "GMAB.CO",
      "nom": "Genmab A/S",
      "secteur": "Health Care",
-     "poids": 0.0217
+     "poids": 0.0216
     }
    ],
    "liquidites": 0.0
   },
   "marche": {
    "depuis": "2026-11-16",
-   "jusqua": "2026-12-23",
-   "valeur": 10086.734482697206,
-   "total": 0.008673448269720607,
-   "annuel": 0.008673448269720607,
-   "annuel_ref": 0.008673448269720607,
+   "jusqua": "2026-12-24",
+   "valeur": 10164.735245105292,
+   "total": 0.01647352451052919,
+   "annuel": 0.01647352451052919,
+   "annuel_ref": 0.01647352451052919,
    "ecart_annuel": 0.0,
-   "volatilite": 0.18100738341476286,
+   "volatilite": 0.17993765884255136,
    "pire_baisse": -0.05416849654041922,
    "pire_baisse_ref": -0.05416849654041922,
    "mois": 1,

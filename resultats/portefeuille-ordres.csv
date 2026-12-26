@@ -57,7 +57,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Momentum,DSFIR.AS,DSM-Firmenich AG,achat,711.11,103.6
 2026-11-17,Momentum,EDEN.PA,Edenred SE,achat,543.71,25.46
 2026-11-17,Momentum,HPE,Hewlett Packard Enterprise,achat,256.98,45.9239
-2026-11-17,Momentum,HUM,Humana,achat,492.89,443.34
+2026-11-17,Momentum,HUM,Humana,achat,492.89,442.4375
 2026-11-17,Momentum,MAERSK-B.CO,A.P. Møller - Mærsk A/S,achat,548.45,20360.0
 2026-11-17,Momentum,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,achat,747.09,26.95
 2026-11-17,Momentum,MPC,Marathon Petroleum,achat,455.63,394.51
@@ -84,7 +84,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-16,Momentum,GMAB.CO,Genmab A/S,achat,218.97,3691.0
 2026-12-16,Momentum,HAS,Hasbro,achat,487.9,117.9
 2026-12-16,Momentum,HPE,Hewlett Packard Enterprise,vente,248.23,44.36
-2026-12-16,Momentum,HUM,Humana,vente,473.49,425.89
+2026-12-16,Momentum,HUM,Humana,vente,473.49,425.0231
 2026-12-16,Momentum,IMCD.AS,IMCD N.V.,achat,761.6,98.06
 2026-12-16,Momentum,MAERSK-B.CO,A.P. Møller - Mærsk A/S,vente,62.32,20140.0
 2026-12-16,Momentum,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,vente,695.26,25.08
@@ -108,7 +108,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-11-17,Momentum + filtre,DSFIR.AS,DSM-Firmenich AG,achat,711.11,103.6
 2026-11-17,Momentum + filtre,EDEN.PA,Edenred SE,achat,543.71,25.46
 2026-11-17,Momentum + filtre,HPE,Hewlett Packard Enterprise,achat,256.98,45.9239
-2026-11-17,Momentum + filtre,HUM,Humana,achat,492.89,443.34
+2026-11-17,Momentum + filtre,HUM,Humana,achat,492.89,442.4375
 2026-11-17,Momentum + filtre,MAERSK-B.CO,A.P. Møller - Mærsk A/S,achat,548.45,20360.0
 2026-11-17,Momentum + filtre,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,achat,747.09,26.95
 2026-11-17,Momentum + filtre,MPC,Marathon Petroleum,achat,455.63,394.51
@@ -135,7 +135,7 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-16,Momentum + filtre,GMAB.CO,Genmab A/S,achat,218.97,3691.0
 2026-12-16,Momentum + filtre,HAS,Hasbro,achat,487.9,117.9
 2026-12-16,Momentum + filtre,HPE,Hewlett Packard Enterprise,vente,248.23,44.36
-2026-12-16,Momentum + filtre,HUM,Humana,vente,473.49,425.89
+2026-12-16,Momentum + filtre,HUM,Humana,vente,473.49,425.0231
 2026-12-16,Momentum + filtre,IMCD.AS,IMCD N.V.,achat,761.6,98.06
 2026-12-16,Momentum + filtre,MAERSK-B.CO,A.P. Møller - Mærsk A/S,vente,62.32,20140.0
 2026-12-16,Momentum + filtre,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,vente,695.26,25.08
