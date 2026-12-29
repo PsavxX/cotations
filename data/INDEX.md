@@ -1,6 +1,6 @@
 # Index des donnees collectees
 
-Derniere mise a jour : 2026-12-26T01:56:18+00:00
+Derniere mise a jour : 2026-12-29T04:05:18+00:00
 
 | Fichier | Lignes |
 |---|---|
@@ -147,10 +147,10 @@ Derniere mise a jour : 2026-12-26T01:56:18+00:00
 | `ohlcv-2026-09.csv.gz` | 16837 |
 | `ohlcv-2026-10.csv.gz` | 17358 |
 | `ohlcv-2026-11.csv.gz` | 16054 |
-| `ohlcv-2026-12.csv.gz` | 14042 |
+| `ohlcv-2026-12.csv.gz` | 14603 |
 
-Tickers sans donnee a la derniere execution (18) :
+Tickers sans donnee a la derniere execution (17) :
 
 ```
-1COV.DE, ACA.PA, AES, ALD.PA, CGG.PA, DPW.DE, EDF.PA, FDJ.PA, KVUE, NEOEN.PA, ORP.PA, POM.PA, PSKY, ROG.SW, TECH, TKTT.PA, TKWY.AS, WBD
+1COV.DE, AES, ALD.PA, CGG.PA, DPW.DE, EDF.PA, FDJ.PA, KVUE, NEOEN.PA, ORP.PA, POM.PA, PSKY, ROG.SW, TECH, TKTT.PA, TKWY.AS, WBD
 ```

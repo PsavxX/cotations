@@ -1,53 +1,52 @@
-# Scan du 2026-12-24
+# Scan du 2026-12-28
 
-**786 valeurs analysees** · horizon 5 a 10 seances · seuil de publication 6/10 · au plus 3 valeurs par secteur et par cote
+**718 valeurs analysees** · horizon 5 a 10 seances · seuil de publication 6/10 · au plus 3 valeurs par secteur et par cote
 
-> Seance des quatre sorcieres le 2026-12-18 dans la fenetre de 5 seances : les volumes de ce jour sont gonfles, le signal « volume » est biaise.
 > Aucun contexte d'actualite valide (algo/macro.json absent ou perime) : classement purement technique.
 
 ## Orientees a la hausse (10)
 
 | # | Valeur | Nom | Secteur | Cours | Surete | Score | 5 s. | 20 s. | RSI | R² | Ampl./j |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **DEMANT.CO** | Demant A/S | Health Care | 413,00 | **10/10** | +0,807 | +7,72 % | +26,92 % | 80 | 0,98 | 1,15 % |
-| 2 | **AMT** | American Tower | Real Estate | 204,29 | **10/10** | +0,787 | +4,16 % | +10,67 % | 74 | 0,90 | 1,18 % |
-| 3 | **VOD.L** | Vodafone Group Public Limited Co | Communication Services | 127,05 | **10/10** | +0,746 | +3,29 % | +23,29 % | 76 | 0,95 | 1,32 % |
-| 4 | **TIT.MI** | Telecom Italia S.p.A. | Communication Services | 6,03 | **9/10** | +0,840 | +7,50 % | +15,11 % | 72 | 0,86 | 0,98 % |
-| 5 | **TEF.MC** | Telefónica, S.A. | Communication Services | 3,75 | **9/10** | +0,815 | +4,69 % | +10,82 % | 70 | 0,83 | 1,36 % |
-| 6 | **LDO.MI** | Leonardo S.p.a. | Industrials | 61,29 | **9/10** | +0,812 | +9,21 % | +25,18 % | 75 | 0,83 | 1,74 % |
-| 7 | **ELIS.PA** | Elis SA | Industrials | 26,26 | **9/10** | +0,774 | +4,04 % | +7,71 % | 75 | 0,81 | 0,95 % |
-| 8 | **CSCO** | Cisco | Information Technology | 133,23 | **9/10** | +0,749 | +6,40 % | +41,43 % | 76 | 0,94 | 2,53 % |
-| 9 | **PRX.AS** | Prosus N.V. | Consumer Discretionary | 34,63 | **9/10** | +0,742 | +7,26 % | +15,30 % | 64 | 0,82 | 1,57 % |
-| 10 | **HO.PA** | Thales S.A. | Industrials | 283,10 | **9/10** | +0,722 | +6,95 % | +21,62 % | 76 | 0,82 | 1,68 % |
+| 1 | **VOD.L** | Vodafone Group Public Limited Co | Communication Services | 127,05 | **10/10** | +0,746 | +3,29 % | +23,29 % | 76 | 0,95 | 1,32 % |
+| 2 | **TEF.MC** | Telefónica, S.A. | Communication Services | 3,75 | **9/10** | +0,815 | +4,69 % | +10,82 % | 70 | 0,83 | 1,36 % |
+| 3 | **ELIS.PA** | Elis SA | Industrials | 26,26 | **9/10** | +0,774 | +4,04 % | +7,71 % | 75 | 0,81 | 0,95 % |
+| 4 | **AMT** | American Tower | Real Estate | 204,34 | **9/10** | +0,727 | +3,07 % | +10,50 % | 74 | 0,93 | 1,18 % |
+| 5 | **HO.PA** | Thales S.A. | Industrials | 283,10 | **9/10** | +0,722 | +6,95 % | +21,62 % | 76 | 0,82 | 1,68 % |
+| 6 | **EN.PA** | Bouygues SA | Industrials | 48,55 | **9/10** | +0,718 | +5,87 % | +13,30 % | 76 | 0,84 | 1,12 % |
+| 7 | **KPN.AS** | Koninklijke KPN N.V. | Communication Services | 4,83 | **9/10** | +0,664 | +2,20 % | +10,12 % | 76 | 0,94 | 0,92 % |
+| 8 | **CCI** | Crown Castle | Real Estate | 91,83 | **9/10** | +0,657 | +2,00 % | +9,06 % | 68 | 0,81 | 1,43 % |
+| 9 | **COV.PA** | Covivio | Real Estate | 46,78 | **9/10** | +0,641 | +4,47 % | +6,71 % | 69 | 0,86 | 0,90 % |
+| 10 | **PRX.AS** | Prosus N.V. | Consumer Discretionary | 34,21 | **9/10** | +0,617 | +4,83 % | +9,21 % | 60 | 0,89 | 1,38 % |
 
 ## Orientees a la baisse (10)
 
 | # | Valeur | Nom | Secteur | Cours | Surete | Score | 5 s. | 20 s. | RSI | R² | Ampl./j |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **LEN** | Lennar | Consumer Discretionary | 63,16 | **10/10** | -0,823 | -4,43 % | -27,23 % | 25 | 0,93 | 2,19 % |
-| 2 | **NVR** | NVR, Inc. | Consumer Discretionary | 4857,21 | **10/10** | -0,697 | -3,16 % | -19,27 % | 31 | 0,95 | 1,83 % |
-| 3 | **BLDR** | Builders FirstSource | Industrials | 46,97 | **9/10** | -0,694 | -1,57 % | -23,13 % | 33 | 0,92 | 2,77 % |
-| 4 | **KER.PA** | Kering SA | Consumer Discretionary | 151,14 | **9/10** | -0,693 | -0,89 % | -15,04 % | 27 | 0,87 | 1,99 % |
-| 5 | **BEI.DE** | Beiersdorf Aktiengesellschaft | Consumer Staples | 76,26 | **9/10** | -0,657 | -3,27 % | -7,52 % | 36 | 0,77 | 1,35 % |
-| 6 | **ABF.L** | Associated British Foods plc | Consumer Staples | 1812,50 | **9/10** | -0,539 | -0,55 % | -11,48 % | 31 | 0,91 | 1,25 % |
-| 7 | **AAL.L** | Anglo American plc | Materials | 3194,00 | **8/10** | -0,735 | -5,17 % | -0,50 % | 40 | 0,48 | 2,45 % |
-| 8 | **TGT** | Target Corporation | Consumer Staples | 157,95 | **8/10** | -0,634 | -3,21 % | -8,29 % | 41 | 0,69 | 1,98 % |
-| 9 | **ADSK** | Autodesk | Information Technology | 218,67 | **8/10** | -0,526 | +0,06 % | -11,39 % | 38 | 0,88 | 2,23 % |
-| 10 | **CRM** | Salesforce | Information Technology | 156,67 | **8/10** | -0,513 | -1,61 % | -20,33 % | 27 | 0,94 | 1,97 % |
+| 1 | **LEN** | Lennar | Consumer Discretionary | 63,96 | **9/10** | -0,704 | -0,09 % | -25,71 % | 28 | 0,92 | 2,28 % |
+| 2 | **KER.PA** | Kering SA | Consumer Discretionary | 151,14 | **9/10** | -0,693 | -0,89 % | -15,04 % | 27 | 0,87 | 1,99 % |
+| 3 | **NVR** | NVR, Inc. | Consumer Discretionary | 4845,34 | **9/10** | -0,607 | -0,24 % | -19,70 % | 30 | 0,93 | 1,81 % |
+| 4 | **EL** | Estée Lauder Companies (The) | Consumer Staples | 102,30 | **9/10** | -0,607 | -4,95 % | -8,39 % | 40 | 0,89 | 1,98 % |
+| 5 | **ABF.L** | Associated British Foods plc | Consumer Staples | 1812,50 | **9/10** | -0,539 | -0,55 % | -11,48 % | 31 | 0,91 | 1,25 % |
+| 6 | **AAL.L** | Anglo American plc | Materials | 3194,00 | **8/10** | -0,735 | -5,17 % | -0,50 % | 40 | 0,48 | 2,45 % |
+| 7 | **BLDR** | Builders FirstSource | Industrials | 46,75 | **8/10** | -0,662 | -1,10 % | -24,51 % | 32 | 0,90 | 2,70 % |
+| 8 | **STZ** | Constellation Brands | Consumer Staples | 130,92 | **8/10** | -0,662 | -4,12 % | -7,14 % | 34 | 0,71 | 1,51 % |
+| 9 | **MAS** | Masco | Industrials | 77,10 | **8/10** | -0,557 | -0,48 % | -11,61 % | 35 | 0,85 | 1,47 % |
+| 10 | **ADSK** | Autodesk | Information Technology | 216,89 | **8/10** | -0,543 | -2,64 % | -13,89 % | 37 | 0,86 | 2,14 % |
 
 ## Repartition des notes
 
 | Surete | 10/10 | 9/10 | 8/10 | 7/10 | 6/10 | 5/10 | 4/10 | 3/10 | 2/10 | 1/10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Valeurs | 5 | 28 | 27 | 64 | 64 | 87 | 196 | 231 | 78 | 6 |
+| Valeurs | 1 | 17 | 30 | 62 | 53 | 80 | 158 | 240 | 70 | 7 |
 
 ## Ecartees par le plafond sectoriel
 
-ELISA.HE (plafond de 3 valeurs « Communication Services » atteint), META (plafond de 3 valeurs « Communication Services » atteint), KPN.AS (plafond de 3 valeurs « Communication Services » atteint), EN.PA (plafond de 3 valeurs « Industrials » atteint), VZ (plafond de 3 valeurs « Communication Services » atteint), TKO (plafond de 3 valeurs « Communication Services » atteint), ECHO (plafond de 3 valeurs « Communication Services » atteint), HWM (plafond de 3 valeurs « Industrials » atteint), RR.L (plafond de 3 valeurs « Industrials » atteint), WKL.AS (plafond de 3 valeurs « Industrials » atteint), RDDT (plafond de 3 valeurs « Communication Services » atteint), FOX (plafond de 3 valeurs « Communication Services » atteint), BR (plafond de 3 valeurs « Industrials » atteint), TDG (plafond de 3 valeurs « Industrials » atteint), CPRT (plafond de 3 valeurs « Industrials » atteint), NFLX (plafond de 3 valeurs « Communication Services » atteint), ORA.PA (plafond de 3 valeurs « Communication Services » atteint), DTE.DE (plafond de 3 valeurs « Communication Services » atteint), AIR.DE (plafond de 3 valeurs « Industrials » atteint), FOXA (plafond de 3 valeurs « Communication Services » atteint), AXON (plafond de 3 valeurs « Industrials » atteint), SAF.PA (plafond de 3 valeurs « Industrials » atteint), AIR.PA (plafond de 3 valeurs « Industrials » atteint), BA.L (plafond de 3 valeurs « Industrials » atteint), SMIN.L (plafond de 3 valeurs « Industrials » atteint), TEL.OL (plafond de 3 valeurs « Communication Services » atteint), VRSK (plafond de 3 valeurs « Industrials » atteint), LR.PA (plafond de 3 valeurs « Industrials » atteint), SPIE.PA (plafond de 3 valeurs « Industrials » atteint), APP (plafond de 3 valeurs « Communication Services » atteint), SESG.PA (plafond de 3 valeurs « Communication Services » atteint), T (plafond de 3 valeurs « Communication Services » atteint), GE (plafond de 3 valeurs « Industrials » atteint), SCMN.SW (plafond de 3 valeurs « Communication Services » atteint), CMCSA (plafond de 3 valeurs « Communication Services » atteint), SKF-B.ST (plafond de 3 valeurs « Industrials » atteint), TELIA.ST (plafond de 3 valeurs « Communication Services » atteint), REL.L (plafond de 3 valeurs « Industrials » atteint), PHM (plafond de 3 valeurs « Consumer Discretionary » atteint), DHI (plafond de 3 valeurs « Consumer Discretionary » atteint), BBY (plafond de 3 valeurs « Consumer Discretionary » atteint), EBAY (plafond de 3 valeurs « Consumer Discretionary » atteint), EL (plafond de 3 valeurs « Consumer Staples » atteint), ZAL.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), TAP (plafond de 3 valeurs « Consumer Staples » atteint), HD (plafond de 3 valeurs « Consumer Discretionary » atteint), MONC.MI (plafond de 3 valeurs « Consumer Discretionary » atteint), STZ (plafond de 3 valeurs « Consumer Staples » atteint), ULTA (plafond de 3 valeurs « Consumer Discretionary » atteint), NKE (plafond de 3 valeurs « Consumer Discretionary » atteint), WYNN (plafond de 3 valeurs « Consumer Discretionary » atteint), LOW (plafond de 3 valeurs « Consumer Discretionary » atteint), MAR (plafond de 3 valeurs « Consumer Discretionary » atteint), WSM (plafond de 3 valeurs « Consumer Discretionary » atteint), ADS.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), GIS (plafond de 3 valeurs « Consumer Staples » atteint), PUM.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), HAS (plafond de 3 valeurs « Consumer Discretionary » atteint), CLX (plafond de 3 valeurs « Consumer Staples » atteint), RCL (plafond de 3 valeurs « Consumer Discretionary » atteint), EXPE (plafond de 3 valeurs « Consumer Discretionary » atteint), BF-B (plafond de 3 valeurs « Consumer Staples » atteint), MC.PA (plafond de 3 valeurs « Consumer Discretionary » atteint), STERV.HE (plafond de 3 valeurs « Consumer Discretionary » atteint), RL (plafond de 3 valeurs « Consumer Discretionary » atteint), HRL (plafond de 3 valeurs « Consumer Staples » atteint), HEIA.AS (plafond de 3 valeurs « Consumer Staples » atteint), CFR.SW (plafond de 3 valeurs « Consumer Discretionary » atteint), ADM (plafond de 3 valeurs « Consumer Staples » atteint)
+RR.L (plafond de 3 valeurs « Industrials » atteint), IRM (plafond de 3 valeurs « Real Estate » atteint), VZ (plafond de 3 valeurs « Communication Services » atteint), UDR (plafond de 3 valeurs « Real Estate » atteint), EQIX (plafond de 3 valeurs « Real Estate » atteint), WELL (plafond de 3 valeurs « Real Estate » atteint), SBAC (plafond de 3 valeurs « Real Estate » atteint), META (plafond de 3 valeurs « Communication Services » atteint), HWM (plafond de 3 valeurs « Industrials » atteint), TKO (plafond de 3 valeurs « Communication Services » atteint), TDG (plafond de 3 valeurs « Industrials » atteint), WKL.AS (plafond de 3 valeurs « Industrials » atteint), DTE.DE (plafond de 3 valeurs « Communication Services » atteint), ORA.PA (plafond de 3 valeurs « Communication Services » atteint), CPRT (plafond de 3 valeurs « Industrials » atteint), T (plafond de 3 valeurs « Communication Services » atteint), RDDT (plafond de 3 valeurs « Communication Services » atteint), AIR.DE (plafond de 3 valeurs « Industrials » atteint), PLD (plafond de 3 valeurs « Real Estate » atteint), NFLX (plafond de 3 valeurs « Communication Services » atteint), MAA (plafond de 3 valeurs « Real Estate » atteint), SAF.PA (plafond de 3 valeurs « Industrials » atteint), AIR.PA (plafond de 3 valeurs « Industrials » atteint), CPT (plafond de 3 valeurs « Real Estate » atteint), BA.L (plafond de 3 valeurs « Industrials » atteint), FOXA (plafond de 3 valeurs « Communication Services » atteint), FOX (plafond de 3 valeurs « Communication Services » atteint), SMIN.L (plafond de 3 valeurs « Industrials » atteint), AXON (plafond de 3 valeurs « Industrials » atteint), VMRK (plafond de 3 valeurs « Real Estate » atteint), CLNX.MC (plafond de 3 valeurs « Real Estate » atteint), LR.PA (plafond de 3 valeurs « Industrials » atteint), VTR (plafond de 3 valeurs « Real Estate » atteint), VRSK (plafond de 3 valeurs « Industrials » atteint), BR (plafond de 3 valeurs « Industrials » atteint), SPIE.PA (plafond de 3 valeurs « Industrials » atteint), ECHO (plafond de 3 valeurs « Communication Services » atteint), SESG.PA (plafond de 3 valeurs « Communication Services » atteint), APP (plafond de 3 valeurs « Communication Services » atteint), GFC.PA (plafond de 3 valeurs « Real Estate » atteint), GE (plafond de 3 valeurs « Industrials » atteint), CMCSA (plafond de 3 valeurs « Communication Services » atteint), DLR (plafond de 3 valeurs « Real Estate » atteint), REL.L (plafond de 3 valeurs « Industrials » atteint), REN.AS (plafond de 3 valeurs « Industrials » atteint), DHI (plafond de 3 valeurs « Consumer Discretionary » atteint), EBAY (plafond de 3 valeurs « Consumer Discretionary » atteint), BEI.DE (plafond de 3 valeurs « Consumer Staples » atteint), PHM (plafond de 3 valeurs « Consumer Discretionary » atteint), ZAL.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), PUM.DE (plafond de 3 valeurs « Consumer Discretionary » atteint), RCL (plafond de 3 valeurs « Consumer Discretionary » atteint), ULTA (plafond de 3 valeurs « Consumer Discretionary » atteint), CLX (plafond de 3 valeurs « Consumer Staples » atteint), BF-B (plafond de 3 valeurs « Consumer Staples » atteint), LOW (plafond de 3 valeurs « Consumer Discretionary » atteint), HEIA.AS (plafond de 3 valeurs « Consumer Staples » atteint), HD (plafond de 3 valeurs « Consumer Discretionary » atteint), TGT (plafond de 3 valeurs « Consumer Staples » atteint), KMB (plafond de 3 valeurs « Consumer Staples » atteint), TAP (plafond de 3 valeurs « Consumer Staples » atteint), WSM (plafond de 3 valeurs « Consumer Discretionary » atteint), EXPE (plafond de 3 valeurs « Consumer Discretionary » atteint), CHD (plafond de 3 valeurs « Consumer Staples » atteint), MC.PA (plafond de 3 valeurs « Consumer Discretionary » atteint), MAR (plafond de 3 valeurs « Consumer Discretionary » atteint), BBY (plafond de 3 valeurs « Consumer Discretionary » atteint), WYNN (plafond de 3 valeurs « Consumer Discretionary » atteint), CFR.SW (plafond de 3 valeurs « Consumer Discretionary » atteint)
 
-## Non analysees (17)
+## Non analysees (85)
 
-AES, TECH, 1COV.DE, ALD.PA, CGG.PA, DPW.DE, EDF.PA, FDJ.PA, KVUE, NEOEN.PA, ORP.PA, POM.PA, PSKY, ROG.SW, TKTT.PA, TKWY.AS, WBD
+A2A.MI, ABBN.SW, AES, AKRBP.OL, ALFA.ST, ASSA-B.ST, ATCO-A.ST, BAER.SW, BAMI.MI, BOL.ST, CARL-B.CO, COLO-B.CO, CPR.MI, DEMANT.CO, DNB.OL, DSV.CO, ELISA.HE, ENEL.MI, ENI.MI, EPI-A.ST, EQNR.OL, ERIC-B.ST, ESSITY-B.ST, FORTUM.HE, G.MI, GMAB.CO, HEXA-B.ST, INVE-B.ST, ISP.MI, KNEBV.HE, LDO.MI, LONN.SW, MAERSK-B.CO, MB.MI, MONC.MI, MOWI.OL, NDA-FI.HE, NDA-SE.ST, NESN.SW, NESTE.HE, NHY.OL, NOKIA.HE, NOVN.SW, NOVO-B.CO, ORK.OL, ORSTED.CO, PRY.MI, PST.MI, RACE.MI, SAMPO.HE, SAND.ST, SCMN.SW, SEB-A.ST, SHB-A.ST, SKF-B.ST, SLHN.SW, SRG.MI, STERV.HE, STLAM.MI, SWED-A.ST, TECH, TEL.OL, TELIA.ST, TIT.MI, TRN.MI, UCG.MI, UPM.HE, VOLV-B.ST, VWS.CO, YAR.OL, 1COV.DE, ALD.PA, CGG.PA, DPW.DE, EDF.PA, FDJ.PA, KVUE, NEOEN.PA, ORP.PA, POM.PA …
 
 ---
 
