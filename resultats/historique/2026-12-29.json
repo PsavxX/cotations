@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-29",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 62.34,
+   "score_final": 0.8129
+  },
+  {
+   "ticker": "TIT.MI",
+   "nom": "Telecom Italia S.p.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 5.993,
+   "score_final": 0.7684
+  },
+  {
+   "ticker": "AMT",
+   "nom": "American Tower",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 204.34,
+   "score_final": 0.7266
+  },
+  {
+   "ticker": "ELISA.HE",
+   "nom": "Elisa Oyj",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 36.16,
+   "score_final": 0.7111
+  },
+  {
+   "ticker": "TEF.MC",
+   "nom": "Telefónica, S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 3.728,
+   "score_final": 0.6804
+  },
+  {
+   "ticker": "HO.PA",
+   "nom": "Thales S.A.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 286.2,
+   "score_final": 0.6682
+  },
+  {
+   "ticker": "ELIS.PA",
+   "nom": "Elis SA",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 26.4,
+   "score_final": 0.6637
+  },
+  {
+   "ticker": "CCI",
+   "nom": "Crown Castle",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 91.83,
+   "score_final": 0.6566
+  },
+  {
+   "ticker": "PRX.AS",
+   "nom": "Prosus N.V.",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 34.21,
+   "score_final": 0.6166
+  },
+  {
+   "ticker": "COV.PA",
+   "nom": "Covivio",
+   "secteur": "Real Estate",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 46.74,
+   "score_final": 0.6039
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "LEN",
+   "nom": "Lennar",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 63.96,
+   "score_final": -0.7036
+  },
+  {
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 151.88,
+   "score_final": -0.6113
+  },
+  {
+   "ticker": "NVR",
+   "nom": "NVR, Inc.",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 4845.3398,
+   "score_final": -0.6073
+  },
+  {
+   "ticker": "EL",
+   "nom": "Estée Lauder Companies (The)",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 102.3,
+   "score_final": -0.6066
+  },
+  {
+   "ticker": "AAL.L",
+   "nom": "Anglo American plc",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 3197.0,
+   "score_final": -0.7097
+  },
+  {
+   "ticker": "BLDR",
+   "nom": "Builders FirstSource",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 46.75,
+   "score_final": -0.6625
+  },
+  {
+   "ticker": "STZ",
+   "nom": "Constellation Brands",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 130.92,
+   "score_final": -0.662
+  },
+  {
+   "ticker": "EL.PA",
+   "nom": "EssilorLuxottica Société anonyme",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 158.65,
+   "score_final": -0.5582
+  },
+  {
+   "ticker": "MAS",
+   "nom": "Masco",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 77.1,
+   "score_final": -0.5575
+  },
+  {
+   "ticker": "BEI.DE",
+   "nom": "Beiersdorf Aktiengesellschaft",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 76.34,
+   "score_final": -0.5573
+  }
+ ]
+}
