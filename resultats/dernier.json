@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "genere_le": "2026-12-30T02:21:05+00:00",
+ "genere_le": "2026-12-31T02:03:10+00:00",
  "horizon": "5 a 10 seances",
  "valeurs_analysees": 786,
  "regles": {
@@ -17,99 +17,71 @@
   "Aucun contexte d'actualite valide (algo/macro.json absent ou perime) : classement purement technique."
  ],
  "distribution_surete": {
-  "9": 18,
-  "8": 34,
-  "7": 64,
-  "6": 64,
-  "5": 96,
-  "4": 161,
-  "3": 258,
-  "2": 87,
-  "1": 4
+  "9": 16,
+  "8": 35,
+  "7": 61,
+  "6": 70,
+  "5": 99,
+  "4": 146,
+  "3": 264,
+  "2": 92,
+  "1": 3
  },
  "hausse": [
+  {
+   "ticker": "UHS",
+   "nom": "Universal Health Services",
+   "secteur": "Health Care",
+   "place": "US",
+   "prix": 198.31,
+   "sens": "HAUSSE",
+   "surete": 9,
+   "score_final": 0.7724,
+   "score_tech": 0.7724,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": 4.31,
+   "var20": 6.46,
+   "rsi": 66.9,
+   "r2": 0.849,
+   "vol_j": 1.79,
+   "signaux": {
+    "tendance_mm": 0.816,
+    "croisement_mm": 0.955,
+    "momentum": 0.765,
+    "rsi": 0.62,
+    "macd": 0.974,
+    "volume": -0.066,
+    "position_40s": 0.843,
+    "pente": 0.963
+   }
+  },
   {
    "ticker": "LDO.MI",
    "nom": "Leonardo S.p.a.",
    "secteur": "Industrials",
    "place": "Europe",
-   "prix": 62.34,
+   "prix": 62.8,
    "sens": "HAUSSE",
    "surete": 9,
-   "score_final": 0.8129,
-   "score_tech": 0.8129,
+   "score_final": 0.7312,
+   "score_tech": 0.7312,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 12.16,
-   "var20": 23.03,
-   "rsi": 77.4,
+   "var5": 10.29,
+   "var20": 20.35,
+   "rsi": 78.2,
    "r2": 0.828,
-   "vol_j": 1.66,
+   "vol_j": 1.6,
    "signaux": {
-    "tendance_mm": 0.966,
-    "croisement_mm": 0.234,
-    "momentum": 0.942,
-    "rsi": 1.0,
-    "macd": 0.982,
-    "volume": 0.287,
+    "tendance_mm": 0.963,
+    "croisement_mm": 0.255,
+    "momentum": 0.951,
+    "rsi": 0.538,
+    "macd": 0.984,
+    "volume": -0.128,
     "position_40s": 0.85,
-    "pente": 0.971
-   }
-  },
-  {
-   "ticker": "TIT.MI",
-   "nom": "Telecom Italia S.p.A.",
-   "secteur": "Communication Services",
-   "place": "Europe",
-   "prix": 5.993,
-   "sens": "HAUSSE",
-   "surete": 9,
-   "score_final": 0.7684,
-   "score_tech": 0.7684,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": 5.09,
-   "var20": 11.83,
-   "rsi": 68.4,
-   "r2": 0.87,
-   "vol_j": 0.95,
-   "signaux": {
-    "tendance_mm": 0.77,
-    "croisement_mm": 0.869,
-    "momentum": 0.811,
-    "rsi": 0.617,
-    "macd": 0.953,
-    "volume": 0.185,
-    "position_40s": 0.766,
-    "pente": 0.915
-   }
-  },
-  {
-   "ticker": "AMT",
-   "nom": "American Tower",
-   "secteur": "Real Estate",
-   "place": "US",
-   "prix": 204.34,
-   "sens": "HAUSSE",
-   "surete": 9,
-   "score_final": 0.7266,
-   "score_tech": 0.7266,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": 3.07,
-   "var20": 10.5,
-   "rsi": 73.7,
-   "r2": 0.934,
-   "vol_j": 1.18,
-   "signaux": {
-    "tendance_mm": 0.769,
-    "croisement_mm": 0.907,
-    "momentum": 0.704,
-    "rsi": 0.829,
-    "macd": 0.79,
-    "volume": -0.242,
-    "position_40s": 0.85,
-    "pente": 0.937
+    "pente": 0.975
    }
   },
   {
@@ -117,27 +89,83 @@
    "nom": "Elisa Oyj",
    "secteur": "Communication Services",
    "place": "Europe",
-   "prix": 36.16,
+   "prix": 36.4,
    "sens": "HAUSSE",
    "surete": 9,
-   "score_final": 0.7111,
-   "score_tech": 0.7111,
+   "score_final": 0.6939,
+   "score_tech": 0.6939,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 3.85,
-   "var20": 12.44,
-   "rsi": 70.3,
-   "r2": 0.934,
-   "vol_j": 0.97,
+   "var5": 3.29,
+   "var20": 13.04,
+   "rsi": 71.7,
+   "r2": 0.937,
+   "vol_j": 0.96,
    "signaux": {
-    "tendance_mm": 0.762,
-    "croisement_mm": 0.875,
-    "momentum": 0.766,
-    "rsi": 0.667,
-    "macd": 0.873,
-    "volume": -0.345,
-    "position_40s": 0.755,
-    "pente": 0.94
+    "tendance_mm": 0.756,
+    "croisement_mm": 0.911,
+    "momentum": 0.75,
+    "rsi": 0.73,
+    "macd": 0.791,
+    "volume": -0.57,
+    "position_40s": 0.836,
+    "pente": 0.944
+   }
+  },
+  {
+   "ticker": "HCA",
+   "nom": "HCA Healthcare",
+   "secteur": "Health Care",
+   "place": "US",
+   "prix": 512.33,
+   "sens": "HAUSSE",
+   "surete": 9,
+   "score_final": 0.6706,
+   "score_tech": 0.6706,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": 4.04,
+   "var20": 4.59,
+   "rsi": 63.7,
+   "r2": 0.881,
+   "vol_j": 1.78,
+   "signaux": {
+    "tendance_mm": 0.716,
+    "croisement_mm": 0.901,
+    "momentum": 0.672,
+    "rsi": 0.425,
+    "macd": 0.94,
+    "volume": -0.38,
+    "position_40s": 0.76,
+    "pente": 0.932
+   }
+  },
+  {
+   "ticker": "CSCO",
+   "nom": "Cisco",
+   "secteur": "Information Technology",
+   "place": "US",
+   "prix": 134.95,
+   "sens": "HAUSSE",
+   "surete": 9,
+   "score_final": 0.6625,
+   "score_tech": 0.6625,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": 2.62,
+   "var20": 37.52,
+   "rsi": 76.2,
+   "r2": 0.921,
+   "vol_j": 2.58,
+   "signaux": {
+    "tendance_mm": 0.943,
+    "croisement_mm": 0.297,
+    "momentum": 0.771,
+    "rsi": 0.789,
+    "macd": 0.491,
+    "volume": -0.113,
+    "position_40s": 0.85,
+    "pente": 0.999
    }
   },
   {
@@ -145,167 +173,139 @@
    "nom": "Telefónica, S.A.",
    "secteur": "Communication Services",
    "place": "Europe",
-   "prix": 3.728,
+   "prix": 3.735,
    "sens": "HAUSSE",
    "surete": 9,
-   "score_final": 0.6804,
-   "score_tech": 0.6804,
+   "score_final": 0.6387,
+   "score_tech": 0.6387,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 2.5,
-   "var20": 8.25,
-   "rsi": 67.6,
-   "r2": 0.902,
-   "vol_j": 1.34,
+   "var5": 3.63,
+   "var20": 10.63,
+   "rsi": 68.0,
+   "r2": 0.913,
+   "vol_j": 1.22,
    "signaux": {
-    "tendance_mm": 0.697,
-    "croisement_mm": 0.932,
-    "momentum": 0.633,
-    "rsi": 0.651,
-    "macd": 0.88,
-    "volume": -0.367,
-    "position_40s": 0.745,
-    "pente": 0.93
+    "tendance_mm": 0.659,
+    "croisement_mm": 0.931,
+    "momentum": 0.676,
+    "rsi": 0.518,
+    "macd": 0.661,
+    "volume": -0.356,
+    "position_40s": 0.772,
+    "pente": 0.936
    }
   },
   {
-   "ticker": "HO.PA",
-   "nom": "Thales S.A.",
-   "secteur": "Industrials",
-   "place": "Paris",
-   "prix": 286.2,
+   "ticker": "VOD.L",
+   "nom": "Vodafone Group Public Limited Company",
+   "secteur": "Communication Services",
+   "place": "Europe",
+   "prix": 125.95,
    "sens": "HAUSSE",
    "surete": 9,
-   "score_final": 0.6682,
-   "score_tech": 0.6682,
+   "score_final": 0.6193,
+   "score_tech": 0.6193,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 6.51,
-   "var20": 20.18,
-   "rsi": 77.8,
-   "r2": 0.812,
-   "vol_j": 1.65,
+   "var5": 1.21,
+   "var20": 21.16,
+   "rsi": 71.9,
+   "r2": 0.943,
+   "vol_j": 1.39,
    "signaux": {
-    "tendance_mm": 0.881,
-    "croisement_mm": 0.236,
-    "momentum": 0.802,
-    "rsi": 0.902,
-    "macd": 0.708,
-    "volume": -0.389,
-    "position_40s": 0.85,
-    "pente": 0.977
+    "tendance_mm": 0.695,
+    "croisement_mm": 0.993,
+    "momentum": 0.614,
+    "rsi": 0.531,
+    "macd": 0.499,
+    "volume": -0.453,
+    "position_40s": 0.776,
+    "pente": 0.997
    }
   },
   {
-   "ticker": "ELIS.PA",
-   "nom": "Elis SA",
-   "secteur": "Industrials",
-   "place": "Paris",
-   "prix": 26.4,
-   "sens": "HAUSSE",
-   "surete": 9,
-   "score_final": 0.6637,
-   "score_tech": 0.6637,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": 3.04,
-   "var20": 8.29,
-   "rsi": 76.5,
-   "r2": 0.83,
-   "vol_j": 0.95,
-   "signaux": {
-    "tendance_mm": 0.698,
-    "croisement_mm": 0.804,
-    "momentum": 0.645,
-    "rsi": 0.833,
-    "macd": 0.79,
-    "volume": -0.411,
-    "position_40s": 0.85,
-    "pente": 0.825
-   }
-  },
-  {
-   "ticker": "CCI",
-   "nom": "Crown Castle",
+   "ticker": "AMT",
+   "nom": "American Tower",
    "secteur": "Real Estate",
    "place": "US",
-   "prix": 91.83,
+   "prix": 200.89,
    "sens": "HAUSSE",
    "surete": 9,
-   "score_final": 0.6566,
-   "score_tech": 0.6566,
+   "score_final": 0.5949,
+   "score_tech": 0.5949,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 2.0,
-   "var20": 9.06,
-   "rsi": 68.3,
-   "r2": 0.81,
-   "vol_j": 1.43,
+   "var5": 1.81,
+   "var20": 9.8,
+   "rsi": 69.0,
+   "r2": 0.947,
+   "vol_j": 1.21,
    "signaux": {
-    "tendance_mm": 0.725,
-    "croisement_mm": 0.874,
-    "momentum": 0.621,
-    "rsi": 0.645,
-    "macd": 0.809,
-    "volume": -0.443,
-    "position_40s": 0.797,
-    "pente": 0.888
+    "tendance_mm": 0.596,
+    "croisement_mm": 0.922,
+    "momentum": 0.584,
+    "rsi": 0.504,
+    "macd": 0.583,
+    "volume": -0.381,
+    "position_40s": 0.736,
+    "pente": 0.941
    }
   },
   {
-   "ticker": "PRX.AS",
-   "nom": "Prosus N.V.",
+   "ticker": "BMW.DE",
+   "nom": "Bayerische Motoren Werke Aktiengesellschaft",
    "secteur": "Consumer Discretionary",
    "place": "Europe",
-   "prix": 34.21,
+   "prix": 62.68,
    "sens": "HAUSSE",
-   "surete": 9,
-   "score_final": 0.6166,
-   "score_tech": 0.6166,
+   "surete": 8,
+   "score_final": 0.7281,
+   "score_tech": 0.7281,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 4.83,
-   "var20": 9.21,
-   "rsi": 59.9,
-   "r2": 0.887,
-   "vol_j": 1.38,
+   "var5": 7.07,
+   "var20": 6.85,
+   "rsi": 65.9,
+   "r2": 0.58,
+   "vol_j": 1.72,
    "signaux": {
-    "tendance_mm": 0.68,
-    "croisement_mm": 0.92,
-    "momentum": 0.744,
-    "rsi": 0.348,
-    "macd": 0.943,
-    "volume": -0.516,
-    "position_40s": 0.141,
-    "pente": 0.947
+    "tendance_mm": 0.818,
+    "croisement_mm": 0.88,
+    "momentum": 0.83,
+    "rsi": 0.619,
+    "macd": 0.979,
+    "volume": -0.424,
+    "position_40s": 0.846,
+    "pente": 0.839
    }
   },
   {
-   "ticker": "COV.PA",
-   "nom": "Covivio",
-   "secteur": "Real Estate",
+   "ticker": "SCR.PA",
+   "nom": "SCOR SE",
+   "secteur": "Financials",
    "place": "Paris",
-   "prix": 46.74,
+   "prix": 39.64,
    "sens": "HAUSSE",
-   "surete": 9,
-   "score_final": 0.6039,
-   "score_tech": 0.6039,
+   "surete": 8,
+   "score_final": 0.6486,
+   "score_tech": 0.6486,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 3.32,
-   "var20": 7.15,
-   "rsi": 68.4,
-   "r2": 0.887,
-   "vol_j": 0.89,
+   "var5": 3.5,
+   "var20": 9.08,
+   "rsi": 75.2,
+   "r2": 0.794,
+   "vol_j": 1.31,
    "signaux": {
-    "tendance_mm": 0.613,
-    "croisement_mm": 0.708,
-    "momentum": 0.584,
-    "rsi": 0.736,
-    "macd": 0.881,
-    "volume": -0.643,
-    "position_40s": 0.835,
-    "pente": 0.78
+    "tendance_mm": 0.728,
+    "croisement_mm": 0.641,
+    "momentum": 0.707,
+    "rsi": 0.84,
+    "macd": 0.756,
+    "volume": -0.529,
+    "position_40s": 0.85,
+    "pente": 0.853
    }
   }
  ],
@@ -315,55 +315,27 @@
    "nom": "Lennar",
    "secteur": "Consumer Discretionary",
    "place": "US",
-   "prix": 63.96,
+   "prix": 63.29,
    "sens": "BAISSE",
    "surete": 9,
-   "score_final": -0.7036,
-   "score_tech": -0.7036,
+   "score_final": -0.662,
+   "score_tech": -0.662,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": -0.09,
-   "var20": -25.71,
-   "rsi": 27.7,
-   "r2": 0.915,
-   "vol_j": 2.28,
+   "var5": 0.65,
+   "var20": -23.08,
+   "rsi": 26.8,
+   "r2": 0.907,
+   "vol_j": 2.17,
    "signaux": {
-    "tendance_mm": -0.87,
+    "tendance_mm": -0.843,
     "croisement_mm": -0.999,
-    "momentum": -0.549,
-    "rsi": -0.49,
-    "macd": -0.499,
-    "volume": -0.374,
-    "position_40s": -0.781,
+    "momentum": -0.466,
+    "rsi": -0.537,
+    "macd": -0.496,
+    "volume": -0.014,
+    "position_40s": -0.819,
     "pente": -1.0
-   }
-  },
-  {
-   "ticker": "KER.PA",
-   "nom": "Kering SA",
-   "secteur": "Consumer Discretionary",
-   "place": "Paris",
-   "prix": 151.88,
-   "sens": "BAISSE",
-   "surete": 9,
-   "score_final": -0.6113,
-   "score_tech": -0.6113,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": 1.28,
-   "var20": -15.1,
-   "rsi": 28.7,
-   "r2": 0.863,
-   "vol_j": 1.99,
-   "signaux": {
-    "tendance_mm": -0.679,
-    "croisement_mm": -0.991,
-    "momentum": -0.362,
-    "rsi": -0.565,
-    "macd": -0.349,
-    "volume": -0.215,
-    "position_40s": -0.772,
-    "pente": -0.992
    }
   },
   {
@@ -371,55 +343,55 @@
    "nom": "NVR, Inc.",
    "secteur": "Consumer Discretionary",
    "place": "US",
-   "prix": 4845.3398,
+   "prix": 4770.1699,
    "sens": "BAISSE",
    "surete": 9,
-   "score_final": -0.6073,
-   "score_tech": -0.6073,
+   "score_final": -0.6264,
+   "score_tech": -0.6264,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": -0.24,
-   "var20": -19.7,
-   "rsi": 30.4,
-   "r2": 0.93,
-   "vol_j": 1.81,
+   "var5": -1.34,
+   "var20": -18.58,
+   "rsi": 28.5,
+   "r2": 0.918,
+   "vol_j": 1.76,
    "signaux": {
-    "tendance_mm": -0.671,
-    "croisement_mm": -0.995,
-    "momentum": -0.518,
-    "rsi": -0.486,
-    "macd": -0.441,
-    "volume": 0.226,
-    "position_40s": -0.807,
-    "pente": -0.997
+    "tendance_mm": -0.75,
+    "croisement_mm": -0.94,
+    "momentum": -0.611,
+    "rsi": -0.582,
+    "macd": -0.397,
+    "volume": 0.343,
+    "position_40s": -0.85,
+    "pente": -0.996
    }
   },
   {
-   "ticker": "EL",
-   "nom": "Estée Lauder Companies (The)",
-   "secteur": "Consumer Staples",
-   "place": "US",
-   "prix": 102.3,
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "place": "Paris",
+   "prix": 150.18,
    "sens": "BAISSE",
    "surete": 9,
-   "score_final": -0.6066,
-   "score_tech": -0.6066,
+   "score_final": -0.615,
+   "score_tech": -0.615,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": -4.95,
-   "var20": -8.39,
-   "rsi": 39.9,
-   "r2": 0.891,
-   "vol_j": 1.98,
+   "var5": -2.73,
+   "var20": -13.19,
+   "rsi": 27.3,
+   "r2": 0.878,
+   "vol_j": 1.9,
    "signaux": {
-    "tendance_mm": -0.718,
-    "croisement_mm": -0.962,
-    "momentum": -0.744,
-    "rsi": -0.363,
-    "macd": -0.587,
-    "volume": 0.564,
-    "position_40s": -0.562,
-    "pente": -0.967
+    "tendance_mm": -0.692,
+    "croisement_mm": -0.993,
+    "momentum": -0.725,
+    "rsi": -0.562,
+    "macd": -0.229,
+    "volume": 0.345,
+    "position_40s": -0.841,
+    "pente": -0.993
    }
   },
   {
@@ -430,8 +402,8 @@
    "prix": 3197.0,
    "sens": "BAISSE",
    "surete": 8,
-   "score_final": -0.7097,
-   "score_tech": -0.7097,
+   "score_final": -0.7098,
+   "score_tech": -0.7098,
    "biais_macro": 0.0,
    "alignement": 0,
    "var5": -5.69,
@@ -451,115 +423,59 @@
    }
   },
   {
-   "ticker": "BLDR",
-   "nom": "Builders FirstSource",
-   "secteur": "Industrials",
-   "place": "US",
-   "prix": 46.75,
-   "sens": "BAISSE",
-   "surete": 8,
-   "score_final": -0.6625,
-   "score_tech": -0.6625,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": -1.1,
-   "var20": -24.51,
-   "rsi": 32.4,
-   "r2": 0.901,
-   "vol_j": 2.7,
-   "signaux": {
-    "tendance_mm": -0.724,
-    "croisement_mm": -1.0,
-    "momentum": -0.64,
-    "rsi": -0.49,
-    "macd": -0.492,
-    "volume": 0.053,
-    "position_40s": -0.837,
-    "pente": -1.0
-   }
-  },
-  {
-   "ticker": "STZ",
-   "nom": "Constellation Brands",
-   "secteur": "Consumer Staples",
-   "place": "US",
-   "prix": 130.92,
-   "sens": "BAISSE",
-   "surete": 8,
-   "score_final": -0.662,
-   "score_tech": -0.662,
-   "biais_macro": 0.0,
-   "alignement": 0,
-   "var5": -4.12,
-   "var20": -7.14,
-   "rsi": 34.3,
-   "r2": 0.712,
-   "vol_j": 1.51,
-   "signaux": {
-    "tendance_mm": -0.783,
-    "croisement_mm": -0.924,
-    "momentum": -0.741,
-    "rsi": -0.488,
-    "macd": -0.594,
-    "volume": 0.288,
-    "position_40s": -0.85,
-    "pente": -0.9
-   }
-  },
-  {
    "ticker": "EL.PA",
    "nom": "EssilorLuxottica Société anonyme",
    "secteur": "Health Care",
    "place": "Paris",
-   "prix": 158.65,
+   "prix": 156.7,
    "sens": "BAISSE",
    "surete": 8,
-   "score_final": -0.5582,
-   "score_tech": -0.5582,
+   "score_final": -0.6207,
+   "score_tech": -0.6207,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": 0.79,
-   "var20": -8.35,
-   "rsi": 34.9,
-   "r2": 0.664,
-   "vol_j": 1.45,
+   "var5": 0.29,
+   "var20": -6.73,
+   "rsi": 32.3,
+   "r2": 0.732,
+   "vol_j": 1.34,
    "signaux": {
-    "tendance_mm": -0.513,
-    "croisement_mm": -0.917,
-    "momentum": -0.316,
-    "rsi": -0.259,
-    "macd": -0.426,
-    "volume": -0.557,
-    "position_40s": -0.741,
-    "pente": -0.884
+    "tendance_mm": -0.596,
+    "croisement_mm": -0.945,
+    "momentum": -0.37,
+    "rsi": -0.508,
+    "macd": -0.403,
+    "volume": -0.59,
+    "position_40s": -0.83,
+    "pente": -0.91
    }
   },
   {
-   "ticker": "MAS",
-   "nom": "Masco",
+   "ticker": "BLDR",
+   "nom": "Builders FirstSource",
    "secteur": "Industrials",
    "place": "US",
-   "prix": 77.1,
+   "prix": 46.79,
    "sens": "BAISSE",
    "surete": 8,
-   "score_final": -0.5575,
-   "score_tech": -0.5575,
+   "score_final": -0.6188,
+   "score_tech": -0.6188,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": -0.48,
-   "var20": -11.61,
-   "rsi": 35.3,
-   "r2": 0.846,
-   "vol_j": 1.47,
+   "var5": -0.78,
+   "var20": -22.83,
+   "rsi": 32.6,
+   "r2": 0.875,
+   "vol_j": 2.72,
    "signaux": {
-    "tendance_mm": -0.491,
-    "croisement_mm": -0.984,
-    "momentum": -0.481,
-    "rsi": -0.377,
-    "macd": -0.489,
-    "volume": 0.339,
-    "position_40s": -0.85,
-    "pente": -0.979
+    "tendance_mm": -0.607,
+    "croisement_mm": -0.995,
+    "momentum": -0.556,
+    "rsi": -0.45,
+    "macd": -0.46,
+    "volume": 0.067,
+    "position_40s": -0.834,
+    "pente": -1.0
    }
   },
   {
@@ -567,27 +483,111 @@
    "nom": "Beiersdorf Aktiengesellschaft",
    "secteur": "Consumer Staples",
    "place": "Europe",
-   "prix": 76.34,
+   "prix": 75.84,
    "sens": "BAISSE",
    "surete": 8,
-   "score_final": -0.5573,
-   "score_tech": -0.5573,
+   "score_final": -0.5638,
+   "score_tech": -0.5638,
    "biais_macro": 0.0,
    "alignement": 0,
-   "var5": -0.1,
-   "var20": -8.62,
-   "rsi": 36.1,
-   "r2": 0.771,
+   "var5": -1.76,
+   "var20": -8.34,
+   "rsi": 34.6,
+   "r2": 0.778,
    "vol_j": 1.29,
    "signaux": {
-    "tendance_mm": -0.605,
-    "croisement_mm": -0.83,
-    "momentum": -0.312,
-    "rsi": -0.444,
-    "macd": -0.654,
-    "volume": 0.108,
-    "position_40s": -0.808,
-    "pente": -0.837
+    "tendance_mm": -0.631,
+    "croisement_mm": -0.835,
+    "momentum": -0.519,
+    "rsi": -0.502,
+    "macd": -0.553,
+    "volume": 0.446,
+    "position_40s": -0.85,
+    "pente": -0.844
+   }
+  },
+  {
+   "ticker": "STZ",
+   "nom": "Constellation Brands",
+   "secteur": "Consumer Staples",
+   "place": "US",
+   "prix": 131.94,
+   "sens": "BAISSE",
+   "surete": 8,
+   "score_final": -0.5532,
+   "score_tech": -0.5532,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": -0.76,
+   "var20": -5.32,
+   "rsi": 37.1,
+   "r2": 0.864,
+   "vol_j": 1.52,
+   "signaux": {
+    "tendance_mm": -0.656,
+    "croisement_mm": -0.942,
+    "momentum": -0.408,
+    "rsi": -0.317,
+    "macd": -0.522,
+    "volume": 0.312,
+    "position_40s": -0.744,
+    "pente": -0.938
+   }
+  },
+  {
+   "ticker": "EL",
+   "nom": "Estée Lauder Companies (The)",
+   "secteur": "Consumer Staples",
+   "place": "US",
+   "prix": 102.36,
+   "sens": "BAISSE",
+   "surete": 8,
+   "score_final": -0.5529,
+   "score_tech": -0.5529,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": -1.89,
+   "var20": -10.94,
+   "rsi": 40.1,
+   "r2": 0.902,
+   "vol_j": 1.82,
+   "signaux": {
+    "tendance_mm": -0.651,
+    "croisement_mm": -0.962,
+    "momentum": -0.57,
+    "rsi": -0.315,
+    "macd": -0.534,
+    "volume": 0.567,
+    "position_40s": -0.556,
+    "pente": -0.969
+   }
+  },
+  {
+   "ticker": "MAS",
+   "nom": "Masco",
+   "secteur": "Industrials",
+   "place": "US",
+   "prix": 77.06,
+   "sens": "BAISSE",
+   "surete": 8,
+   "score_final": -0.5262,
+   "score_tech": -0.5262,
+   "biais_macro": 0.0,
+   "alignement": 0,
+   "var5": -0.23,
+   "var20": -10.79,
+   "rsi": 35.1,
+   "r2": 0.835,
+   "vol_j": 1.47,
+   "signaux": {
+    "tendance_mm": -0.429,
+    "croisement_mm": -0.973,
+    "momentum": -0.363,
+    "rsi": -0.422,
+    "macd": -0.475,
+    "volume": 0.372,
+    "position_40s": -0.85,
+    "pente": -0.977
    }
   }
  ],
@@ -661,99 +661,35 @@
    "motif": "aucune donnee ou historique trop court"
   },
   {
-   "ticker": "KPN.AS",
-   "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "VOD.L",
-   "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "IRM",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "VZ",
-   "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "UDR",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "RR.L",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "EQIX",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "WELL",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "SBAC",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
    "ticker": "META",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "EN.PA",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "HWM",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "TKO",
+   "ticker": "KPN.AS",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "TDG",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "WKL.AS",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
+   "ticker": "TIT.MI",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
    "ticker": "DTE.DE",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "CPRT",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "T",
+   "ticker": "VZ",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "RDDT",
-   "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "AIR.DE",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "PLD",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "NFLX",
-   "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "MAA",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
   },
   {
    "ticker": "SCMN.SW",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
+  },
+  {
+   "ticker": "ECHO",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
+  },
+  {
+   "ticker": "T",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
@@ -761,67 +697,31 @@
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "CPT",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
+   "ticker": "TELIA.ST",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
    "ticker": "FOXA",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "GFC.PA",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
    "ticker": "FOX",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "TELIA.ST",
+   "ticker": "NFLX",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
-  },
-  {
-   "ticker": "SAF.PA",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "AIR.PA",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "AXON",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "VMRK",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "VTR",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
   },
   {
    "ticker": "TEL.OL",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "VRSK",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
+   "ticker": "TKO",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "LR.PA",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "BR",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "CLNX.MC",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "ECHO",
+   "ticker": "SESG.PA",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
@@ -829,51 +729,15 @@
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "SKF-B.ST",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "GE",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
    "ticker": "CMCSA",
    "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
-   "ticker": "DLR",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "BA.L",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "REL.L",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "REN.AS",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "LI.PA",
-   "motif": "plafond de 3 valeurs « Real Estate » atteint"
-  },
-  {
-   "ticker": "SMIN.L",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
-  },
-  {
-   "ticker": "SPIE.PA",
-   "motif": "plafond de 3 valeurs « Industrials » atteint"
+   "ticker": "RDDT",
+   "motif": "plafond de 3 valeurs « Communication Services » atteint"
   },
   {
    "ticker": "DHI",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "EBAY",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
@@ -881,15 +745,19 @@
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "ABF.L",
-   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
-  },
-  {
    "ticker": "ZAL.DE",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "PUM.DE",
+   "ticker": "ABF.L",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "HD",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "EBAY",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
@@ -901,7 +769,11 @@
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "CLX",
+   "ticker": "RI.PA",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "HEIA.AS",
    "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
   },
   {
@@ -909,19 +781,7 @@
    "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
   },
   {
-   "ticker": "LOW",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "HEIA.AS",
-   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
-  },
-  {
-   "ticker": "HD",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "TGT",
+   "ticker": "CLX",
    "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
   },
   {
@@ -929,43 +789,15 @@
    "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
   },
   {
-   "ticker": "TAP",
-   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
-  },
-  {
-   "ticker": "WSM",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "EXPE",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "RI.PA",
-   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
-  },
-  {
-   "ticker": "CHD",
-   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
-  },
-  {
-   "ticker": "MAR",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
-   "ticker": "BBY",
-   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
-  },
-  {
    "ticker": "ABI.BR",
    "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
   },
   {
-   "ticker": "WYNN",
+   "ticker": "CFR.SW",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "CFR.SW",
+   "ticker": "WSM",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
@@ -973,7 +805,51 @@
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   },
   {
-   "ticker": "STERV.HE",
+   "ticker": "PUM.DE",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "HAS",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "EXPE",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "LOW",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "RCO.PA",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "TGT",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "MC.PA",
+   "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
+  },
+  {
+   "ticker": "TAP",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "CHD",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "BN.PA",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "HEN3.DE",
+   "motif": "plafond de 3 valeurs « Consumer Staples » atteint"
+  },
+  {
+   "ticker": "RL",
    "motif": "plafond de 3 valeurs « Consumer Discretionary » atteint"
   }
  ]

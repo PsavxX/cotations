@@ -1,6 +1,6 @@
 # Index des donnees collectees
 
-Derniere mise a jour : 2026-12-30T02:20:54+00:00
+Derniere mise a jour : 2026-12-31T02:02:52+00:00
 
 | Fichier | Lignes |
 |---|---|
@@ -147,7 +147,7 @@ Derniere mise a jour : 2026-12-30T02:20:54+00:00
 | `ohlcv-2026-09.csv.gz` | 16837 |
 | `ohlcv-2026-10.csv.gz` | 17358 |
 | `ohlcv-2026-11.csv.gz` | 16054 |
-| `ohlcv-2026-12.csv.gz` | 14829 |
+| `ohlcv-2026-12.csv.gz` | 15580 |
 
 Tickers sans donnee a la derniere execution (17) :
 
