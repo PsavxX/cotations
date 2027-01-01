@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-30",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 62.47,
+   "score_final": 0.7245
+  },
+  {
+   "ticker": "CSCO",
+   "nom": "Cisco",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 137.38,
+   "score_final": 0.6937
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 417.6,
+   "score_final": 0.628
+  },
+  {
+   "ticker": "HCA",
+   "nom": "HCA Healthcare",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 512.19,
+   "score_final": 0.5944
+  },
+  {
+   "ticker": "TEF.MC",
+   "nom": "Telefónica, S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 3.756,
+   "score_final": 0.5896
+  },
+  {
+   "ticker": "UHS",
+   "nom": "Universal Health Services",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 195.23,
+   "score_final": 0.5888
+  },
+  {
+   "ticker": "VOD.L",
+   "nom": "Vodafone Group Public Limited Company",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 126.5,
+   "score_final": 0.5882
+  },
+  {
+   "ticker": "ELISA.HE",
+   "nom": "Elisa Oyj",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 36.26,
+   "score_final": 0.5875
+  },
+  {
+   "ticker": "WLN.PA",
+   "nom": "Worldline SA",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 12.32,
+   "score_final": 0.8199
+  },
+  {
+   "ticker": "PLTR",
+   "nom": "Palantir Technologies",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 212.92,
+   "score_final": 0.7123
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "LEN",
+   "nom": "Lennar",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 60.63,
+   "score_final": -0.7576
+  },
+  {
+   "ticker": "STZ",
+   "nom": "Constellation Brands",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 128.14,
+   "score_final": -0.7351
+  },
+  {
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 147.06,
+   "score_final": -0.6481
+  },
+  {
+   "ticker": "DHI",
+   "nom": "D. R. Horton",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 127.09,
+   "score_final": -0.6196
+  },
+  {
+   "ticker": "EL",
+   "nom": "Estée Lauder Companies (The)",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 101.13,
+   "score_final": -0.6016
+  },
+  {
+   "ticker": "BLDR",
+   "nom": "Builders FirstSource",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 45.71,
+   "score_final": -0.6008
+  },
+  {
+   "ticker": "AAL.L",
+   "nom": "Anglo American plc",
+   "secteur": "Materials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 3201.0,
+   "score_final": -0.5407
+  },
+  {
+   "ticker": "BEI.DE",
+   "nom": "Beiersdorf Aktiengesellschaft",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 75.88,
+   "score_final": -0.5223
+  },
+  {
+   "ticker": "MAS",
+   "nom": "Masco",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 76.33,
+   "score_final": -0.5159
+  },
+  {
+   "ticker": "EL.PA",
+   "nom": "EssilorLuxottica Société anonyme",
+   "secteur": "Health Care",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 157.65,
+   "score_final": -0.4589
+  }
+ ]
+}
