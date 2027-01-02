@@ -1,6 +1,6 @@
 # Portefeuille fictif
 
-Règles **version 1**, figées le 2026-11-14 · empreinte `f38e0688ad` · données jusqu'au **2026-12-30**
+Règles **version 1**, figées le 2026-11-14 · empreinte `f38e0688ad` · données jusqu'au **2026-12-31**
 
 > Argent fictif : aucun ordre réel n'est passé. Frais de 0,15 % par ordre déduits. Rendements en devise locale (change ignoré). Univers = composition actuelle des indices : le passé est flatté (biais du survivant), surtout pour le momentum. Ce n'est pas un conseil en investissement.
 
@@ -10,50 +10,50 @@ Départ le 2026-11-16 avec 10 000 € par stratégie, sur des cours qui n'exista
 
 | Stratégie | Valeur | Rendement | Écart avec le marché | Pire baisse | Mois gagnants | t mensuel | Frais payés |
 |---|---|---|---|---|---|---|---|
-| Moteur actuel | 9 798 € | -2,0 % | **-3,1 %** | -5,1 % | 0 % | — | 101 € |
-| Momentum | 10 246 € | +2,5 % | **+1,4 %** | -5,2 % | 100 % | — | 32 € |
-| Momentum + filtre | 10 246 € | +2,5 % | **+1,4 %** | -5,2 % | 100 % | — | 32 € |
-| *Marché (référence)* | 10 110 € | +1,1 % | — | -5,4 % | — | — | 0 € |
+| Moteur actuel | 9 759 € | -2,4 % | **-2,8 %** | -5,1 % | 0 % | — | 101 € |
+| Momentum | 10 234 € | +2,3 % | **+1,9 %** | -5,2 % | 100 % | — | 32 € |
+| Momentum + filtre | 10 234 € | +2,3 % | **+1,9 %** | -5,2 % | 100 % | — | 32 € |
+| *Marché (référence)* | 10 044 € | +0,4 % | — | -5,4 % | — | — | 0 € |
 
 Moins de 6 mois de suivi : les écarts relèvent encore largement du hasard.
 
-### Moteur actuel — positions au 2026-12-30
+### Moteur actuel — positions au 2026-12-31
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **UHS** | Universal Health Services | Health Care | 10,0 % |
-| **SCR.PA** | SCOR SE | Financials | 10,0 % |
-| **HCA** | HCA Healthcare | Health Care | 10,0 % |
-| **LDO.MI** | Leonardo S.p.a. | Industrials | 10,0 % |
 | **ELISA.HE** | Elisa Oyj | Communication Services | 10,0 % |
+| **LDO.MI** | Leonardo S.p.a. | Industrials | 10,0 % |
 | **BMW.DE** | Bayerische Motoren Werke Aktie | Consumer Discretionary | 10,0 % |
+| **SCR.PA** | SCOR SE | Financials | 10,0 % |
 | **VOD.L** | Vodafone Group Public Limited  | Communication Services | 10,0 % |
-| **AMT** | American Tower | Real Estate | 10,0 % |
-| **CSCO** | Cisco | Information Technology | 10,0 % |
+| **UHS** | Universal Health Services | Health Care | 10,0 % |
 | **TEF.MC** | Telefónica, S.A. | Communication Services | 10,0 % |
+| **AMT** | American Tower | Real Estate | 10,0 % |
+| **HCA** | HCA Healthcare | Health Care | 10,0 % |
+| **CSCO** | Cisco | Information Technology | 9,8 % |
 
 Liquidités : 0,0 %
 
-### Momentum — positions au 2026-12-30
+### Momentum — positions au 2026-12-31
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **MSI** | Motorola Solutions | Information Technology | 9,1 % |
+| **MSI** | Motorola Solutions | Information Technology | 9,0 % |
 | **DB1.DE** | Deutsche Börse AG | Financials | 8,1 % |
 | **IMCD.AS** | IMCD N.V. | Materials | 7,6 % |
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,5 % |
-| **CPAY** | Corpay | Financials | 6,2 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,6 % |
+| **CPAY** | Corpay | Financials | 6,1 % |
 | **DEMANT.CO** | Demant A/S | Health Care | 5,4 % |
 | **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,2 % |
 | **PSX** | Phillips 66 | Energy | 5,2 % |
-| **REP.MC** | Repsol, S.A. | Energy | 4,9 % |
+| **REP.MC** | Repsol, S.A. | Energy | 5,0 % |
 | **CBOE** | Cboe Global Markets | Financials | 4,7 % |
 | **BAYN.DE** | Bayer Aktiengesellschaft | Health Care | 4,7 % |
 | **VLO** | Valero Energy | Energy | 4,3 % |
-| **HAS** | Hasbro | Consumer Discretionary | 4,2 % |
+| **HAS** | Hasbro | Consumer Discretionary | 4,3 % |
 | **MPC** | Marathon Petroleum | Energy | 4,2 % |
 | **BBY** | Best Buy | Consumer Discretionary | 4,0 % |
-| **SWK** | Stanley Black & Decker | Industrials | 4,0 % |
+| **SWK** | Stanley Black & Decker | Industrials | 3,9 % |
 | **RAND.AS** | Randstad N.V. | Industrials | 3,5 % |
 | **CRL** | Charles River Laboratories | Health Care | 3,2 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,8 % |
@@ -61,26 +61,26 @@ Liquidités : 0,0 %
 
 Liquidités : 0,0 %
 
-### Momentum + filtre — positions au 2026-12-30
+### Momentum + filtre — positions au 2026-12-31
 
 | Valeur | Nom | Secteur | Poids |
 |---|---|---|---|
-| **MSI** | Motorola Solutions | Information Technology | 9,1 % |
+| **MSI** | Motorola Solutions | Information Technology | 9,0 % |
 | **DB1.DE** | Deutsche Börse AG | Financials | 8,1 % |
 | **IMCD.AS** | IMCD N.V. | Materials | 7,6 % |
-| **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,5 % |
-| **CPAY** | Corpay | Financials | 6,2 % |
+| **DSFIR.AS** | DSM-Firmenich AG | Materials | 6,6 % |
+| **CPAY** | Corpay | Financials | 6,1 % |
 | **DEMANT.CO** | Demant A/S | Health Care | 5,4 % |
 | **MAERSK-B.CO** | A.P. Møller - Mærsk A/S | Industrials | 5,2 % |
 | **PSX** | Phillips 66 | Energy | 5,2 % |
-| **REP.MC** | Repsol, S.A. | Energy | 4,9 % |
+| **REP.MC** | Repsol, S.A. | Energy | 5,0 % |
 | **CBOE** | Cboe Global Markets | Financials | 4,7 % |
 | **BAYN.DE** | Bayer Aktiengesellschaft | Health Care | 4,7 % |
 | **VLO** | Valero Energy | Energy | 4,3 % |
-| **HAS** | Hasbro | Consumer Discretionary | 4,2 % |
+| **HAS** | Hasbro | Consumer Discretionary | 4,3 % |
 | **MPC** | Marathon Petroleum | Energy | 4,2 % |
 | **BBY** | Best Buy | Consumer Discretionary | 4,0 % |
-| **SWK** | Stanley Black & Decker | Industrials | 4,0 % |
+| **SWK** | Stanley Black & Decker | Industrials | 3,9 % |
 | **RAND.AS** | Randstad N.V. | Industrials | 3,5 % |
 | **CRL** | Charles River Laboratories | Health Care | 3,2 % |
 | **CRWD** | CrowdStrike | Information Technology | 2,8 % |

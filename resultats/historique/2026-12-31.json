@@ -1,0 +1,189 @@
+{
+ "date": "2026-12-31",
+ "valeurs_analysees": 786,
+ "macro_appliquee": false,
+ "hausse": [
+  {
+   "ticker": "LDO.MI",
+   "nom": "Leonardo S.p.a.",
+   "secteur": "Industrials",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 62.47,
+   "score_final": 0.7245
+  },
+  {
+   "ticker": "DEMANT.CO",
+   "nom": "Demant A/S",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 417.6,
+   "score_final": 0.628
+  },
+  {
+   "ticker": "TEF.MC",
+   "nom": "Telefónica, S.A.",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 3.745,
+   "score_final": 0.597
+  },
+  {
+   "ticker": "ELISA.HE",
+   "nom": "Elisa Oyj",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 36.26,
+   "score_final": 0.5875
+  },
+  {
+   "ticker": "HCA",
+   "nom": "HCA Healthcare",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 508.76,
+   "score_final": 0.5601
+  },
+  {
+   "ticker": "UHS",
+   "nom": "Universal Health Services",
+   "secteur": "Health Care",
+   "sens": "HAUSSE",
+   "surete": 9,
+   "prix": 194.96,
+   "score_final": 0.5394
+  },
+  {
+   "ticker": "WLN.PA",
+   "nom": "Worldline SA",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 12.322,
+   "score_final": 0.8081
+  },
+  {
+   "ticker": "DTE.DE",
+   "nom": "Deutsche Telekom AG",
+   "secteur": "Communication Services",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 29.37,
+   "score_final": 0.7004
+  },
+  {
+   "ticker": "BMW.DE",
+   "nom": "Bayerische Motoren Werke Aktiengesellschaft",
+   "secteur": "Consumer Discretionary",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 62.74,
+   "score_final": 0.6919
+  },
+  {
+   "ticker": "PLTR",
+   "nom": "Palantir Technologies",
+   "secteur": "Information Technology",
+   "sens": "HAUSSE",
+   "surete": 8,
+   "prix": 210.54,
+   "score_final": 0.6275
+  }
+ ],
+ "baisse": [
+  {
+   "ticker": "STZ",
+   "nom": "Constellation Brands",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 127.32,
+   "score_final": -0.7721
+  },
+  {
+   "ticker": "LEN",
+   "nom": "Lennar",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 60.54,
+   "score_final": -0.7475
+  },
+  {
+   "ticker": "KER.PA",
+   "nom": "Kering SA",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 145.42,
+   "score_final": -0.6564
+  },
+  {
+   "ticker": "DHI",
+   "nom": "D. R. Horton",
+   "secteur": "Consumer Discretionary",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 124.84,
+   "score_final": -0.6332
+  },
+  {
+   "ticker": "CLX",
+   "nom": "Clorox",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 101.58,
+   "score_final": -0.6074
+  },
+  {
+   "ticker": "EL",
+   "nom": "Estée Lauder Companies (The)",
+   "secteur": "Consumer Staples",
+   "sens": "BAISSE",
+   "surete": 9,
+   "prix": 100.79,
+   "score_final": -0.5663
+  },
+  {
+   "ticker": "BLDR",
+   "nom": "Builders FirstSource",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 44.67,
+   "score_final": -0.6292
+  },
+  {
+   "ticker": "CARR",
+   "nom": "Carrier Global",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 47.41,
+   "score_final": -0.6212
+  },
+  {
+   "ticker": "MAS",
+   "nom": "Masco",
+   "secteur": "Industrials",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 74.57,
+   "score_final": -0.5814
+  },
+  {
+   "ticker": "WY",
+   "nom": "Weyerhaeuser",
+   "secteur": "Real Estate",
+   "sens": "BAISSE",
+   "surete": 8,
+   "prix": 18.63,
+   "score_final": -0.5484
+  }
+ ]
+}

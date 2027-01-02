@@ -24,10 +24,10 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-01,Moteur actuel,HEN3.DE,Henkel AG & Co. KGaA,vente,999.4,88.38
 2026-12-01,Moteur actuel,LSEG.L,London Stock Exchange Group plc,achat,996.31,10540.0
 2026-12-01,Moteur actuel,MGM,MGM Resorts,achat,996.31,34.34
-2026-12-01,Moteur actuel,PCG,PG&E Corporation,achat,996.31,14.43
+2026-12-01,Moteur actuel,PCG,PG&E Corporation,achat,996.31,14.356
 2026-12-01,Moteur actuel,RED.MC,"Redeia Corporación, S.A.",vente,56.7,17.0
 2026-12-01,Moteur actuel,SAN.PA,Sanofi,achat,996.31,100.44
-2026-12-01,Moteur actuel,WTW,Willis Towers Watson,achat,996.31,349.3
+2026-12-01,Moteur actuel,WTW,Willis Towers Watson,achat,996.31,348.3531
 2026-12-15,Moteur actuel,BA.L,BAE Systems plc,achat,972.36,2136.0
 2026-12-15,Moteur actuel,BVI.PA,Bureau Veritas SA,vente,999.37,32.59
 2026-12-15,Moteur actuel,CASY,Casey's,achat,972.36,765.0
@@ -42,12 +42,12 @@ date,strategie,ticker,nom,sens,montant,cours
 2026-12-15,Moteur actuel,LYV,Live Nation Entertainment,achat,972.36,193.26
 2026-12-15,Moteur actuel,MGM,MGM Resorts,vente,946.99,32.64
 2026-12-15,Moteur actuel,ORSTED.CO,Ørsted A/S,achat,972.36,155.0
-2026-12-15,Moteur actuel,PCG,PG&E Corporation,vente,1019.78,14.77
+2026-12-15,Moteur actuel,PCG,PG&E Corporation,vente,1019.78,14.6942
 2026-12-15,Moteur actuel,RED.MC,"Redeia Corporación, S.A.",vente,1003.34,17.12
 2026-12-15,Moteur actuel,SAN.PA,Sanofi,vente,979.25,98.72
 2026-12-15,Moteur actuel,TKO,TKO Group Holdings,achat,972.36,220.9
 2026-12-15,Moteur actuel,WKL.AS,Wolters Kluwer N.V.,achat,972.36,95.18
-2026-12-15,Moteur actuel,WTW,Willis Towers Watson,vente,957.86,335.82
+2026-12-15,Moteur actuel,WTW,Willis Towers Watson,vente,957.86,334.9097
 2026-12-30,Moteur actuel,AMT,American Tower,achat,979.78,196.76
 2026-12-30,Moteur actuel,BA.L,BAE Systems plc,vente,985.56,2165.0
 2026-12-30,Moteur actuel,BMW.DE,Bayerische Motoren Werke Aktiengesellschaft,achat,979.78,62.74
